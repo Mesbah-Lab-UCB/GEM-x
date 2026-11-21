@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ba2UCu2Se5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95643497
+_cell_length_b   7.41880083
+_cell_length_c   9.36183357
+_cell_angle_alpha   70.18742371
+_cell_angle_beta   77.34368896
+_cell_angle_gamma   74.08382416
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2UCu2Se5
+_chemical_formula_sum   'Ba2 U1 Cu2 Se5'
+_cell_volume   246.18341873
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.42747861  0.65959841  0.35314119  1
+  Ba  Ba1  1  0.28549182  0.18766224  0.71032071  1
+  U  U2  1  0.51157892  0.60462481  0.82606328  1
+  Cu  Cu3  1  0.82572567  0.94104373  1.00810337  1
+  Cu  Cu4  1  0.10273249  0.30328336  0.25915581  1
+  Se  Se5  1  0.61671793  0.31020412  0.17248590  1
+  Se  Se6  1  0.30064437  0.88441569  1.00308740  1
+  Se  Se7  1  0.99353838  0.48800430  0.78652984  1
+  Se  Se8  1  0.10867942  0.07284333  0.44745839  1
+  Se  Se9  1  0.75725871  0.76984012  0.60580647  1

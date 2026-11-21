@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Mg3Au13
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.10135078
+_cell_length_b   4.00798893
+_cell_length_c   16.99174118
+_cell_angle_alpha   89.17847443
+_cell_angle_beta   90.23969269
+_cell_angle_gamma   88.50975800
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg3Au13
+_chemical_formula_sum   'Mg3 Au13'
+_cell_volume   279.18703088
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.71527123  0.88362306  0.80500674  1
+  Mg  Mg1  1  0.70940059  0.88793498  0.34421033  1
+  Mg  Mg2  1  0.22501558  0.41532880  0.09962206  1
+  Au  Au3  1  0.23989794  0.42862946  0.38289380  1
+  Au  Au4  1  0.23909834  0.85790497  0.48287588  1
+  Au  Au5  1  0.69619375  0.86620414  0.60235059  1
+  Au  Au6  1  0.69684821  0.39871150  0.03859240  1
+  Au  Au7  1  0.22688457  0.40067899  0.62270898  1
+  Au  Au8  1  0.68802202  0.88041645  0.12587902  1
+  Au  Au9  1  0.68573862  0.39994341  0.72202015  1
+  Au  Au10  1  0.22441360  0.86123669  0.23170707  1
+  Au  Au11  1  0.70327032  0.38722178  0.24264526  1
+  Au  Au12  1  0.24154285  0.87942415  0.92731810  1
+  Au  Au13  1  0.21425220  0.88010979  0.62173116  1
+  Au  Au14  1  0.68429959  0.42394143  0.52391750  1
+  Au  Au15  1  0.21468630  0.40316823  0.85191524  1

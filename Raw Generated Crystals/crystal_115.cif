@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Ta4GaSe8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.43218136
+_cell_length_b   7.46425200
+_cell_length_c   7.58424664
+_cell_angle_alpha   60.55654144
+_cell_angle_beta   60.55095291
+_cell_angle_gamma   60.28901672
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ta4GaSe8
+_chemical_formula_sum   'Ta4 Ga1 Se8'
+_cell_volume   300.63533858
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.44731322  0.43943676  0.74088764  1
+  Ta  Ta1  1  0.61078107  0.72934735  0.67017424  1
+  Ta  Ta2  1  0.81315637  0.71781325  0.13657901  1
+  Ta  Ta3  1  0.86169255  0.15442725  0.69211006  1
+  Ga  Ga4  1  0.13454458  0.19624344  0.26542559  1
+  Se  Se5  1  0.63399756  0.42904624  0.46079108  1
+  Se  Se6  1  0.68736732  0.87863195  0.88298213  1
+  Se  Se7  1  0.77187324  0.86872649  0.44930246  1
+  Se  Se8  1  0.35865498  0.85464352  0.42220804  1
+  Se  Se9  1  0.15289038  0.93282747  0.94226587  1
+  Se  Se10  1  0.16431561  0.47382009  0.45956367  1
+  Se  Se11  1  0.13066232  0.48448932  0.97331285  1
+  Se  Se12  1  0.69833952  0.41871023  0.96868926  1

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_YbMgZr2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.54005337
+_cell_length_b   4.75601864
+_cell_length_c   4.83659458
+_cell_angle_alpha   89.75054169
+_cell_angle_beta   89.21685028
+_cell_angle_gamma   90.45658875
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YbMgZr2
+_chemical_formula_sum   'Yb1 Mg1 Zr2'
+_cell_volume   104.42043650
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.09177826  0.77997839  0.44472089  1
+  Zr  Zr1  1  0.11207684  0.28145057  0.86343139  1
+  Zr  Zr2  1  0.53498459  0.31945848  0.44029188  1
+  Mg  Mg3  1  0.52915239  0.77302194  0.85292155  1

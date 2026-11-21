@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_YTaO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.11764574
+_cell_length_b   5.27443647
+_cell_length_c   6.43557024
+_cell_angle_alpha   111.95631409
+_cell_angle_beta   111.69522858
+_cell_angle_gamma   94.55234528
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YTaO4
+_chemical_formula_sum   'Y2 Ta2 O8'
+_cell_volume   144.85064894
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.31440315  0.58811045  0.16138619  1
+  Y  Y1  1  0.97687423  0.07447413  0.68048370  1
+  Ta  Ta2  1  0.85631460  0.19148800  0.22708726  1
+  Ta  Ta3  1  0.60815763  0.52663326  0.65158123  1
+  O  O4  1  0.22507268  0.23326176  0.97209734  1
+  O  O5  1  0.69134456  0.45182675  0.94373697  1
+  O  O6  1  0.95894015  0.73392117  0.79707545  1
+  O  O7  1  0.49054146  0.83053195  0.81526858  1
+  O  O8  1  0.05033748  0.37922987  0.47939241  1
+  O  O9  1  0.79622340  0.74772447  0.40843174  1
+  O  O10  1  0.57649577  0.25253010  0.45654005  1
+  O  O11  1  0.33178210  0.87910485  0.38745177  1

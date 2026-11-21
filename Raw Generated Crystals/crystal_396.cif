@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_GeSb3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.86375642
+_cell_length_b   5.21710873
+_cell_length_c   5.19709206
+_cell_angle_alpha   89.38786316
+_cell_angle_beta   95.83798218
+_cell_angle_gamma   99.49860382
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   GeSb3
+_chemical_formula_sum   'Ge1 Sb3'
+_cell_volume   102.78690084
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.31317064  0.13795005  0.26979846  1
+  Sb  Sb1  1  0.28649843  0.59901404  0.75803250  1
+  Sb  Sb2  1  0.74128205  0.97237110  0.73759890  1
+  Sb  Sb3  1  0.74130952  0.63511908  0.25146514  1

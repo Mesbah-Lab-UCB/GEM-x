@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Ba6ZrO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.36828709
+_cell_length_b   7.42772055
+_cell_length_c   7.39448977
+_cell_angle_alpha   60.19753265
+_cell_angle_beta   61.38050842
+_cell_angle_gamma   60.53480530
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba6ZrO8
+_chemical_formula_sum   'Ba6 Zr1 O8'
+_cell_volume   290.64816812
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.71901584  0.82388097  0.72497857  1
+  Ba  Ba1  1  0.51846993  0.34982425  0.85777217  1
+  Ba  Ba2  1  0.25616804  0.39312977  0.30506647  1
+  Ba  Ba3  1  0.19386940  0.87702358  0.31672305  1
+  Ba  Ba4  1  0.72525448  0.43190959  0.31321400  1
+  Ba  Ba5  1  0.25291187  0.90384865  0.72689223  1
+  Zr  Zr6  1  0.12943350  0.49925548  0.68412101  1
+  O  O7  1  0.40155870  0.06354895  0.15130489  1
+  O  O8  1  0.60884976  0.32344750  0.61806178  1
+  O  O9  1  0.02381876  0.32034123  0.33129776  1
+  O  O10  1  0.24741252  0.86328864  0.91844964  1
+  O  O11  1  0.11762130  0.35418120  0.64580125  1
+  O  O12  1  0.15958411  0.55230498  0.83487672  1
+  O  O13  1  0.61869407  0.83153510  0.94235659  1
+  O  O14  1  0.72808951  0.82818258  0.38508153  1

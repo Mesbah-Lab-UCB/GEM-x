@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Rb4O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.00966883
+_cell_length_b   5.14500475
+_cell_length_c   7.78609514
+_cell_angle_alpha   88.83955383
+_cell_angle_beta   88.89459991
+_cell_angle_gamma   87.89177704
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb4O
+_chemical_formula_sum   'Rb4 O1'
+_cell_volume   200.47329103
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.59188813  0.59640110  0.92045772  1
+  Rb  Rb1  1  0.65655017  0.40912193  0.36436722  1
+  Rb  Rb2  1  0.15022036  0.83358526  0.13461283  1
+  Rb  Rb3  1  0.17850956  0.12613401  0.66602504  1
+  O  O4  1  0.76678717  0.74615157  0.63884127  1

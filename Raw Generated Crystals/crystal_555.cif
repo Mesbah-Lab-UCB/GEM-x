@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_CaMn4O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.60463715
+_cell_length_b   5.78455877
+_cell_length_c   6.34745836
+_cell_angle_alpha   118.20956421
+_cell_angle_beta   111.00385284
+_cell_angle_gamma   89.18552399
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaMn4O8
+_chemical_formula_sum   'Ca1 Mn4 O8'
+_cell_volume   166.25474017
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.68332565  0.62358993  0.91359144  1
+  Mn  Mn1  1  0.12399414  0.10679702  0.98350233  1
+  Mn  Mn2  1  0.66214538  0.57689494  0.46638316  1
+  Mn  Mn3  1  0.13202833  0.49541700  0.48432606  1
+  Mn  Mn4  1  0.64062154  0.03935865  0.44966045  1
+  O  O5  1  0.34204441  0.80497146  0.80462492  1
+  O  O6  1  0.83105052  0.27083984  0.79168153  1
+  O  O7  1  0.26987919  0.30331001  0.79414248  1
+  O  O8  1  0.41318387  0.22365423  0.36622870  1
+  O  O9  1  0.89637804  0.77509987  0.60136187  1
+  O  O10  1  0.40935579  0.70922047  0.33383355  1
+  O  O11  1  0.96051437  0.86767650  0.28770217  1
+  O  O12  1  0.86699414  0.35003889  0.32465112  1

@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_NdF5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.90927505
+_cell_length_b   5.30031538
+_cell_length_c   5.35878468
+_cell_angle_alpha   74.74600983
+_cell_angle_beta   65.54058075
+_cell_angle_gamma   64.82028961
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdF5
+_chemical_formula_sum   'Nd1 F5'
+_cell_volume   114.22312919
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nd  Nd0  1  0.79244196  0.30625299  0.78794652  1
+  F  F1  1  0.09061688  0.82371867  0.29492944  1
+  F  F2  1  0.54592049  0.20340875  0.22751743  1
+  F  F3  1  0.85121071  0.51136285  0.16283903  1
+  F  F4  1  0.55190074  0.92410457  0.75205457  1
+  F  F5  1  0.21917820  0.48428807  0.77645540  1

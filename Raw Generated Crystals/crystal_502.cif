@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Ba4Cd4O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.70250082
+_cell_length_b   6.30350733
+_cell_length_c   11.28597736
+_cell_angle_alpha   89.64875793
+_cell_angle_beta   90.09786987
+_cell_angle_gamma   89.20867157
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba4Cd4O7
+_chemical_formula_sum   'Ba4 Cd4 O7'
+_cell_volume   263.37000928
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.37655559  0.33430588  0.31075191  1
+  Ba  Ba1  1  0.83252668  0.07677906  0.70274818  1
+  Ba  Ba2  1  0.83534020  0.79812628  0.27707922  1
+  Ba  Ba3  1  0.36425042  0.55397606  0.79014456  1
+  Cd  Cd4  1  0.84021211  0.42897338  0.52244037  1
+  Cd  Cd5  1  0.82575345  0.39988309  0.04650259  1
+  Cd  Cd6  1  0.36779106  0.84177446  0.52898145  1
+  Cd  Cd7  1  0.36127388  0.87041783  0.02030212  1
+  O  O8  1  0.83425272  0.48487499  0.20286858  1
+  O  O9  1  0.83278632  0.72446251  0.92530930  1
+  O  O10  1  0.37429112  0.22880715  0.86955208  1
+  O  O11  1  0.36408573  0.73133659  0.39674178  1
+  O  O12  1  0.83363754  0.68377548  0.63361478  1
+  O  O13  1  0.37214252  0.18092474  0.56462055  1
+  O  O14  1  0.85604870  0.13410446  0.13957459  1

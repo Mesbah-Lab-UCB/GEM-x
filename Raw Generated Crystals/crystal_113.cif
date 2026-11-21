@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_KH9(NF3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.58240461
+_cell_length_b   6.51499033
+_cell_length_c   6.40803099
+_cell_angle_alpha   61.48349380
+_cell_angle_beta   60.72648239
+_cell_angle_gamma   60.66128922
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KH9(NF3)2
+_chemical_formula_sum   'K1 H9 N2 F6'
+_cell_volume   198.48138490
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.88665700  0.46503428  0.69045627  1
+  H  H1  1  0.22311404  0.91482747  0.22573482  1
+  H  H2  1  0.87369776  0.93421251  0.76984167  1
+  H  H3  1  0.87468874  0.95537913  0.30398166  1
+  H  H4  1  0.33321899  0.77117479  0.77912438  1
+  H  H5  1  0.64909554  0.52794808  0.29699761  1
+  H  H6  1  0.49293625  0.65545392  1.04415655  1
+  H  H7  1  0.60391968  0.13808833  0.78586006  1
+  H  H8  1  0.23579198  0.34220552  0.80119151  1
+  H  H9  1  0.58838093  0.17698982  0.27241632  1
+  N  N10  1  0.70465338  0.84625053  1.01079750  1
+  N  N11  1  0.16668469  0.35649985  0.81762600  1
+  F  F12  1  0.68847060  0.32584617  0.55203754  1
+  F  F13  1  0.64663732  0.82217205  0.55292171  1
+  F  F14  1  0.20805123  0.81659377  1.00878239  1
+  F  F15  1  0.27752811  0.32952809  0.50877815  1
+  F  F16  1  0.22618434  0.81972718  0.50351942  1
+  F  F17  1  0.47644639  0.32488626  0.99293661  1

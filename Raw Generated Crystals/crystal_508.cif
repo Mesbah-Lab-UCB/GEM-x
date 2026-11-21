@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_CeGa3Cu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.25017834
+_cell_length_b   4.18452549
+_cell_length_c   5.97779083
+_cell_angle_alpha   109.97998047
+_cell_angle_beta   110.22930145
+_cell_angle_gamma   90.06974030
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeGa3Cu
+_chemical_formula_sum   'Ce1 Ga3 Cu1'
+_cell_volume   92.88995990
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.88356525  0.25533232  0.08889824  1
+  Ga  Ga1  1  0.63713413  0.11611156  0.54267883  1
+  Ga  Ga2  1  0.35333809  0.76145023  0.15197346  1
+  Ga  Ga3  1  0.60981816  0.59952879  0.61144745  1
+  Cu  Cu4  1  0.16577885  0.49913588  0.70752245  1

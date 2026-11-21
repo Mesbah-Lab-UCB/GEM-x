@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Cu4O5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.16854882
+_cell_length_b   5.14918756
+_cell_length_c   7.38279247
+_cell_angle_alpha   104.31587219
+_cell_angle_beta   98.49319458
+_cell_angle_gamma   91.73692322
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cu4O5
+_chemical_formula_sum   'Cu4 O5'
+_cell_volume   115.15221240
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.58474422  0.55353540  0.93501717  1
+  Cu  Cu1  1  0.74754465  0.10027661  0.56955242  1
+  Cu  Cu2  1  0.17285191  0.91187608  0.18776925  1
+  Cu  Cu3  1  0.41886923  0.41308933  0.48762739  1
+  O  O4  1  0.29582101  0.92187840  0.55578756  1
+  O  O5  1  0.67863882  0.14479372  0.82077861  1
+  O  O6  1  0.86810189  0.39703724  0.52806389  1
+  O  O7  1  0.03885311  0.70544505  0.91618717  1
+  O  O8  1  0.46747363  0.52399492  0.21412858  1

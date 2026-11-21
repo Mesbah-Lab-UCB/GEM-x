@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba2NbFeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.84160423
+_cell_length_b   5.73341656
+_cell_length_c   10.10181522
+_cell_angle_alpha   73.08132172
+_cell_angle_beta   72.94468689
+_cell_angle_gamma   59.45100403
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2NbFeO6
+_chemical_formula_sum   'Ba4 Nb2 Fe2 O12'
+_cell_volume   274.38641232
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.04639643  0.16776457  0.45673949  1
+  Ba  Ba1  1  0.53315848  0.64124966  0.86117780  1
+  Ba  Ba2  1  0.79075003  0.77136946  0.21230027  1
+  Ba  Ba3  1  0.25853953  0.30362916  0.69331157  1
+  Nb  Nb4  1  0.32332873  0.40114233  0.24244547  1
+  Nb  Nb5  1  0.76639795  0.89455765  0.90585721  1
+  Fe  Fe6  1  0.48555231  0.59784120  0.47471511  1
+  Fe  Fe7  1  0.03255647  0.21478175  0.99463177  1
+  O  O8  1  0.46616882  0.22380124  0.92541766  1
+  O  O9  1  0.81049109  0.83215690  0.43387362  1
+  O  O10  1  0.28968033  0.56958807  0.31568888  1
+  O  O11  1  0.81243765  0.34031644  0.82281590  1
+  O  O12  1  0.55499047  0.16630954  0.33156183  1
+  O  O13  1  0.07110724  0.62714517  0.59361655  1
+  O  O14  1  0.73490804  0.38838705  0.17507628  1
+  O  O15  1  0.09646618  0.77741098  0.87077081  1
+  O  O16  1  0.33803058  0.90945637  0.16827738  1
+  O  O17  1  0.67259163  0.20490633  0.60086870  1
+  O  O18  1  0.06367843  0.19876064  0.11795282  1
+  O  O19  1  0.49715865  0.64475965  0.59390616  1

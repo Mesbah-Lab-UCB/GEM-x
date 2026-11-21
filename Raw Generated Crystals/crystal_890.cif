@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Mg8O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.15050197
+_cell_length_b   3.14238334
+_cell_length_c   21.99750328
+_cell_angle_alpha   90.70754242
+_cell_angle_beta   89.50957489
+_cell_angle_gamma   119.66484833
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg8O11
+_chemical_formula_sum   'Mg8 O11'
+_cell_volume   189.21907799
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.42512774  0.17259149  0.09257811  1
+  Mg  Mg1  1  0.44302011  0.12928648  0.52225167  1
+  Mg  Mg2  1  0.10726630  0.46367678  0.67811000  1
+  Mg  Mg3  1  0.44548273  0.16926745  0.88267559  1
+  Mg  Mg4  1  0.11813232  0.46833810  0.24380136  1
+  Mg  Mg5  1  0.77703786  0.79928672  0.79827422  1
+  Mg  Mg6  1  0.76025820  0.79417551  0.39964426  1
+  Mg  Mg7  1  0.73992521  0.79853332  0.06617212  1
+  O  O8  1  0.44975588  0.17530671  0.80238634  1
+  O  O9  1  0.76314211  0.78871411  0.93537831  1
+  O  O10  1  0.76734257  0.78146005  0.52227771  1
+  O  O11  1  0.45120525  0.18261303  0.66229701  1
+  O  O12  1  0.12555434  0.51296163  0.39329165  1
+  O  O13  1  0.42025310  0.14625242  0.94430852  1
+  O  O14  1  0.38089386  0.18552305  0.36393571  1
+  O  O15  1  0.17020890  0.42020601  0.51988405  1
+  O  O16  1  0.74968195  0.77115333  0.74669600  1
+  O  O17  1  0.50581259  0.10756601  0.21332927  1
+  O  O18  1  0.10755772  0.50336081  0.12476895  1

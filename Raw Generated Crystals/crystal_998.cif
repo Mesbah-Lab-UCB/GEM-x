@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ho2CoSi2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.21462536
+_cell_length_b   5.55618906
+_cell_length_c   8.68859577
+_cell_angle_alpha   82.44845581
+_cell_angle_beta   77.56770325
+_cell_angle_gamma   68.19158936
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ho2CoSi2
+_chemical_formula_sum   'Ho4 Co2 Si4'
+_cell_volume   184.17481970
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.86603558  0.77411801  0.93901163  1
+  Ho  Ho1  1  0.39609373  0.16705342  0.06885264  1
+  Ho  Ho2  1  0.26361758  0.96787113  0.58436781  1
+  Ho  Ho3  1  0.14312668  0.78617620  0.26296568  1
+  Co  Co4  1  0.89578789  0.41977268  0.38906860  1
+  Co  Co5  1  0.62036264  0.42126524  0.80571973  1
+  Si  Si6  1  0.91308010  0.65525657  0.54825759  1
+  Si  Si7  1  0.56123304  0.27574247  0.51706564  1
+  Si  Si8  1  0.69898587  0.50394940  0.18879353  1
+  Si  Si9  1  0.30752581  0.13896638  0.86133051  1

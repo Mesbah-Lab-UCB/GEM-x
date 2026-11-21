@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Yb2Ga4Co
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.20879650
+_cell_length_b   5.24966621
+_cell_length_c   6.57248211
+_cell_angle_alpha   92.17649078
+_cell_angle_beta   90.36174774
+_cell_angle_gamma   103.44786072
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Yb2Ga4Co
+_chemical_formula_sum   'Yb2 Ga4 Co1'
+_cell_volume   141.11691535
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.11892892  0.93162048  0.78574175  1
+  Yb  Yb1  1  0.79601347  0.70750326  0.33068722  1
+  Ga  Ga2  1  0.40873891  0.52986932  0.58565992  1
+  Ga  Ga3  1  0.79189706  0.30111879  0.58629894  1
+  Ga  Ga4  1  0.66531384  0.19898731  0.04930344  1
+  Ga  Ga5  1  0.25168145  0.56439698  0.03360553  1
+  Co  Co6  1  0.28170738  0.26227397  0.29398584  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sr4U(FeO4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.50773335
+_cell_length_b   5.47838879
+_cell_length_c   9.94950867
+_cell_angle_alpha   73.61505890
+_cell_angle_beta   74.51247406
+_cell_angle_gamma   60.79260635
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr4U(FeO4)3
+_chemical_formula_sum   'Sr4 U1 Fe3 O12'
+_cell_volume   248.38188800
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.44035810  0.04274083  0.39729714  1
+  Sr  Sr1  1  0.22474775  0.60519707  0.75624669  1
+  Sr  Sr2  1  0.23820949  0.64690048  0.09968579  1
+  Sr  Sr3  1  0.69319224  0.14235774  0.58574235  1
+  U  U4  1  0.06951776  0.56491965  0.51103663  1
+  Fe  Fe5  1  0.53498071  0.92587233  0.85510445  1
+  Fe  Fe6  1  0.73099411  0.18912521  0.19893315  1
+  Fe  Fe7  1  0.86113113  0.24449676  0.89327180  1
+  O  O8  1  0.38878626  0.39912939  0.31195629  1
+  O  O9  1  0.80127239  0.58521813  0.92544347  1
+  O  O10  1  0.28446454  0.22282472  0.95609319  1
+  O  O11  1  0.60586184  0.92275572  0.08254818  1
+  O  O12  1  0.84987628  0.80708694  0.32314464  1
+  O  O13  1  0.11950165  0.85282469  0.47665566  1
+  O  O14  1  0.22911236  0.11553035  0.67694879  1
+  O  O15  1  0.59384501  0.59647179  0.51769680  1
+  O  O16  1  0.89480621  0.28585854  0.22789812  1
+  O  O17  1  0.47409746  0.80480480  0.82774723  1
+  O  O18  1  0.75902009  0.20893377  0.84382731  1
+  O  O19  1  -0.00040820  0.39702517  0.43944210  1

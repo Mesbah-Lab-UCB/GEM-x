@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiV2NiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.32746792
+_cell_length_b   5.57418013
+_cell_length_c   6.03751516
+_cell_angle_alpha   110.16401672
+_cell_angle_beta   91.30183411
+_cell_angle_gamma   110.09495544
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiV2NiO4
+_chemical_formula_sum   'Li2 V4 Ni2 O8'
+_cell_volume   156.01805655
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.10063651  0.96557629  0.71267802  1
+  Li  Li1  1  0.57602298  0.54824400  0.86826611  1
+  Ni  Ni2  1  0.57720590  0.39280224  0.48862988  1
+  Ni  Ni3  1  0.11058240  0.42241627  0.42804885  1
+  V  V4  1  0.10475685  0.88977402  0.14179784  1
+  V  V5  1  0.59683740  0.36399037  0.11758484  1
+  V  V6  1  0.09512375  0.39911741  0.84044868  1
+  V  V7  1  0.60702044  0.88711458  0.45158955  1
+  O  O8  1  0.91373551  0.61852932  0.35571051  1
+  O  O9  1  0.68304116  0.21785218  0.66482723  1
+  O  O10  1  0.20100470  0.16626300  0.50683427  1
+  O  O11  1  0.67015660  0.75192750  0.11159915  1
+  O  O12  1  0.28292006  0.22384825  0.10605006  1
+  O  O13  1  0.80030382  0.65952432  0.74423224  1
+  O  O14  1  0.32837009  0.70302129  0.67727196  1
+  O  O15  1  0.79197675  0.15834831  0.15229522  1

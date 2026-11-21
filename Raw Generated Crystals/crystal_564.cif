@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaMn5As4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.21905899
+_cell_length_b   5.36521530
+_cell_length_c   8.80832481
+_cell_angle_alpha   104.85356903
+_cell_angle_beta   91.59996033
+_cell_angle_gamma   89.66458893
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaMn5As4
+_chemical_formula_sum   'Ba1 Mn5 As4'
+_cell_volume   192.64865953
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.33954591  0.38020059  0.59991962  1
+  Mn  Mn1  1  0.82188529  0.76773059  0.46939397  1
+  Mn  Mn2  1  0.37160125  0.86836308  0.41165787  1
+  Mn  Mn3  1  0.34086895  0.86678547  0.04435551  1
+  Mn  Mn4  1  0.80710584  0.43365169  0.08987107  1
+  Mn  Mn5  1  0.83660626  0.11819094  0.86390710  1
+  As  As6  1  0.82630754  0.08505641  0.25660414  1
+  As  As7  1  0.34352443  0.93236750  0.73861504  1
+  As  As8  1  0.31855813  0.53603774  0.21214877  1
+  As  As9  1  0.82542568  0.65888089  0.86926109  1

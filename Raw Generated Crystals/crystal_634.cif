@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SmTaO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.14676666
+_cell_length_b   5.37588787
+_cell_length_c   6.67538881
+_cell_angle_alpha   111.09989166
+_cell_angle_beta   111.20714569
+_cell_angle_gamma   96.13542175
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmTaO4
+_chemical_formula_sum   'Sm2 Ta2 O8'
+_cell_volume   154.56082762
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.61749113  0.93797469  0.77326715  1
+  Sm  Sm1  1  0.37214744  0.16704029  0.26480919  1
+  Ta  Ta2  1  0.12304828  0.44887024  0.73429596  1
+  Ta  Ta3  1  0.85994011  0.59998465  0.25401545  1
+  O  O4  1  0.20338124  0.76947564  0.86242920  1
+  O  O5  1  0.22965570  0.14003688  0.60001975  1
+  O  O6  1  0.44039428  0.44648647  0.93501645  1
+  O  O7  1  0.83937120  0.27588257  0.86667442  1
+  O  O8  1  0.76364481  0.50429523  0.59644687  1
+  O  O9  1  0.97245741  0.82953024  0.17504005  1
+  O  O10  1  0.65895611  0.90026480  0.39796817  1
+  O  O11  1  0.27814597  0.55673665  0.45595545  1

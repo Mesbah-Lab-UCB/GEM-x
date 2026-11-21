@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Cu2BiTe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.19901609
+_cell_length_b   5.81427431
+_cell_length_c   7.63204384
+_cell_angle_alpha   112.63835144
+_cell_angle_beta   105.51881409
+_cell_angle_gamma   90.22406769
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cu2BiTe3
+_chemical_formula_sum   'Cu2 Bi1 Te3'
+_cell_volume   164.50306696
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.31441671  0.42154521  0.48169714  1
+  Cu  Cu1  1  0.75518858  0.06189886  0.80322951  1
+  Bi  Bi2  1  0.01507634  0.78628320  0.19168264  1
+  Te  Te3  1  0.10336164  0.37403962  0.81284589  1
+  Te  Te4  1  0.38100165  0.80258083  0.63432360  1
+  Te  Te5  1  0.70753133  0.15180101  0.29337919  1

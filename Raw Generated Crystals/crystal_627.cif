@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ZrTiV
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.40622425
+_cell_length_b   5.37514496
+_cell_length_c   8.73687649
+_cell_angle_alpha   92.42342377
+_cell_angle_beta   90.66348267
+_cell_angle_gamma   118.74513245
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrTiV
+_chemical_formula_sum   'Zr4 Ti4 V4'
+_cell_volume   222.25314387
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.25057542  0.28666353  0.38956589  1
+  Zr  Zr1  1  0.53465176  0.90605140  0.85928333  1
+  Zr  Zr2  1  0.53665459  0.92430305  0.52010584  1
+  Zr  Zr3  1  0.27112427  0.31240317  0.02435890  1
+  Ti  Ti4  1  0.91939694  0.56312573  0.55728924  1
+  Ti  Ti5  1  0.77266049  0.30110928  0.20534930  1
+  Ti  Ti6  1  0.28350770  0.82270098  0.19601206  1
+  Ti  Ti7  1  0.77487445  0.80348659  0.02427272  1
+  V  V8  1  0.77577955  0.74273920  0.30485290  1
+  V  V9  1  0.50715542  0.38609627  0.78677970  1
+  V  V10  1  0.98175192  0.28829890  0.80311161  1
+  V  V11  1  0.98615980  0.81293488  0.84440142  1

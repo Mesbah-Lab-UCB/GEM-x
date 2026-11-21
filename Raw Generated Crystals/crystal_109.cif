@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ga2Sn2PS5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.00417709
+_cell_length_b   3.96323347
+_cell_length_c   16.39062500
+_cell_angle_alpha   82.67768860
+_cell_angle_beta   83.77118683
+_cell_angle_gamma   59.27952576
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ga2Sn2PS5
+_chemical_formula_sum   'Ga2 Sn2 P1 S5'
+_cell_volume   221.49850124
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.33954382  0.19899714  0.70725566  1
+  Sn  Sn1  1  0.68590659  0.52060628  0.88435584  1
+  Ga  Ga2  1  0.30397838  0.14293610  0.39143109  1
+  Ga  Ga3  1  0.01182205  0.84831387  0.25838828  1
+  P  P4  1  0.77405846  0.59034312  0.13783365  1
+  S  S5  1  0.62536395  0.46186000  0.32544559  1
+  S  S6  1  0.59121090  0.39736444  0.62447071  1
+  S  S7  1  0.93840951  0.74705219  0.46786493  1
+  S  S8  1  0.34849226  0.19317627  0.99881303  1
+  S  S9  1  0.08583708  0.89047712  0.81173193  1

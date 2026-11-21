@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Rb2ZnFe(CN)6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.06680155
+_cell_length_b   7.08852053
+_cell_length_c   7.01279688
+_cell_angle_alpha   59.63865280
+_cell_angle_beta   60.55094528
+_cell_angle_gamma   59.69307327
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2ZnFe(CN)6
+_chemical_formula_sum   'Rb2 Zn1 Fe1 C6 N6'
+_cell_volume   248.14162067
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.87124753  0.33299157  0.62522161  1
+  Rb  Rb1  1  0.36660320  0.78690898  0.14453019  1
+  Zn  Zn2  1  0.58656847  0.06400231  0.38397890  1
+  Fe  Fe3  1  0.15171054  0.56433654  0.87324917  1
+  C  C4  1  0.29712406  0.37032151  0.81528223  1
+  C  C5  1  0.94097316  0.74045891  0.16930777  1
+  C  C6  1  0.91584051  0.38933307  0.16711934  1
+  C  C7  1  0.95184410  0.70790005  0.74944985  1
+  C  C8  1  0.33867028  0.74560887  0.76757604  1
+  C  C9  1  0.36568993  0.35588706  0.67938894  1
+  N  N10  1  0.30957478  0.26729989  0.04748587  1
+  N  N11  1  0.79176944  0.80976367  0.05820378  1
+  N  N12  1  0.39250800  0.25853485  0.40296835  1
+  N  N13  1  0.78107953  0.83558983  0.45537835  1
+  N  N14  1  0.40548676  0.82597065  0.55917221  1
+  N  N15  1  0.76452899  0.26744378  0.10220636  1

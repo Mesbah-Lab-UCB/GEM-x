@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Sr3LaGa3Si5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.25322485
+_cell_length_b   4.26991987
+_cell_length_c   17.42633438
+_cell_angle_alpha   89.84049988
+_cell_angle_beta   89.65478516
+_cell_angle_gamma   118.51480865
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr3LaGa3Si5
+_chemical_formula_sum   'Sr3 La1 Ga3 Si5'
+_cell_volume   278.07680075
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.89282721  0.04011741  0.57841957  1
+  Sr  Sr1  1  0.28151113  0.59846854  0.45583561  1
+  Sr  Sr2  1  0.28309432  0.58198035  0.96091950  1
+  Sr  Sr3  1  0.88369060  0.01791370  0.28929722  1
+  Ga  Ga4  1  0.28653842  0.55462539  0.71338761  1
+  Ga  Ga5  1  0.87037301  0.02720366  0.80066049  1
+  Ga  Ga6  1  0.88395762  0.05100799  0.10058981  1
+  Si  Si7  1  0.64539194  0.14154588  0.71757770  1
+  Si  Si8  1  0.60457456  0.30561167  0.54766721  1
+  Si  Si9  1  0.56681687  0.34828112  0.34368679  1
+  Si  Si10  1  0.58742905  0.32477987  0.88139045  1
+  Si  Si11  1  0.60624105  0.35164148  0.11700103  1

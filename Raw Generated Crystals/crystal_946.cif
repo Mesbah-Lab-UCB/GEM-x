@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Zr2Mo3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.94304180
+_cell_length_b   5.43982935
+_cell_length_c   5.36468410
+_cell_angle_alpha   61.34764099
+_cell_angle_beta   66.26692963
+_cell_angle_gamma   66.06044006
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr2Mo3
+_chemical_formula_sum   'Zr2 Mo3'
+_cell_volume   89.13724613
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.10380583  0.85748971  0.49465227  1
+  Zr  Zr1  1  0.63216639  0.31270766  0.96443939  1
+  Mo  Mo2  1  0.83268279  0.51430082  0.26566073  1
+  Mo  Mo3  1  0.35727862  0.97985381  0.83547556  1
+  Mo  Mo4  1  0.30708694  0.33712617  0.30772716  1

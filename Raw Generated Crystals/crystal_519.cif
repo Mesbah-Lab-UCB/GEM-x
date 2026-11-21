@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_HfCoPt2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.01261520
+_cell_length_b   3.97842979
+_cell_length_c   3.88286853
+_cell_angle_alpha   90.14175415
+_cell_angle_beta   90.86875916
+_cell_angle_gamma   90.00182343
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfCoPt2
+_chemical_formula_sum   'Hf1 Co1 Pt2'
+_cell_volume   61.97844030
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  1  0.70610303  0.73110139  0.11684289  1
+  Pt  Pt1  1  0.73502791  0.30105346  0.59056592  1
+  Pt  Pt2  1  0.21787079  0.88167340  0.62141049  1
+  Co  Co3  1  0.21155672  0.29749840  0.09312969  1

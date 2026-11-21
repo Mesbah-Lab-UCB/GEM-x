@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SmFe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.10752344
+_cell_length_b   5.07283306
+_cell_length_c   8.52380657
+_cell_angle_alpha   72.31268311
+_cell_angle_beta   72.27613068
+_cell_angle_gamma   59.55705643
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmFe3
+_chemical_formula_sum   'Sm3 Fe9'
+_cell_volume   178.32997382
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.24049339  0.56967241  0.68339944  1
+  Sm  Sm1  1  0.50758696  0.86266744  0.79126692  1
+  Sm  Sm2  1  0.25944275  0.62088108  0.27072775  1
+  Fe  Fe3  1  0.74374163  0.07144251  0.29606283  1
+  Fe  Fe4  1  0.74970049  0.59082711  0.28866804  1
+  Fe  Fe5  1  0.23848245  0.08854795  0.28165129  1
+  Fe  Fe6  1  0.62855619  0.18380727  0.51511490  1
+  Fe  Fe7  1  0.95059061  0.33108878  0.52616513  1
+  Fe  Fe8  1  0.93881440  0.80107480  0.52591503  1
+  Fe  Fe9  1  0.93452442  0.30472952  0.92348522  1
+  Fe  Fe10  1  0.91885042  0.81390917  0.93952805  1
+  Fe  Fe11  1  0.51224613  0.26475090  0.94390440  1

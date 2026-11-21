@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Na2O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.71001911
+_cell_length_b   3.65496540
+_cell_length_c   7.48118925
+_cell_angle_alpha   94.78507996
+_cell_angle_beta   96.33531189
+_cell_angle_gamma   89.15793610
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2O
+_chemical_formula_sum   'Na4 O2'
+_cell_volume   100.47239322
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.72518265  0.92657340  0.32776853  1
+  Na  Na1  1  0.25119865  0.43392953  0.10837886  1
+  Na  Na2  1  0.51036912  0.76764023  0.81150675  1
+  Na  Na3  1  0.95297527  0.26453090  0.53608334  1
+  O  O4  1  0.44917822  0.57649803  0.37467515  1
+  O  O5  1  0.05370121  0.09264078  0.90685809  1

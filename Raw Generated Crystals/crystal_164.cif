@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiFeWClO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.13706779
+_cell_length_b   6.79078627
+_cell_length_c   7.20685530
+_cell_angle_alpha   90.43992615
+_cell_angle_beta   92.25376892
+_cell_angle_gamma   90.94408417
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiFeWClO4
+_chemical_formula_sum   'Li2 Fe2 W2 Cl2 O8'
+_cell_volume   251.17189548
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.68109572  0.17582509  0.45053047  1
+  Li  Li1  1  0.40918523  0.69870734  0.83524781  1
+  Fe  Fe2  1  0.09911954  0.22194113  0.68489325  1
+  Fe  Fe3  1  0.67534840  0.67522991  0.21034947  1
+  W  W4  1  0.14634958  0.72189766  0.44912013  1
+  W  W5  1  0.08425845  0.37583783  0.08644907  1
+  Cl  Cl6  1  0.81729865  0.71634769  0.78257865  1
+  Cl  Cl7  1  0.34330526  0.24993218  0.29389721  1
+  O  O8  1  0.30861044  0.55385965  0.57530165  1
+  O  O9  1  0.31381083  0.11493076  0.85118294  1
+  O  O10  1  0.84832752  0.33473811  0.97606498  1
+  O  O11  1  0.85613167  0.24934424  0.60737395  1
+  O  O12  1  0.86365032  0.84630537  0.28217140  1
+  O  O13  1  0.34093255  0.95695609  0.57782775  1
+  O  O14  1  0.30767760  0.66790485  0.09210299  1
+  O  O15  1  0.81428969  0.47042650  0.37059134  1

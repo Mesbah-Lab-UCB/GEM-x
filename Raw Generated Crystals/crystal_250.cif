@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Ba(PdO2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.21917868
+_cell_length_b   6.12500763
+_cell_length_c   6.94539833
+_cell_angle_alpha   116.23247528
+_cell_angle_beta   115.96652985
+_cell_angle_gamma   89.48677826
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba(PdO2)2
+_chemical_formula_sum   'Ba2 Pd4 O8'
+_cell_volume   207.69845722
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.48845714  0.87278813  0.68625546  1
+  Ba  Ba1  1  0.77152908  0.50832069  0.28444171  1
+  Pd  Pd2  1  0.61321795  0.20933902  0.51544559  1
+  Pd  Pd3  1  0.13189979  0.26207465  0.61117792  1
+  Pd  Pd4  1  0.09590439  0.22250265  0.08687481  1
+  Pd  Pd5  1  0.13318755  0.71995419  0.07614235  1
+  O  O6  1  0.69754410  0.80279630  0.95658469  1
+  O  O7  1  0.53274071  0.27427280  0.31933963  1
+  O  O8  1  0.88012791  0.90069312  0.63217676  1
+  O  O9  1  0.34157372  0.39271656  0.57031167  1
+  O  O10  1  0.30156773  0.51483989  0.11594078  1
+  O  O11  1  0.13591045  0.83726692  0.34566620  1
+  O  O12  1  0.80861211  0.29425761  0.79577661  1
+  O  O13  1  0.17984076  0.15479869  0.83205467  1

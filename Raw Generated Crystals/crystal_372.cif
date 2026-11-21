@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_LiCo4CuO9F
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.39299393
+_cell_length_b   3.32428932
+_cell_length_c   18.80392456
+_cell_angle_alpha   91.09390259
+_cell_angle_beta   90.47565460
+_cell_angle_gamma   119.62759399
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCo4CuO9F
+_chemical_formula_sum   'Li1 Co4 Cu1 O9 F1'
+_cell_volume   184.29303410
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.82431424  0.34914553  0.79068482  1
+  Co  Co1  1  0.80299878  0.34025317  0.28452274  1
+  Co  Co2  1  0.79899061  0.36717910  0.59591138  1
+  Co  Co3  1  0.51365942  0.62371290  0.10533324  1
+  Cu  Cu4  1  0.50770169  0.64366758  0.79895049  1
+  Co  Co5  1  0.49287349  0.63472867  0.42632985  1
+  O  O6  1  0.52915752  0.65769851  0.75038242  1
+  O  O7  1  0.50317979  0.66184735  0.20789538  1
+  O  O8  1  0.78218734  0.39264506  0.30892265  1
+  O  O9  1  0.79773623  0.39328840  0.86865497  1
+  O  O10  1  0.48039564  0.66801935  0.54296207  1
+  O  O11  1  0.82454026  0.35735762  0.44509274  1
+  O  O12  1  0.80059505  0.33777347  0.62952745  1
+  O  O13  1  0.80894166  0.38471150  0.11526663  1
+  O  O14  1  0.50707936  0.65446180  0.97350454  1
+  F  F15  1  0.49531883  0.67856914  0.32519871  1

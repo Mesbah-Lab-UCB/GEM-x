@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Sc3Zn5O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.49090004
+_cell_length_b   6.75076771
+_cell_length_c   6.80890417
+_cell_angle_alpha   76.66107178
+_cell_angle_beta   72.21765900
+_cell_angle_gamma   71.96952820
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc3Zn5O10
+_chemical_formula_sum   'Sc3 Zn5 O10'
+_cell_volume   225.93093626
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc  Sc0  1  0.19313458  0.40772673  0.90972805  1
+  Sc  Sc1  1  0.18499698  0.86943907  0.38856474  1
+  Sc  Sc2  1  0.67271721  0.39691535  0.38809711  1
+  Zn  Zn3  1  0.62639731  0.88521874  0.93143725  1
+  Zn  Zn4  1  0.60897022  0.84743947  0.40135297  1
+  Zn  Zn5  1  0.16701162  0.40961224  0.58849776  1
+  Zn  Zn6  1  0.16170703  0.87028813  0.88258576  1
+  Zn  Zn7  1  0.62868524  0.38491887  0.86512494  1
+  O  O8  1  0.84915346  0.59538615  0.71735668  1
+  O  O9  1  0.43077067  0.15686366  0.16096245  1
+  O  O10  1  0.87288588  0.20245983  0.18201587  1
+  O  O11  1  0.40807101  0.60876596  0.67332840  1
+  O  O12  1  0.08660571  0.17205805  0.71249700  1
+  O  O13  1  0.56103867  0.21607827  0.68127155  1
+  O  O14  1  0.40203965  0.69635707  0.14308059  1
+  O  O15  1  0.85752571  0.65520930  0.17623019  1
+  O  O16  1  0.78912115  0.88849378  0.48126686  1
+  O  O17  1  0.26089412  0.38992187  0.39477009  1

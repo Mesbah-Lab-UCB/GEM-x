@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba4Tl13Hg3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.15895557
+_cell_length_b   7.33272886
+_cell_length_c   19.05717468
+_cell_angle_alpha   80.02451324
+_cell_angle_beta   81.76715088
+_cell_angle_gamma   72.53771973
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba4Tl13Hg3
+_chemical_formula_sum   'Ba4 Tl13 Hg3'
+_cell_volume   674.09800447
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.89503789  0.94111431  0.51111066  1
+  Ba  Ba1  1  0.36383808  0.44828832  0.83189875  1
+  Ba  Ba2  1  0.13557827  0.17084514  0.33252662  1
+  Ba  Ba3  1  0.68753302  0.96249819  0.89996475  1
+  Tl  Tl4  1  0.82905352  0.32553959  0.61925864  1
+  Tl  Tl5  1  0.25681508  0.76565820  0.21491960  1
+  Tl  Tl6  1  0.50850499  0.78600496  0.70459604  1
+  Tl  Tl7  1  0.57422411  0.35425025  0.11893168  1
+  Tl  Tl8  1  0.27151161  0.61599350  0.42126641  1
+  Tl  Tl9  1  0.77559704  0.54555631  0.32722139  1
+  Tl  Tl10  1  0.64472097  0.57731104  0.51314533  1
+  Tl  Tl11  1  0.20205413  0.66717505  1.01264858  1
+  Tl  Tl12  1  0.72573996  0.25026998  0.75098294  1
+  Tl  Tl13  1  0.06029096  0.63314736  0.69802225  1
+  Tl  Tl14  1  0.22005969  0.14423475  0.12825873  1
+  Tl  Tl15  1  0.46536177  0.27245861  0.42375463  1
+  Tl  Tl16  1  0.81303775  0.80979538  0.13246010  1
+  Hg  Hg17  1  0.89292210  0.30552244  0.91770858  1
+  Hg  Hg18  1  0.16205093  0.93357861  0.61983186  1
+  Hg  Hg19  1  0.68011844  0.27063867  0.24436055  1

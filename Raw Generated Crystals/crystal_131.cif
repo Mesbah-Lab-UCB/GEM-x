@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Cs2MnFe(CN)6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.17184830
+_cell_length_b   7.18960333
+_cell_length_c   7.12533236
+_cell_angle_alpha   59.97245026
+_cell_angle_beta   60.41083145
+_cell_angle_gamma   60.15851593
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2MnFe(CN)6
+_chemical_formula_sum   'Cs2 Mn1 Fe1 C6 N6'
+_cell_volume   260.84710718
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.00141236  0.19617274  0.29239863  1
+  Cs  Cs1  1  0.46378496  0.65663564  0.79695582  1
+  Mn  Mn2  1  0.77107006  0.92548037  0.98098254  1
+  Fe  Fe3  1  0.25141540  0.40536100  0.56271410  1
+  C  C4  1  0.06610700  0.59273618  0.32807767  1
+  C  C5  1  0.06803566  0.60056365  0.68051785  1
+  C  C6  1  0.44414222  0.19884339  0.32262564  1
+  C  C7  1  0.40693152  0.56532121  0.31498629  1
+  C  C8  1  0.43486190  0.23918940  0.68135762  1
+  C  C9  1  0.07693036  0.22783855  0.70870155  1
+  N  N10  1  0.40104690  0.81928468  0.46364921  1
+  N  N11  1  0.80096579  0.80416405  0.32009438  1
+  N  N12  1  0.48265558  0.20005092  0.86830056  1
+  N  N13  1  0.82125401  0.83637381  0.85680163  1
+  N  N14  1  0.81654668  0.20325282  0.50258017  1
+  N  N15  1  0.84906155  0.19997963  0.89289737  1

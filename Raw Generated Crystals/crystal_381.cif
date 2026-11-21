@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_BaP2PbO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.08354235
+_cell_length_b   5.05277109
+_cell_length_c   7.74181175
+_cell_angle_alpha   86.52275848
+_cell_angle_beta   86.87947083
+_cell_angle_gamma   65.47064972
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaP2PbO8
+_chemical_formula_sum   'Ba1 P2 Pb1 O8'
+_cell_volume   180.48217983
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.22038840  0.70155895  0.47795567  1
+  Pb  Pb1  1  0.25218183  0.60104656  0.94330966  1
+  P  P2  1  0.77337635  0.27870208  0.24340127  1
+  P  P3  1  0.54463327  0.05575105  0.79174280  1
+  O  O4  1  0.56044817  0.23641676  0.36577135  1
+  O  O5  1  0.44321516  0.76984572  0.70555478  1
+  O  O6  1  0.92735946  0.53869992  0.27158833  1
+  O  O7  1  0.41348916  0.27651072  0.73334181  1
+  O  O8  1  0.68340063  0.35173208  0.94051278  1
+  O  O9  1  0.88154739  0.78106296  0.76205134  1
+  O  O10  1  0.04376468  0.18713266  0.19197072  1
+  O  O11  1  0.47995824  0.76221323  0.13881075  1

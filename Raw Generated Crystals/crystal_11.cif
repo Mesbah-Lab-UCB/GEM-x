@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Na2TiBO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.88692737
+_cell_length_b   4.96722841
+_cell_length_c   7.04446459
+_cell_angle_alpha   71.95070648
+_cell_angle_beta   74.87632751
+_cell_angle_gamma   65.94182587
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na2TiBO5
+_chemical_formula_sum   'Na2 Ti1 B1 O5'
+_cell_volume   116.65524857
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.79549992  0.29944593  0.22976957  1
+  Na  Na1  1  0.15846539  0.38226420  0.78188938  1
+  Ti  Ti2  1  0.46057755  0.91552556  0.46160609  1
+  B  B3  1  0.34759864  0.57713389  0.03496458  1
+  O  O4  1  0.62239552  0.78755653  0.62088895  1
+  O  O5  1  0.24139698  0.49959651  0.36908951  1
+  O  O6  1  0.24957688  0.57358956  0.95639449  1
+  O  O7  1  0.91439164  0.12510808  0.60608298  1
+  O  O8  1  0.64206779  0.76543939  0.20765789  1

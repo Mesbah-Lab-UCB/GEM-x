@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Ge2Pt7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.79632926
+_cell_length_b   6.62307310
+_cell_length_c   6.96257925
+_cell_angle_alpha   119.94022369
+_cell_angle_beta   107.67510223
+_cell_angle_gamma   90.25926971
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ge2Pt7
+_chemical_formula_sum   'Ge2 Pt7'
+_cell_volume   141.93325337
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.04430428  0.11560941  0.07415256  1
+  Ge  Ge1  1  0.76125467  0.59303558  0.38581955  1
+  Pt  Pt2  1  0.23836306  0.48086601  0.89093661  1
+  Pt  Pt3  1  0.58055687  0.77776450  0.08331180  1
+  Pt  Pt4  1  0.84597069  0.79428762  0.83482862  1
+  Pt  Pt5  1  0.33906117  0.85930252  0.47945714  1
+  Pt  Pt6  1  0.35092941  0.33987296  0.42231593  1
+  Pt  Pt7  1  0.89043057  0.20696351  0.47734052  1
+  Pt  Pt8  1  0.56324023  0.20707396  0.85771430  1

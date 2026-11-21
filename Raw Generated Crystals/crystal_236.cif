@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_BaY2NiO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.98735809
+_cell_length_b   5.55456066
+_cell_length_c   6.64282942
+_cell_angle_alpha   114.33863831
+_cell_angle_beta   107.14373016
+_cell_angle_gamma   89.80731964
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaY2NiO5
+_chemical_formula_sum   'Ba1 Y2 Ni1 O5'
+_cell_volume   126.90942788
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.79401928  0.54155523  0.96415204  1
+  Y  Y1  1  0.06478830  0.42659336  0.49748451  1
+  Y  Y2  1  0.58693588  0.92515242  0.55466604  1
+  Ni  Ni3  1  0.33944848  0.11725430  0.98232901  1
+  O  O4  1  0.90046835  0.84212053  0.32115331  1
+  O  O5  1  0.49838743  0.19546843  0.27543196  1
+  O  O6  1  0.21303456  0.26008791  0.77862704  1
+  O  O7  1  0.56226587  0.59613550  0.57196319  1
+  O  O8  1  0.15999985  0.81850213  0.78456211  1

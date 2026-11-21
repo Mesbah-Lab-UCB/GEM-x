@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_TiSnPt6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95738459
+_cell_length_b   3.95949793
+_cell_length_c   8.20046329
+_cell_angle_alpha   89.84864807
+_cell_angle_beta   90.43983459
+_cell_angle_gamma   90.47543335
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiSnPt6
+_chemical_formula_sum   'Ti1 Sn1 Pt6'
+_cell_volume   128.48652263
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.53639537  0.75020659  0.63262784  1
+  Sn  Sn1  1  0.53524214  0.73882097  0.11018808  1
+  Pt  Pt2  1  0.01669338  0.27889854  0.12058024  1
+  Pt  Pt3  1  0.03770738  0.26715976  0.61438662  1
+  Pt  Pt4  1  0.04925263  0.75297970  0.33756417  1
+  Pt  Pt5  1  0.06147562  0.71654505  0.87827677  1
+  Pt  Pt6  1  0.54981947  0.27372041  0.35609159  1
+  Pt  Pt7  1  0.52182615  0.27669472  0.83734131  1

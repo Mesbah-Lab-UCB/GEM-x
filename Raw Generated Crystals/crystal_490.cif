@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Ti4GaS8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.06523466
+_cell_length_b   7.03106689
+_cell_length_c   7.11717606
+_cell_angle_alpha   60.99391174
+_cell_angle_beta   60.76253128
+_cell_angle_gamma   60.18272400
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ti4GaS8
+_chemical_formula_sum   'Ti4 Ga1 S8'
+_cell_volume   253.62249493
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.69997787  0.51104063  0.90951610  1
+  Ti  Ti1  1  0.70503759  0.91806579  0.93375635  1
+  Ti  Ti2  1  0.73263782  0.20281497  0.43751001  1
+  Ti  Ti3  1  0.18417281  0.74252307  0.91559744  1
+  Ga  Ga4  1  0.31179667  0.58276272  0.34645110  1
+  S  S5  1  0.86808461  0.86572206  0.60218817  1
+  S  S6  1  0.85125381  0.34398019  0.60358495  1
+  S  S7  1  0.86361742  0.37161210  0.83790225  1
+  S  S8  1  0.86155832  0.33522165  0.24779920  1
+  S  S9  1  0.39523581  0.37075019  0.80231428  1
+  S  S10  1  0.39721233  0.94900811  0.83179492  1
+  S  S11  1  0.42534608  0.70966041  0.32537192  1
+  S  S12  1  0.42399150  0.97475797  0.36492479  1

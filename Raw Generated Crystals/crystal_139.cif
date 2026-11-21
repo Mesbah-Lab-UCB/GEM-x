@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiAgI4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.29736614
+_cell_length_b   8.33117867
+_cell_length_c   8.48565388
+_cell_angle_alpha   61.48179245
+_cell_angle_beta   61.86801147
+_cell_angle_gamma   61.33489990
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiAgI4
+_chemical_formula_sum   'Li2 Ag2 I8'
+_cell_volume   429.29332723
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.59861690  0.86131805  0.48688331  1
+  Li  Li1  1  0.10375255  0.35367700  0.97400999  1
+  Ag  Ag2  1  0.36300957  0.72043920  0.11950248  1
+  Ag  Ag3  1  0.86565369  0.10593979  0.64476681  1
+  I  I4  1  0.54813915  0.21412367  0.29395378  1
+  I  I5  1  0.54503059  0.66622525  0.79395962  1
+  I  I6  1  0.09851332  0.65819120  0.76865608  1
+  I  I7  1  0.12346341  0.17512214  0.78831667  1
+  I  I8  1  0.09341517  0.64391905  0.30446041  1
+  I  I9  1  0.07977860  0.16677415  0.29898113  1
+  I  I10  1  0.54152441  0.22794861  0.72861755  1
+  I  I11  1  0.56814325  0.56571484  0.37459037  1

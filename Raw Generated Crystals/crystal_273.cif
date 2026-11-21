@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_ScPt3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.71977329
+_cell_length_b   5.63502693
+_cell_length_c   9.52160358
+_cell_angle_alpha   89.65608215
+_cell_angle_beta   90.48812103
+_cell_angle_gamma   119.86396027
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ScPt3
+_chemical_formula_sum   'Sc4 Pt12'
+_cell_volume   266.12924141
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc  Sc0  1  0.26205257  0.80508316  0.89950448  1
+  Sc  Sc1  1  0.47342974  0.18340749  0.46478656  1
+  Sc  Sc2  1  0.62815773  0.07482462  0.05473216  1
+  Sc  Sc3  1  0.99384964  0.47178411  0.50277150  1
+  Pt  Pt4  1  0.73729718  0.87155485  0.34136701  1
+  Pt  Pt5  1  0.87851220  0.26128963  0.87685287  1
+  Pt  Pt6  1  0.21866153  0.82428181  0.32757905  1
+  Pt  Pt7  1  0.50489640  0.56372976  0.83740413  1
+  Pt  Pt8  1  0.19650792  0.20101702  0.27485722  1
+  Pt  Pt9  1  0.91153991  0.74464917  0.74971360  1
+  Pt  Pt10  1  0.91617239  0.71356189  0.08757000  1
+  Pt  Pt11  1  0.47751766  0.16370241  0.77034390  1
+  Pt  Pt12  1  0.78503859  0.29212856  0.28043899  1
+  Pt  Pt13  1  0.50625032  0.69672668  0.58899766  1
+  Pt  Pt14  1  0.46531361  0.52797198  0.11939965  1
+  Pt  Pt15  1  0.98149776  0.07078706  0.61985558  1

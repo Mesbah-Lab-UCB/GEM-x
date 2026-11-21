@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiGe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.70450926
+_cell_length_b   4.26817656
+_cell_length_c   5.22186518
+_cell_angle_alpha   111.34263611
+_cell_angle_beta   90.89667511
+_cell_angle_gamma   89.85264587
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiGe
+_chemical_formula_sum   'Li2 Ge2'
+_cell_volume   76.89338025
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.78466749  0.11598828  0.27014810  1
+  Li  Li1  1  0.27969861  0.86861670  0.87625587  1
+  Ge  Ge2  1  0.78648567  0.41373062  0.83071625  1
+  Ge  Ge3  1  0.29100305  0.54171097  0.43749422  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_NiGe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.03800488
+_cell_length_b   4.93646336
+_cell_length_c   5.77844048
+_cell_angle_alpha   97.10339355
+_cell_angle_beta   106.81534576
+_cell_angle_gamma   89.73867035
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NiGe
+_chemical_formula_sum   'Ni4 Ge4'
+_cell_volume   109.35391922
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.13997285  0.77762151  0.25015545  1
+  Ni  Ni1  1  0.93799245  0.64296442  0.78790092  1
+  Ni  Ni2  1  0.43436891  0.33181196  0.09569583  1
+  Ni  Ni3  1  0.62484044  0.15142484  0.60611719  1
+  Ge  Ge4  1  0.18019901  0.15288299  0.83363998  1
+  Ge  Ge5  1  0.65274763  0.83962828  0.12328792  1
+  Ge  Ge6  1  0.45466977  0.62510729  0.63981259  1
+  Ge  Ge7  1  0.90744519  0.37612009  0.35151234  1

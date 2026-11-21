@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NaNiF3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.07025576
+_cell_length_b   5.13467550
+_cell_length_c   7.22494555
+_cell_angle_alpha   90.22278595
+_cell_angle_beta   89.50950623
+_cell_angle_gamma   107.21202087
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaNiF3
+_chemical_formula_sum   'Na2 Ni2 F6'
+_cell_volume   108.79464234
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.69542336  0.16302396  0.93807501  1
+  Na  Na1  1  0.76051372  0.18672070  0.45864573  1
+  Ni  Ni2  1  0.21704964  0.64761823  0.20835975  1
+  Ni  Ni3  1  0.23594013  0.67044306  0.66390252  1
+  F  F4  1  0.70713389  0.66031325  0.31688356  1
+  F  F5  1  0.92941618  0.39884818  0.72766364  1
+  F  F6  1  0.49041897  0.46845880  0.52916968  1
+  F  F7  1  0.47635031  0.46979380  0.07023360  1
+  F  F8  1  0.15699494  0.87102389  0.89749587  1
+  F  F9  1  0.27407104  0.95080173  0.21981683  1

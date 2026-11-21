@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_MgHgO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.30949736
+_cell_length_b   3.33401823
+_cell_length_c   6.43195534
+_cell_angle_alpha   76.10056305
+_cell_angle_beta   75.57111359
+_cell_angle_gamma   60.58601761
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgHgO2
+_chemical_formula_sum   'Mg1 Hg1 O2'
+_cell_volume   59.28429736
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.56380457  0.83325613  0.40114188  1
+  Hg  Hg1  1  0.12324854  0.48433006  0.83376855  1
+  O  O2  1  0.74836802  0.10501964  0.29251158  1
+  O  O3  1  0.84233594  0.26420173  0.67960525  1

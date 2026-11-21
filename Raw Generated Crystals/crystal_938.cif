@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_BaSmCO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.78809118
+_cell_length_b   4.74326038
+_cell_length_c   11.50372028
+_cell_angle_alpha   96.13945007
+_cell_angle_beta   95.86351776
+_cell_angle_gamma   106.76025391
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaSmCO5
+_chemical_formula_sum   'Ba2 Sm2 C2 O10'
+_cell_volume   246.29043045
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.82068765  0.97000438  0.15208229  1
+  Ba  Ba1  1  0.32940730  0.51505792  0.63812149  1
+  Sm  Sm2  1  0.09839518  0.58997846  0.36438841  1
+  Sm  Sm3  1  0.51102424  0.12950075  0.87249255  1
+  C  C4  1  0.55012608  0.09570289  0.39970779  1
+  C  C5  1  0.09890232  0.57356274  0.91918218  1
+  O  O6  1  0.82111263  0.48487255  0.20014846  1
+  O  O7  1  0.35763296  0.94462252  0.71938628  1
+  O  O8  1  0.39946568  0.44080532  0.40034306  1
+  O  O9  1  0.87693381  0.75495303  0.87650073  1
+  O  O10  1  0.35750240  0.46039039  0.14766964  1
+  O  O11  1  0.62977570  0.13059767  0.48312259  1
+  O  O12  1  0.36444008  0.96811056  0.21898149  1
+  O  O13  1  0.90172577  0.24755326  0.88340014  1
+  O  O14  1  0.36151147  0.51100326  0.88218945  1
+  O  O15  1  0.84687209  0.97088319  0.40485761  1

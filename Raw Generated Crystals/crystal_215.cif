@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Na6In2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.42118311
+_cell_length_b   5.80637550
+_cell_length_c   6.97228479
+_cell_angle_alpha   91.20697021
+_cell_angle_beta   91.86308289
+_cell_angle_gamma   93.96945953
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na6In2O7
+_chemical_formula_sum   'Na6 In2 O7'
+_cell_volume   218.76751120
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.50681823  0.74357069  0.32006145  1
+  Na  Na1  1  0.92037272  0.25528869  0.77386856  1
+  Na  Na2  1  0.17031147  0.70472950  0.05574090  1
+  Na  Na3  1  0.40762192  0.25700754  0.55463076  1
+  Na  Na4  1  0.55294245  0.66041315  0.77866691  1
+  Na  Na5  1  0.88901383  0.23334354  0.32596564  1
+  In  In6  1  0.44000489  0.22609326  0.98392075  1
+  In  In7  1  0.95568216  0.73354769  0.52145702  1
+  O  O8  1  0.29956925  0.44995445  0.92867112  1
+  O  O9  1  0.59774852  0.07573254  0.72770321  1
+  O  O10  1  0.71235073  0.91637468  0.06716543  1
+  O  O11  1  0.22917226  0.66817307  0.53132099  1
+  O  O12  1  0.79695213  0.49583349  0.53748214  1
+  O  O13  1  0.22965179  0.12668890  0.19079700  1
+  O  O14  1  0.78013361  0.45467979  0.08492879  1

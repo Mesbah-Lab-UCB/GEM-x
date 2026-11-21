@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Nd(MgRu)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.59239340
+_cell_length_b   4.89395523
+_cell_length_c   9.69579601
+_cell_angle_alpha   90.27947998
+_cell_angle_beta   89.90661621
+_cell_angle_gamma   115.55916595
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nd(MgRu)2
+_chemical_formula_sum   'Nd2 Mg4 Ru4'
+_cell_volume   196.58545144
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nd  Nd0  1  0.90394592  0.37487310  0.62044877  1
+  Nd  Nd1  1  0.94537234  0.36806291  0.19427921  1
+  Mg  Mg2  1  0.60200083  0.71204901  0.69751191  1
+  Mg  Mg3  1  0.61688334  0.73353744  0.10119981  1
+  Mg  Mg4  1  0.64091235  0.86939663  0.35116506  1
+  Mg  Mg5  1  0.29926029  1.00117588  0.64853817  1
+  Ru  Ru6  1  0.29519516  0.99605364  0.30004525  1
+  Ru  Ru7  1  0.29859161  1.00345469  0.93187046  1
+  Ru  Ru8  1  0.65104795  0.61174703  0.44980407  1
+  Ru  Ru9  1  0.65295148  0.49343270  0.89440000  1

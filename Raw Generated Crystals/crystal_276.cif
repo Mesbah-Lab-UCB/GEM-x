@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Zr3Fe(CuS4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.16208935
+_cell_length_b   7.15706921
+_cell_length_c   7.31367683
+_cell_angle_alpha   61.45425797
+_cell_angle_beta   61.44001007
+_cell_angle_gamma   60.43809891
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zr3Fe(CuS4)2
+_chemical_formula_sum   'Zr3 Fe1 Cu2 S8'
+_cell_volume   271.66514955
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.79506725  0.71674889  0.66709065  1
+  Zr  Zr1  1  0.79276413  0.24971740  0.20567372  1
+  Zr  Zr2  1  0.32656640  0.67277324  0.66002822  1
+  Fe  Fe3  1  0.32982552  0.72812498  0.23431274  1
+  Cu  Cu4  1  0.32154503  0.17174196  0.67341334  1
+  Cu  Cu5  1  0.80577421  0.64359087  0.23485276  1
+  S  S6  1  0.08929500  0.47502297  0.44233054  1
+  S  S7  1  0.10376476  0.45946410  0.94560599  1
+  S  S8  1  0.55787325  0.48616844  0.44454101  1
+  S  S9  1  0.56865859  0.45462677  0.95314223  1
+  S  S10  1  0.07485667  0.93679708  0.93899262  1
+  S  S11  1  0.06747128  0.94333738  0.45785856  1
+  S  S12  1  0.55284745  0.92767221  0.97504503  1
+  S  S13  1  0.54456133  0.94056082  0.44552848  1

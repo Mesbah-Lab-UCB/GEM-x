@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_H4PdNO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.63719559
+_cell_length_b   5.81395102
+_cell_length_c   7.32770014
+_cell_angle_alpha   112.48178101
+_cell_angle_beta   109.07594299
+_cell_angle_gamma   92.49249268
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   H4PdNO4
+_chemical_formula_sum   'Pd2 H8 N2 O8'
+_cell_volume   205.78364754
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pd  Pd0  1  0.33899185  0.54135644  0.69243085  1
+  Pd  Pd1  1  0.23249151  0.48823875  0.12451425  1
+  H  H2  1  0.59550256  0.08705822  0.35321677  1
+  H  H3  1  0.76429379  0.81368363  0.14368685  1
+  H  H4  1  0.07801145  0.91905689  0.25514403  1
+  H  H5  1  0.64896101  0.81641632  0.60013807  1
+  H  H6  1  0.73481476  0.47240734  0.48073715  1
+  H  H7  1  0.07643789  0.63276386  0.42806944  1
+  H  H8  1  0.30448079  0.13112330  0.42098221  1
+  H  H9  1  0.82729125  0.31609434  0.97028327  1
+  N  N10  1  0.54264367  0.94880795  0.47992635  1
+  N  N11  1  0.21207526  0.60560060  0.49610883  1
+  O  O12  1  0.75661927  0.51896983  0.24703380  1
+  O  O13  1  0.37461889  0.56136745  0.95347154  1
+  O  O14  1  0.90204430  0.95962942  0.17310891  1
+  O  O15  1  0.40803942  0.12084819  0.92583996  1
+  O  O16  1  0.40811795  0.31573537  0.35772216  1
+  O  O17  1  0.86752975  0.74808049  0.68594879  1
+  O  O18  1  0.84960502  0.43479246  0.88606882  1
+  O  O19  1  0.05594370  0.29329753  0.64990008  1

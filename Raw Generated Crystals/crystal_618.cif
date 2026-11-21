@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_ErFeO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.31369734
+_cell_length_b   5.55558443
+_cell_length_c   7.66374826
+_cell_angle_alpha   90.16751099
+_cell_angle_beta   90.77247620
+_cell_angle_gamma   90.37722778
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErFeO3
+_chemical_formula_sum   'Er4 Fe4 O12'
+_cell_volume   226.21267780
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.09753504  0.08842454  0.72994661  1
+  Er  Er1  1  0.12116601  0.98021340  0.27747744  1
+  Er  Er2  1  0.63638043  0.54004723  0.43961042  1
+  Er  Er3  1  0.61129844  0.47644868  0.93222332  1
+  Fe  Fe4  1  0.62067050  0.98322690  0.18774164  1
+  Fe  Fe5  1  0.14017028  0.59771872  0.67975104  1
+  Fe  Fe6  1  0.60961741  0.96061140  0.68395448  1
+  Fe  Fe7  1  0.13116959  0.49303827  0.17202578  1
+  O  O8  1  0.28151280  0.90656173  0.90192205  1
+  O  O9  1  0.07982370  0.44166833  0.92121041  1
+  O  O10  1  0.39677602  0.90031874  0.52156180  1
+  O  O11  1  0.74305093  0.13443944  0.94922197  1
+  O  O12  1  0.84085667  0.65337378  0.19405362  1
+  O  O13  1  0.89928412  0.30565777  0.46196330  1
+  O  O14  1  0.47582504  0.31091273  0.71233439  1
+  O  O15  1  0.41514799  0.70111293  0.16436693  1
+  O  O16  1  0.82837790  0.89001417  0.46786150  1
+  O  O17  1  0.23599105  0.54846174  0.43387660  1
+  O  O18  1  0.76799041  0.67696118  0.73741031  1
+  O  O19  1  0.45732862  0.28853679  0.22020437  1

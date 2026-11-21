@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_NdB2Rh2C
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.84423280
+_cell_length_b   3.86651540
+_cell_length_c   5.97137117
+_cell_angle_alpha   108.87437439
+_cell_angle_beta   108.31523895
+_cell_angle_gamma   89.75276184
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdB2Rh2C
+_chemical_formula_sum   'Nd1 B2 Rh2 C1'
+_cell_volume   79.26072107
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nd  Nd0  1  0.83381748  0.87904894  0.08938069  1
+  B  B1  1  0.49520743  0.53281516  0.41275629  1
+  B  B2  1  0.16800292  0.25848967  0.79983068  1
+  Rh  Rh3  1  0.59091282  0.16967803  0.60510772  1
+  Rh  Rh4  1  0.09705438  0.60612214  0.61594623  1
+  C  C5  1  0.37703282  0.35153836  0.12372781  1

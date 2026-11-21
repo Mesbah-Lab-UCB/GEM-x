@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Tm2NiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.51006651
+_cell_length_b   5.50440836
+_cell_length_c   6.49673986
+_cell_angle_alpha   111.38783264
+_cell_angle_beta   96.55261230
+_cell_angle_gamma   89.51373291
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tm2NiO4
+_chemical_formula_sum   'Tm4 Ni2 O8'
+_cell_volume   182.15864599
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tm  Tm0  1  0.60190201  0.39959860  0.07547268  1
+  Tm  Tm1  1  0.24631400  0.56509566  0.50768697  1
+  Tm  Tm2  1  0.68315089  0.09702098  0.48054159  1
+  Tm  Tm3  1  0.08868216  0.88398671  0.07724582  1
+  Ni  Ni4  1  0.57776660  0.85225642  0.84408659  1
+  Ni  Ni5  1  0.09287742  0.39088094  0.83585626  1
+  O  O6  1  0.85803008  0.65833783  0.35288325  1
+  O  O7  1  0.36037153  0.27711457  0.31045508  1
+  O  O8  1  0.82341605  0.19498631  0.31698453  1
+  O  O9  1  0.39951891  0.79089093  0.34211427  1
+  O  O10  1  0.84010798  0.68863523  0.80672830  1
+  O  O11  1  0.81416601  0.27148625  0.81224519  1
+  O  O12  1  0.40151030  0.61362410  0.86063677  1
+  O  O13  1  0.35812742  0.15096940  0.80387652  1

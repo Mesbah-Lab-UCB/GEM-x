@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_KSr(BiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.00804806
+_cell_length_b   6.00139284
+_cell_length_c   5.96922922
+_cell_angle_alpha   119.27910614
+_cell_angle_beta   119.17236328
+_cell_angle_gamma   89.32959747
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KSr(BiO3)2
+_chemical_formula_sum   'K1 Sr1 Bi2 O6'
+_cell_volume   156.49211713
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.93507838  0.20969383  0.83396304  1
+  Sr  Sr1  1  0.41354302  0.68239129  0.83579320  1
+  Bi  Bi2  1  0.42516851  1.00219512  0.32898042  1
+  Bi  Bi3  1  0.82977843  0.56431758  0.34382814  1
+  O  O4  1  0.15113246  0.23163719  0.60603905  1
+  O  O5  1  0.91032398  0.68938410  0.70510519  1
+  O  O6  1  0.15397178  0.76847088  0.21497732  1
+  O  O7  1  0.66905779  0.08237868  0.12344431  1
+  O  O8  1  0.25543660  0.36323357  0.12228121  1
+  O  O9  1  0.60394907  0.36675394  0.60557365  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Rb2NaCeCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.69592381
+_cell_length_b   7.63345718
+_cell_length_c   7.64682770
+_cell_angle_alpha   59.65510559
+_cell_angle_beta   60.50057983
+_cell_angle_gamma   60.09613037
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2NaCeCl6
+_chemical_formula_sum   'Rb2 Na1 Ce1 Cl6'
+_cell_volume   318.21924546
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.62987465  0.58877206  0.66902643  1
+  Rb  Rb1  1  0.14813074  0.13972013  0.22638181  1
+  Na  Na2  1  0.86764878  0.79669714  0.94303715  1
+  Ce  Ce3  1  0.35994461  0.34910470  0.47862518  1
+  Cl  Cl4  1  0.61626905  0.10823972  0.68977147  1
+  Cl  Cl5  1  0.60030127  0.56183112  0.22394000  1
+  Cl  Cl6  1  0.15338829  0.58293402  0.22642629  1
+  Cl  Cl7  1  0.61205512  0.09501744  0.22447829  1
+  Cl  Cl8  1  0.15535888  0.58098030  0.67567790  1
+  Cl  Cl9  1  0.15252292  0.10591490  0.67690760  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_CaMnV4(FeO6)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.18301201
+_cell_length_b   6.22160912
+_cell_length_c   6.56177139
+_cell_angle_alpha   108.94953156
+_cell_angle_beta   108.02465057
+_cell_angle_gamma   108.84443665
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaMnV4(FeO6)2
+_chemical_formula_sum   'Ca1 Mn1 V4 Fe2 O12'
+_cell_volume   200.28267191
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.61620879  0.30228060  0.12213500  1
+  Mn  Mn1  1  0.15267226  0.28508264  0.57507765  1
+  V  V2  1  0.62584108  0.70706320  0.63286734  1
+  V  V3  1  0.67615420  0.27795151  0.55127048  1
+  V  V4  1  0.17162901  0.84078258  0.56113511  1
+  V  V5  1  0.18337882  0.36105978  0.12989950  1
+  Fe  Fe6  1  0.64422727  0.73934013  0.13806984  1
+  Fe  Fe7  1  0.15078899  0.87731153  0.14433835  1
+  O  O8  1  0.73569620  0.67155719  0.44085884  1
+  O  O9  1  0.90047979  0.64163953  0.17547075  1
+  O  O10  1  0.38262033  0.81192946  0.41610873  1
+  O  O11  1  0.45256990  0.13612719  0.79174751  1
+  O  O12  1  0.82118249  0.10482886  0.61175740  1
+  O  O13  1  0.37536857  0.25138837  0.31959721  1
+  O  O14  1  0.95741755  0.85026467  0.92995512  1
+  O  O15  1  0.45794347  0.79078960  0.06618577  1
+  O  O16  1  0.17796960  0.38101873  0.83600736  1
+  O  O17  1  0.23436837  0.61299902  0.64195836  1
+  O  O18  1  0.89617741  0.14152293  0.25520527  1
+  O  O19  1  0.59491849  0.47335276  0.72890067  1

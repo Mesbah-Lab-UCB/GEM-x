@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_NbSnPd2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.61404133
+_cell_length_b   4.56846666
+_cell_length_c   4.58153486
+_cell_angle_alpha   59.89595795
+_cell_angle_beta   60.43517303
+_cell_angle_gamma   59.78523254
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbSnPd2
+_chemical_formula_sum   'Nb1 Sn1 Pd2'
+_cell_volume   68.34354998
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.18076068  0.39477298  0.68559563  1
+  Sn  Sn1  1  0.65332949  0.89747959  0.22188234  1
+  Pd  Pd2  1  0.41221705  0.66325957  0.88704860  1
+  Pd  Pd3  1  0.91231799  0.18991880  0.45930904  1

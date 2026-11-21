@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_SrNbO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.60259676
+_cell_length_b   5.58345747
+_cell_length_c   9.82079315
+_cell_angle_alpha   74.02983856
+_cell_angle_beta   73.50949860
+_cell_angle_gamma   59.71023178
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrNbO3
+_chemical_formula_sum   'Sr4 Nb4 O12'
+_cell_volume   251.11047217
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.37725627  0.17956245  0.24461475  1
+  Sr  Sr1  1  0.89221919  0.66748667  0.88168532  1
+  Sr  Sr2  1  0.15388961  0.80537713  0.49452889  1
+  Sr  Sr3  1  0.60234225  0.39674449  0.79092401  1
+  Nb  Nb4  1  0.08744556  0.68995166  0.08538258  1
+  Nb  Nb5  1  0.51964527  0.10767337  0.56114817  1
+  Nb  Nb6  1  0.37311447  1.00152707  0.86362952  1
+  Nb  Nb7  1  0.79516912  0.49454814  0.39185712  1
+  O  O8  1  0.12841676  0.40751630  0.67354959  1
+  O  O9  1  0.69793677  0.84059274  0.21894379  1
+  O  O10  1  0.89595985  0.68625897  0.46764350  1
+  O  O11  1  0.41091889  0.19687152  0.89721054  1
+  O  O12  1  0.14045760  0.78851777  0.81795925  1
+  O  O13  1  0.63223219  0.37307310  0.27371132  1
+  O  O14  1  0.79247618  0.14003168  0.56778878  1
+  O  O15  1  0.30204338  0.61594582  0.23979981  1
+  O  O16  1  0.48894459  0.62494415  0.55030656  1
+  O  O17  1  0.92644465  0.19869158  0.15207344  1
+  O  O18  1  0.33817893  0.17667520  0.48267996  1
+  O  O19  1  0.58472323  0.72347754  0.89302135  1

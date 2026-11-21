@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_SmCdHg2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.14649153
+_cell_length_b   5.13637161
+_cell_length_c   5.06937838
+_cell_angle_alpha   59.65285873
+_cell_angle_beta   60.57610321
+_cell_angle_gamma   59.23149490
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmCdHg2
+_chemical_formula_sum   'Sm1 Cd1 Hg2'
+_cell_volume   94.34186326
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.41628402  0.86605906  0.81326103  1
+  Cd  Cd1  1  0.90813869  0.35246906  0.24256140  1
+  Hg  Hg2  1  0.66322589  0.13720587  0.00868289  1
+  Hg  Hg3  1  0.16754948  0.60304356  0.52784610  1

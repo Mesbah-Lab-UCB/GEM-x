@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_SrB5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.40424395
+_cell_length_b   5.46142101
+_cell_length_c   5.73786831
+_cell_angle_alpha   64.71664429
+_cell_angle_beta   62.54506683
+_cell_angle_gamma   60.41049576
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrB5
+_chemical_formula_sum   'Sr2 B10'
+_cell_volume   126.24016503
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.15727596  0.80186939  0.56119657  1
+  Sr  Sr1  1  0.46897703  0.28746819  0.95922625  1
+  B  B2  1  0.87208140  0.62226450  0.27298787  1
+  B  B3  1  0.90678930  0.31607971  0.82506931  1
+  B  B4  1  0.60016102  0.98130637  0.30707031  1
+  B  B5  1  0.18895762  0.28529313  0.61959505  1
+  B  B6  1  0.21849507  0.27227020  0.26202080  1
+  B  B7  1  0.69194174  0.82632446  0.87932962  1
+  B  B8  1  0.71026576  0.31019500  0.25825989  1
+  B  B9  1  0.12050565  0.78051341  0.91879296  1
+  B  B10  1  0.37267613  0.75630403  0.13789989  1
+  B  B11  1  0.65992868  0.78314269  0.58608800  1

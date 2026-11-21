@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_K2O2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.23564386
+_cell_length_b   7.17219830
+_cell_length_c   6.93011189
+_cell_angle_alpha   117.55337524
+_cell_angle_beta   89.49445343
+_cell_angle_gamma   88.97385406
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2O2
+_chemical_formula_sum   'K6 O6'
+_cell_volume   230.63762629
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.76308966  0.42706609  0.21937630  1
+  K  K1  1  0.77169514  0.21635926  0.69351071  1
+  K  K2  1  0.77296233  0.83170390  0.34096295  1
+  K  K3  1  0.30902469  0.53924495  0.92395467  1
+  K  K4  1  0.31555247  0.86149043  0.71233141  1
+  K  K5  1  0.29944119  0.24990618  0.38242131  1
+  O  O6  1  0.24605110  0.87053955  0.11926802  1
+  O  O7  1  0.80545783  0.91204017  0.94703281  1
+  O  O8  1  0.40756646  0.57576674  0.38064185  1
+  O  O9  1  0.25192752  0.11675704  0.64008844  1
+  O  O10  1  0.65293539  0.56730837  0.63801378  1
+  O  O11  1  0.81143039  0.56785852  0.91588593  1

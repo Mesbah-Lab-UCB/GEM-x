@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Sr2LuCuO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.61772919
+_cell_length_b   5.47400427
+_cell_length_c   5.68049145
+_cell_angle_alpha   118.19836426
+_cell_angle_beta   119.05940247
+_cell_angle_gamma   89.72869110
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2LuCuO6
+_chemical_formula_sum   'Sr2 Lu1 Cu1 O6'
+_cell_volume   128.71583608
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.38478518  0.61831152  0.17853850  1
+  Sr  Sr1  1  0.89369678  0.12193017  0.22922158  1
+  Cu  Cu2  1  0.17901659  0.88768953  0.63543469  1
+  Lu  Lu3  1  0.62101001  0.42167592  0.64034092  1
+  O  O4  1  0.41853029  0.18649460  0.70196295  1
+  O  O5  1  0.41717941  0.59641194  0.63979232  1
+  O  O6  1  0.88053608  0.60272467  0.65747637  1
+  O  O7  1  0.84729552  0.12925857  0.67037374  1
+  O  O8  1  0.88765204  0.60291535  0.16596532  1
+  O  O9  1  0.43648040  0.16210486  0.15612757  1

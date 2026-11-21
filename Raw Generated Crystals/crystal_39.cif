@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_EuHoO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.80294466
+_cell_length_b   3.82039762
+_cell_length_c   5.40802336
+_cell_angle_alpha   89.93251801
+_cell_angle_beta   89.39485168
+_cell_angle_gamma   89.86914062
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   EuHoO4
+_chemical_formula_sum   'Eu1 Ho1 O4'
+_cell_volume   78.56723768
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.66906875  0.69372785  0.33674821  1
+  Ho  Ho1  1  0.12414069  0.21271876  0.76436055  1
+  O  O2  1  0.66321695  0.12673900  0.47042242  1
+  O  O3  1  0.65570486  0.60420477  -0.01221796  1
+  O  O4  1  0.20768921  0.10668385  0.08337469  1
+  O  O5  1  0.20290139  0.64190209  0.47327620  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Pr3Ga4Sn3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.10828781
+_cell_length_b   7.92154408
+_cell_length_c   8.01133728
+_cell_angle_alpha   118.08214569
+_cell_angle_beta   90.66279602
+_cell_angle_gamma   90.28786469
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr3Ga4Sn3
+_chemical_formula_sum   'Pr3 Ga4 Sn3'
+_cell_volume   229.99551163
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.83900732  0.61976135  0.09807558  1
+  Pr  Pr1  1  0.82283628  0.15466239  0.37313992  1
+  Pr  Pr2  1  0.82069218  0.93523467  0.87034690  1
+  Sn  Sn3  1  0.34512782  0.78302044  0.47409257  1
+  Sn  Sn4  1  0.34509462  0.56232619  0.72663885  1
+  Sn  Sn5  1  0.34713477  0.19462511  0.75756621  1
+  Ga  Ga6  1  0.83769238  0.35419220  0.75961798  1
+  Ga  Ga7  1  0.35610953  0.34286988  0.18320364  1
+  Ga  Ga8  1  0.81787014  0.60295898  0.47693875  1
+  Ga  Ga9  1  0.34448802  0.89905822  0.18242714  1

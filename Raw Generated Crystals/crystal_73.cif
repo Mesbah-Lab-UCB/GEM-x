@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Zn3Pd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.84867454
+_cell_length_b   3.84718370
+_cell_length_c   4.83859491
+_cell_angle_alpha   113.54179382
+_cell_angle_beta   114.06110382
+_cell_angle_gamma   89.63068390
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn3Pd
+_chemical_formula_sum   'Zn3 Pd1'
+_cell_volume   58.91711969
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.87000853  0.25417563  0.96548176  1
+  Zn  Zn1  1  0.42034104  0.74287975  0.21129858  1
+  Zn  Zn2  1  0.64301455  0.41768855  0.53483725  1
+  Pd  Pd3  1  0.13226752  0.91669059  0.64408994  1

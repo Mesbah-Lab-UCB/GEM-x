@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_C2O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.84104800
+_cell_length_b   4.78601551
+_cell_length_c   7.43988991
+_cell_angle_alpha   90.41608429
+_cell_angle_beta   90.50243378
+_cell_angle_gamma   87.42536926
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   C2O3
+_chemical_formula_sum   'C4 O6'
+_cell_volume   136.62329835
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  C  C0  1  0.48955277  0.74366534  0.63069499  1
+  C  C1  1  0.52699667  0.63353598  0.14991912  1
+  C  C2  1  0.89915216  0.20466492  0.13567564  1
+  C  C3  1  0.91285574  0.17558786  0.64293373  1
+  O  O4  1  0.46207833  0.66357535  0.89884686  1
+  O  O5  1  0.05210382  0.15010864  0.70778430  1
+  O  O6  1  0.49334741  0.95734513  0.51296556  1
+  O  O7  1  0.09104919  0.19726074  0.18333584  1
+  O  O8  1  0.68736345  0.69337523  0.23925173  1
+  O  O9  1  0.86896777  0.52995992  0.60328144  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_YbTi4(CuO4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.27666616
+_cell_length_b   6.31822443
+_cell_length_c   6.45167494
+_cell_angle_alpha   107.50829315
+_cell_angle_beta   109.36128998
+_cell_angle_gamma   109.17324066
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YbTi4(CuO4)3
+_chemical_formula_sum   'Yb1 Ti4 Cu3 O12'
+_cell_volume   202.46796691
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.76706886  0.71873116  0.31736946  1
+  Ti  Ti1  1  0.30781922  0.71712089  0.32175979  1
+  Ti  Ti2  1  0.77058852  0.24826312  0.31245542  1
+  Ti  Ti3  1  0.77342945  0.69706970  0.80086058  1
+  Ti  Ti4  1  0.30946657  0.24853103  0.82635504  1
+  Cu  Cu5  1  0.25893742  0.69527364  0.78681153  1
+  Cu  Cu6  1  0.30718717  0.24906385  0.29564196  1
+  Cu  Cu7  1  0.79324901  0.26120871  0.82067871  1
+  O  O8  1  0.29310524  0.90754497  0.08873777  1
+  O  O9  1  0.53664601  0.80921865  0.54558903  1
+  O  O10  1  0.71676582  0.35227323  0.09666565  1
+  O  O11  1  0.33005428  0.09980764  0.54125994  1
+  O  O12  1  0.09121861  0.30620751  0.06466851  1
+  O  O13  1  0.45515829  0.60191333  0.07435794  1
+  O  O14  1  0.89730477  0.09978040  0.52404708  1
+  O  O15  1  0.11110920  0.56201112  0.43934453  1
+  O  O16  1  0.98410475  0.02206663  0.82223898  1
+  O  O17  1  0.93863994  0.53522849  0.82730097  1
+  O  O18  1  0.53901517  0.44025382  0.61807942  1
+  O  O19  1  0.59786928  0.09666951  0.89479172  1

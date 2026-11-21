@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CeS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.03413534
+_cell_length_b   5.68171263
+_cell_length_c   6.92069387
+_cell_angle_alpha   114.04769897
+_cell_angle_beta   107.08515930
+_cell_angle_gamma   88.51731110
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeS2
+_chemical_formula_sum   'Ce2 S4'
+_cell_volume   137.66463910
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.53263283  0.19177338  0.13454351  1
+  Ce  Ce1  1  0.14677940  0.41336972  0.56820095  1
+  S  S2  1  0.71797127  0.46568695  0.69653189  1
+  S  S3  1  0.92535812  0.97105038  0.61875290  1
+  S  S4  1  0.43510759  0.78960055  0.13376293  1
+  S  S5  1  0.96730322  0.62458098  0.26547274  1

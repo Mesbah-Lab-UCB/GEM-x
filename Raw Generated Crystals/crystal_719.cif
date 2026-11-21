@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_BaMnO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.74466753
+_cell_length_b   5.68114138
+_cell_length_c   10.09841537
+_cell_angle_alpha   74.97407532
+_cell_angle_beta   73.41460419
+_cell_angle_gamma   59.72256088
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaMnO3
+_chemical_formula_sum   'Ba4 Mn4 O12'
+_cell_volume   270.11562980
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.31936982  0.15957719  0.91197670  1
+  Ba  Ba1  1  0.60013902  0.84952414  0.53949738  1
+  Ba  Ba2  1  0.25136465  0.33477578  0.34241945  1
+  Ba  Ba3  1  0.85936159  0.62590408  0.81356311  1
+  Mn  Mn4  1  0.35520685  0.47198802  0.66448659  1
+  Mn  Mn5  1  0.57600266  0.74158192  0.14809401  1
+  Mn  Mn6  1  0.04382974  0.12907133  0.62112927  1
+  Mn  Mn7  1  0.82185990  0.96928310  0.30173567  1
+  O  O8  1  0.12041441  0.79266232  0.06577015  1
+  O  O9  1  0.82455003  0.23187651  0.80281967  1
+  O  O10  1  0.35895723  0.54857045  0.78513479  1
+  O  O11  1  0.61755568  0.33204100  0.53485531  1
+  O  O12  1  0.60479605  0.72924018  0.97930467  1
+  O  O13  1  0.40796402  0.76950562  0.28732124  1
+  O  O14  1  0.82962203  0.68714118  0.29220423  1
+  O  O15  1  0.11972019  0.35705793  0.57831192  1
+  O  O16  1  0.91290689  0.16208456  0.33583301  1
+  O  O17  1  0.36057115  0.97801960  0.76184279  1
+  O  O18  1  0.15838476  0.80219239  0.55611062  1
+  O  O19  1  0.67398059  0.30015439  0.14763094  1

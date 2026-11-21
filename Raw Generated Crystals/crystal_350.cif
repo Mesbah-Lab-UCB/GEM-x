@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ba2CaTlCu3ClO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.93513370
+_cell_length_b   3.91998529
+_cell_length_c   15.42696190
+_cell_angle_alpha   89.52353668
+_cell_angle_beta   90.09939575
+_cell_angle_gamma   90.27564240
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2CaTlCu3ClO8
+_chemical_formula_sum   'Ba2 Ca1 Tl1 Cu3 Cl1 O8'
+_cell_volume   237.95984127
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.13411126  0.77286357  0.88530934  1
+  Ba  Ba1  1  0.12064901  0.73567265  0.54275119  1
+  Ca  Ca2  1  0.13229124  0.75044411  0.19836846  1
+  Tl  Tl3  1  0.63571507  0.26816672  0.70911980  1
+  Cu  Cu4  1  0.61874449  0.25401497  0.43500841  1
+  Cu  Cu5  1  0.61020947  0.26914331  0.21944883  1
+  Cu  Cu6  1  0.61773914  0.27620476  0.91097718  1
+  Cl  Cl7  1  0.13892096  0.72045887  0.35923332  1
+  O  O8  1  0.13113815  0.27802068  0.18583068  1
+  O  O9  1  0.62121880  0.25192553  0.33441001  1
+  O  O10  1  0.62437159  0.24658981  0.03869301  1
+  O  O11  1  0.62060493  0.75557297  0.17069906  1
+  O  O12  1  0.14723569  0.73975158  0.69793880  1
+  O  O13  1  0.14694259  0.24888110  0.82786274  1
+  O  O14  1  0.62336957  0.25222147  0.56650585  1
+  O  O15  1  0.63799095  0.72878039  0.84426498  1

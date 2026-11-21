@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Ce(AlSi)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.09164143
+_cell_length_b   4.11133957
+_cell_length_c   6.81702185
+_cell_angle_alpha   90.37324524
+_cell_angle_beta   90.00041962
+_cell_angle_gamma   119.23341370
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce(AlSi)2
+_chemical_formula_sum   'Ce1 Al2 Si2'
+_cell_volume   100.06848346
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.90757769  0.09624894  0.88384998  1
+  Al  Al1  1  0.59589505  0.39340377  0.57125574  1
+  Al  Al2  1  0.26948041  0.67936403  0.29325888  1
+  Si  Si3  1  0.59894007  0.40124092  0.21792430  1
+  Si  Si4  1  0.25539613  0.69261551  0.65299368  1

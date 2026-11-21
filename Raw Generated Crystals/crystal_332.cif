@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CrCuO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.09027004
+_cell_length_b   6.26644087
+_cell_length_c   6.33509016
+_cell_angle_alpha   102.63555908
+_cell_angle_beta   89.92381287
+_cell_angle_gamma   106.22087860
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CrCuO4
+_chemical_formula_sum   'Cr2 Cu2 O8'
+_cell_volume   151.82754427
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.88280118  0.44849592  0.72276449  1
+  Cr  Cr1  1  0.14686669  0.93073595  0.19811060  1
+  Cu  Cu2  1  0.48661038  0.01258811  0.74575448  1
+  Cu  Cu3  1  0.58369511  0.33008996  0.23603036  1
+  O  O4  1  0.56920719  0.46401340  0.54876047  1
+  O  O5  1  0.94553196  0.56665725  0.30285302  1
+  O  O6  1  0.82651550  0.17060502  0.94067216  1
+  O  O7  1  0.36927712  0.04222497  0.17548142  1
+  O  O8  1  0.85489941  0.08524759  0.50527942  1
+  O  O9  1  0.34230810  0.24540544  0.75273597  1
+  O  O10  1  0.53561735  0.74530149  0.73728085  1
+  O  O11  1  0.08790535  0.65489322  0.93342382  1

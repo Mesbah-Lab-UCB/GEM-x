@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Sr6Ge5O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.91319776
+_cell_length_b   7.98285341
+_cell_length_c   10.51057243
+_cell_angle_alpha   107.35758209
+_cell_angle_beta   90.74243164
+_cell_angle_gamma   89.92982483
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr6Ge5O3
+_chemical_formula_sum   'Sr6 Ge5 O3'
+_cell_volume   313.35497257
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.44794106  0.63461649  0.53245258  1
+  Sr  Sr1  1  0.91159785  0.07028881  0.39160526  1
+  Sr  Sr2  1  0.44167483  0.40070185  0.80531168  1
+  Sr  Sr3  1  0.90803671  0.06665486  0.90943861  1
+  Sr  Sr4  1  0.92271942  0.53331923  0.18589574  1
+  Sr  Sr5  1  0.45409814  0.83829868  0.15770638  1
+  Ge  Ge6  1  0.43785888  0.80747926  0.83425719  1
+  Ge  Ge7  1  0.92509079  0.20151323  0.64709401  1
+  Ge  Ge8  1  0.44961739  0.04952057  0.67060077  1
+  Ge  Ge9  1  0.93405092  0.44438308  0.44915438  1
+  Ge  Ge10  1  0.45766723  0.28166804  0.12616181  1
+  O  O11  1  0.95535129  0.71816170  0.05969524  1
+  O  O12  1  0.46023324  0.80838776  0.37652370  1
+  O  O13  1  0.90622604  0.60776353  0.67355502  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Tm2Si5Ir3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.84938383
+_cell_length_b   8.04478645
+_cell_length_c   7.88117266
+_cell_angle_alpha   73.70025635
+_cell_angle_beta   68.98841095
+_cell_angle_gamma   68.78555298
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tm2Si5Ir3
+_chemical_formula_sum   'Tm4 Si10 Ir6'
+_cell_volume   317.85366583
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tm  Tm0  1  0.93608856  0.23437598  0.56700140  1
+  Tm  Tm1  1  0.46536735  0.02759540  0.36223802  1
+  Tm  Tm2  1  0.72196990  0.48767647  0.88493538  1
+  Tm  Tm3  1  0.29259256  0.74764115  0.11475043  1
+  Si  Si4  1  1.01191425  0.80290532  0.83385849  1
+  Si  Si5  1  0.52926004  0.70611441  0.64632082  1
+  Si  Si6  1  0.26677543  0.10138679  0.87598878  1
+  Si  Si7  1  0.51645827  0.36352825  0.18622485  1
+  Si  Si8  1  0.13105170  0.53131956  0.39400145  1
+  Si  Si9  1  0.61662793  0.86000562  0.82232821  1
+  Si  Si10  1  0.47395030  0.16550630  0.61476707  1
+  Si  Si11  1  0.92864233  0.09638478  0.26614526  1
+  Si  Si12  1  0.80192238  0.46963435  0.24971461  1
+  Si  Si13  1  0.18396312  0.52170253  0.90909290  1
+  Ir  Ir14  1  0.62183815  0.15751269  0.86282134  1
+  Ir  Ir15  1  0.81950700  0.73542452  0.43923068  1
+  Ir  Ir16  1  0.17429337  0.81603634  0.56882405  1
+  Ir  Ir17  1  0.38937306  0.44675598  0.52628088  1
+  Ir  Ir18  1  0.78957015  0.83541614  0.10461093  1
+  Ir  Ir19  1  0.14723776  0.27236077  0.08317335  1

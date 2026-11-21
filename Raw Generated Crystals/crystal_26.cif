@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LuAl3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.61314631
+_cell_length_b   5.52983141
+_cell_length_c   8.74440289
+_cell_angle_alpha   70.29738617
+_cell_angle_beta   71.69123077
+_cell_angle_gamma   59.15506744
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LuAl3
+_chemical_formula_sum   'Lu3 Al9'
+_cell_volume   216.01311218
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Lu  Lu0  1  0.82612956  0.22250925  0.84586257  1
+  Lu  Lu1  1  0.37990454  0.70050895  0.15158886  1
+  Lu  Lu2  1  0.15601256  0.47176248  0.45375562  1
+  Al  Al3  1  0.52573609  0.74512452  0.80153495  1
+  Al  Al4  1  0.05584490  0.67172837  0.78324270  1
+  Al  Al5  1  0.28593969  0.18977243  0.95080537  1
+  Al  Al6  1  0.83607292  0.67113745  0.95050621  1
+  Al  Al7  1  0.55769241  0.49446401  0.57322943  1
+  Al  Al8  1  0.75167990  0.01475118  0.57646060  1
+  Al  Al9  1  0.25931549  0.01291767  0.59143806  1
+  Al  Al10  1  0.57511854  0.92801809  0.31335419  1
+  Al  Al11  1  0.86122978  0.18779707  0.23217726  1

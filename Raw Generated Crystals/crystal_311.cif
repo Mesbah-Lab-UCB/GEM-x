@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_CuI
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.97285604
+_cell_length_b   3.98469782
+_cell_length_c   7.00900221
+_cell_angle_alpha   89.40509796
+_cell_angle_beta   90.27587128
+_cell_angle_gamma   92.42481232
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuI
+_chemical_formula_sum   'Cu2 I2'
+_cell_volume   110.85053701
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.26277345  0.63686907  0.91603178  1
+  Cu  Cu1  1  0.77370328  0.17632422  0.87579006  1
+  I  I2  1  0.27859002  0.20249146  0.67913210  1
+  I  I3  1  0.72787416  0.63693416  0.30051768  1

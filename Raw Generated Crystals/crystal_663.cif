@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_ZrMnF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.80234909
+_cell_length_b   5.75944948
+_cell_length_c   5.85951757
+_cell_angle_alpha   59.94288254
+_cell_angle_beta   60.29185486
+_cell_angle_gamma   59.14616776
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrMnF6
+_chemical_formula_sum   'Zr1 Mn1 F6'
+_cell_volume   137.78465823
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.11385731  0.51679176  0.70879126  1
+  Mn  Mn1  1  0.60390037  0.86930823  0.18347703  1
+  F  F2  1  0.39306837  0.25343844  0.40794465  1
+  F  F3  1  0.84310019  0.24039985  0.42307624  1
+  F  F4  1  0.41029182  0.68416262  0.88776350  1
+  F  F5  1  0.85826427  0.70126069  0.41168439  1
+  F  F6  1  0.38807702  0.24964404  0.89984810  1
+  F  F7  1  0.85135716  0.27646124  0.89749503  1

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Ca3Si
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.69570160
+_cell_length_b   4.75858116
+_cell_length_c   5.73973656
+_cell_angle_alpha   101.76660919
+_cell_angle_beta   103.92861176
+_cell_angle_gamma   90.68030548
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca3Si
+_chemical_formula_sum   'Ca3 Si1'
+_cell_volume   121.61570244
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.02687629  0.51235396  0.92064989  1
+  Ca  Ca1  1  0.80769420  0.16330802  0.40469411  1
+  Ca  Ca2  1  0.31744903  0.63786262  0.42542085  1
+  Si  Si3  1  0.54513538  0.03963284  0.82761693  1

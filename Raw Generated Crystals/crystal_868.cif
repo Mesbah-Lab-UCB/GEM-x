@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Cs2WCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.48232222
+_cell_length_b   7.45795155
+_cell_length_c   7.42449045
+_cell_angle_alpha   59.27492142
+_cell_angle_beta   60.25326538
+_cell_angle_gamma   60.18325806
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2WCl6
+_chemical_formula_sum   'Cs2 W1 Cl6'
+_cell_volume   292.26739281
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.23142350  0.59147567  0.69191629  1
+  Cs  Cs1  1  0.66930401  0.10883599  0.19426712  1
+  W  W2  1  0.06882566  0.34938130  0.43273661  1
+  Cl  Cl3  1  0.21577656  0.54954529  0.21358390  1
+  Cl  Cl4  1  0.68982047  0.11262833  0.66770589  1
+  Cl  Cl5  1  0.21801761  0.11174748  0.65137804  1
+  Cl  Cl6  1  0.69521815  0.55004501  0.20381080  1
+  Cl  Cl7  1  0.20042211  0.11095779  0.20742591  1
+  Cl  Cl8  1  0.69526052  0.55263489  0.67040765  1

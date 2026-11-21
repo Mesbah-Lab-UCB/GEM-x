@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_NbZn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.88031054
+_cell_length_b   4.19717264
+_cell_length_c   5.58693695
+_cell_angle_alpha   89.44608307
+_cell_angle_beta   90.52957916
+_cell_angle_gamma   88.45112610
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NbZn
+_chemical_formula_sum   'Nb2 Zn2'
+_cell_volume   67.51049358
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.59227133  0.27611595  0.63047558  1
+  Nb  Nb1  1  0.09827695  0.78158891  0.91654849  1
+  Zn  Zn2  1  0.59779674  0.76335621  0.28779763  1
+  Zn  Zn3  1  0.10745867  0.26601440  0.25883242  1

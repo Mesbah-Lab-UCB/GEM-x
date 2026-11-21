@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ce2MgZr2S5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.87908626
+_cell_length_b   7.09511185
+_cell_length_c   8.87642384
+_cell_angle_alpha   112.66831207
+_cell_angle_beta   103.54439545
+_cell_angle_gamma   89.88264465
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce2MgZr2S5
+_chemical_formula_sum   'Ce2 Mg1 Zr2 S5'
+_cell_volume   218.09827238
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.40791172  0.42498654  0.73453838  1
+  Ce  Ce1  1  0.57864016  0.08177674  0.37064102  1
+  Ce  Ce2  1  0.15198568  0.71518588  0.51224923  1
+  Zr  Zr3  1  0.84738010  0.70750761  0.05902661  1
+  Zr  Zr4  1  0.31676069  0.21334738  0.01954877  1
+  S  S5  1  0.12322617  0.15092695  0.50073439  1
+  S  S6  1  0.61212730  0.55183464  0.51058006  1
+  S  S7  1  0.88480294  0.42895466  0.15337704  1
+  S  S8  1  0.37328285  0.78291088  0.06942035  1
+  S  S9  1  0.73961282  0.04690521  0.79147214  1

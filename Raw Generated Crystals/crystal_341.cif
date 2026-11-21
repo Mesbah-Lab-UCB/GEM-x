@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Y3Co2Si3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.07891178
+_cell_length_b   5.72857380
+_cell_length_c   12.84453487
+_cell_angle_alpha   90.22142029
+_cell_angle_beta   90.06326294
+_cell_angle_gamma   109.65742493
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y3Co2Si3
+_chemical_formula_sum   'Y6 Co4 Si6'
+_cell_volume   282.63549279
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.90994412  0.30727220  0.05448174  1
+  Y  Y1  1  0.62895811  0.76541042  0.46789029  1
+  Y  Y2  1  0.14434481  0.55302179  0.30490971  1
+  Y  Y3  1  0.08540171  0.55093974  0.68662620  1
+  Y  Y4  1  0.42722571  0.27362692  0.51588798  1
+  Y  Y5  1  0.58805877  0.75894630  0.93171960  1
+  Co  Co6  1  0.27757338  0.06980510  0.69997770  1
+  Co  Co7  1  0.79972190  0.15499936  0.77789903  1
+  Co  Co8  1  0.79446554  0.10570347  0.30641738  1
+  Co  Co9  1  0.27320054  0.08014528  0.17435162  1
+  Si  Si10  1  0.67899835  0.75810176  0.77274370  1
+  Si  Si11  1  0.99907243  0.35923985  0.46010262  1
+  Si  Si12  1  0.47545803  0.27896607  0.29269969  1
+  Si  Si13  1  0.66612005  0.71361256  0.19388773  1
+  Si  Si14  1  0.77343225  0.92945075  0.63493413  1
+  Si  Si15  1  0.35722235  0.25027800  0.88164985  1

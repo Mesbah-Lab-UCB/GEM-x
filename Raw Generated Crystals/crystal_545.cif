@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_La2HgO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.73198962
+_cell_length_b   7.44706059
+_cell_length_c   9.20796871
+_cell_angle_alpha   78.10146332
+_cell_angle_beta   78.41411591
+_cell_angle_gamma   75.76008606
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2HgO4
+_chemical_formula_sum   'La4 Hg2 O8'
+_cell_volume   239.65892093
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.16551948  0.36663711  0.60067582  1
+  La  La1  1  0.22815533  0.90949357  0.25247785  1
+  La  La2  1  0.58083248  0.90746343  0.62689799  1
+  La  La3  1  0.89416122  0.20313013  0.03470423  1
+  Hg  Hg4  1  0.37244010  0.53409976  0.91332269  1
+  Hg  Hg5  1  0.85536718  0.51211125  0.28800786  1
+  O  O6  1  0.60197830  0.81626022  0.84272569  1
+  O  O7  1  0.19555818  0.24271551  0.19680995  1
+  O  O8  1  0.42979154  0.61770833  0.07940562  1
+  O  O9  1  0.75852096  0.95459247  0.15431851  1
+  O  O10  1  0.35268018  0.97191453  0.44578308  1
+  O  O11  1  0.94592828  0.23249942  0.81272829  1
+  O  O12  1  0.94860971  0.69005859  0.50774103  1
+  O  O13  1  0.64334917  0.30066994  0.47247225  1

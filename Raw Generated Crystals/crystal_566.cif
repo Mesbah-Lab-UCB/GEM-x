@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_MgCd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.45672226
+_cell_length_b   5.58865786
+_cell_length_c   5.98755264
+_cell_angle_alpha   62.33557892
+_cell_angle_beta   63.85649109
+_cell_angle_gamma   61.20230865
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgCd
+_chemical_formula_sum   'Mg3 Cd3'
+_cell_volume   136.07062321
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.77720600  0.10921697  0.16161317  1
+  Mg  Mg1  1  0.55475599  0.31146747  0.76500845  1
+  Mg  Mg2  1  0.86871374  0.63400638  0.75638461  1
+  Cd  Cd3  1  0.12643982  0.42689562  0.25312665  1
+  Cd  Cd4  1  0.30340421  0.94342124  0.77017152  1
+  Cd  Cd5  1  0.41452718  0.77430093  0.27514672  1

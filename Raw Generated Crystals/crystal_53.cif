@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Dy4Al3Fe5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.23062658
+_cell_length_b   5.17169476
+_cell_length_c   8.61881924
+_cell_angle_alpha   90.62294769
+_cell_angle_beta   90.08124542
+_cell_angle_gamma   119.86306000
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy4Al3Fe5
+_chemical_formula_sum   'Dy4 Al3 Fe5'
+_cell_volume   202.17315442
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.24140987  0.88032830  0.14115909  1
+  Dy  Dy1  1  0.58796406  0.65509647  0.90486753  1
+  Dy  Dy2  1  0.87271082  0.21243826  0.58787346  1
+  Dy  Dy3  1  0.61880952  0.69574690  0.37017551  1
+  Al  Al4  1  0.10866000  0.73611343  0.46468550  1
+  Al  Al5  1  0.44883674  0.93815386  0.67626828  1
+  Al  Al6  1  0.11630692  0.23458152  0.34721100  1
+  Fe  Fe7  1  0.75096214  0.34024498  0.13336366  1
+  Fe  Fe8  1  0.22256181  0.35587436  0.09397407  1
+  Fe  Fe9  1  0.79517674  0.68197393  0.63625652  1
+  Fe  Fe10  1  0.33289033  0.34190431  0.60923660  1
+  Fe  Fe11  1  0.47271943  0.20106015  0.84052789  1

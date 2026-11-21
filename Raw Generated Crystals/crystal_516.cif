@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_VBiSbO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.06851625
+_cell_length_b   6.67627954
+_cell_length_c   8.11288929
+_cell_angle_alpha   104.72923279
+_cell_angle_beta   107.39591980
+_cell_angle_gamma   90.15388489
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   VBiSbO5
+_chemical_formula_sum   'V2 Bi2 Sb2 O10'
+_cell_volume   252.44226906
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.86317766  0.38841170  0.38278168  1
+  V  V1  1  0.27073753  0.93157554  0.77902830  1
+  Bi  Bi2  1  0.23105162  0.79983389  0.26443869  1
+  Bi  Bi3  1  0.43216223  0.49779230  0.71722126  1
+  Sb  Sb4  1  0.83674538  0.05451278  0.57173634  1
+  Sb  Sb5  1  0.44809195  0.34796840  0.10239041  1
+  O  O6  1  0.12443791  0.52914286  0.05545131  1
+  O  O7  1  0.18539862  0.63633758  0.48279744  1
+  O  O8  1  0.23385616  0.15754916  0.84309900  1
+  O  O9  1  0.13357659  0.19930069  0.43260476  1
+  O  O10  1  0.35125759  0.77899712  0.86631250  1
+  O  O11  1  0.81406820  0.37818399  0.23663653  1
+  O  O12  1  0.74867797  0.34859222  0.80433118  1
+  O  O13  1  0.60759616  0.84724689  0.64968663  1
+  O  O14  1  0.77768868  0.89206421  0.27053320  1
+  O  O15  1  0.62561888  0.48020667  0.50483525  1

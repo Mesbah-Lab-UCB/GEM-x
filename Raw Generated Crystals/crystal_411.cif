@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CoNiSn4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.32445717
+_cell_length_b   5.32451391
+_cell_length_c   5.19044113
+_cell_angle_alpha   104.90067291
+_cell_angle_beta   105.75250244
+_cell_angle_gamma   118.58225250
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CoNiSn4
+_chemical_formula_sum   'Co1 Ni1 Sn4'
+_cell_volume   110.55751343
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.12034917  0.10705571  0.36380985  1
+  Co  Co1  1  0.58978033  0.62698036  0.38683352  1
+  Sn  Sn2  1  0.76602590  0.40829787  0.68659073  1
+  Sn  Sn3  1  0.24736238  0.19038096  0.90889049  1
+  Sn  Sn4  1  0.59427959  0.93969542  0.19396071  1
+  Sn  Sn5  1  0.15977471  0.67220676  0.47567099  1

@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_Y3U2O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.39661026
+_cell_length_b   6.29837561
+_cell_length_c   6.46476746
+_cell_angle_alpha   79.27209473
+_cell_angle_beta   66.11054993
+_cell_angle_gamma   64.98089600
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y3U2O10
+_chemical_formula_sum   'Y3 U2 O10'
+_cell_volume   182.02999672
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.47178656  0.66615999  0.19090116  1
+  Y  Y1  1  0.76645261  0.05419905  0.68452942  1
+  Y  Y2  1  0.90635347  0.09267436  0.14762236  1
+  U  U3  1  0.34227681  0.00121896  0.78214443  1
+  U  U4  1  0.13351329  0.53432053  0.56610262  1
+  O  O5  1  0.15513322  0.82359326  0.44594815  1
+  O  O6  1  0.76483047  0.51846927  0.69029701  1
+  O  O7  1  0.14948539  0.34555554  0.90958196  1
+  O  O8  1  0.12936719  0.77942443  0.90755033  1
+  O  O9  1  0.65320361  0.40053356  0.35661116  1
+  O  O10  1  0.15055430  0.20555884  0.31794378  1
+  O  O11  1  0.63175547  0.83981800  0.41678673  1
+  O  O12  1  0.54956114  0.79858297  0.96490943  1
+  O  O13  1  0.55468488  0.22273028  0.96534336  1
+  O  O14  1  0.28053245  0.36133415  0.52983332  1

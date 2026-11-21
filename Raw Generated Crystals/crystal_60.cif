@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Dy2Fe2Si2C
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.94477606
+_cell_length_b   5.58768034
+_cell_length_c   5.51838446
+_cell_angle_alpha   70.59711456
+_cell_angle_beta   67.97408295
+_cell_angle_gamma   69.60589600
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy2Fe2Si2C
+_chemical_formula_sum   'Dy2 Fe2 Si2 C1'
+_cell_volume   102.80947507
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.12637012  0.28985125  0.59214568  1
+  Dy  Dy1  1  0.24362278  0.53530025  0.12326297  1
+  Fe  Fe2  1  0.88554931  0.83215070  0.76367295  1
+  Fe  Fe3  1  0.44833687  0.59993434  0.79652262  1
+  Si  Si4  1  0.51585019  0.77154064  0.42390332  1
+  Si  Si5  1  0.70989311  0.07442901  0.06389211  1
+  C  C6  1  0.86603737  0.64031363  0.76283747  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ZrCo2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.79129505
+_cell_length_b   4.75579643
+_cell_length_c   8.81182384
+_cell_angle_alpha   75.56686401
+_cell_angle_beta   75.58946991
+_cell_angle_gamma   60.01478195
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrCo2
+_chemical_formula_sum   'Zr4 Co8'
+_cell_volume   166.56675850
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.10331955  0.84644097  0.40088528  1
+  Zr  Zr1  1  0.17497793  0.33156729  0.61942184  1
+  Zr  Zr2  1  0.63346648  0.89168906  0.79755241  1
+  Zr  Zr3  1  0.48048657  0.54956484  0.03111730  1
+  Co  Co4  1  0.12477803  0.79526788  0.74975610  1
+  Co  Co5  1  0.62196887  0.30818462  0.27937305  1
+  Co  Co6  1  0.60500568  0.80567390  0.19737546  1
+  Co  Co7  1  0.63289124  0.38410237  0.74156642  1
+  Co  Co8  1  0.12008236  0.86515212  0.95458907  1
+  Co  Co9  1  0.60055190  0.41674572  0.49958038  1
+  Co  Co10  1  0.58435988  0.84089023  0.48703533  1
+  Co  Co11  1  0.12881885  0.32584310  0.21459350  1

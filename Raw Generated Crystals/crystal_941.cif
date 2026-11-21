@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Sr(GeO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.36404085
+_cell_length_b   5.89071035
+_cell_length_c   8.72733307
+_cell_angle_alpha   109.59874725
+_cell_angle_beta   107.97657013
+_cell_angle_gamma   90.29907990
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr(GeO3)2
+_chemical_formula_sum   'Sr2 Ge4 O12'
+_cell_volume   245.28124270
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.06731208  0.98441923  0.79667401  1
+  Sr  Sr1  1  0.75655252  0.70421892  0.18357815  1
+  Ge  Ge2  1  0.31500581  0.38164896  0.11807290  1
+  Ge  Ge3  1  0.47918630  0.13345376  0.37680763  1
+  Ge  Ge4  1  0.95241034  0.46533695  0.48334897  1
+  Ge  Ge5  1  0.55161113  0.67055464  0.71200860  1
+  O  O6  1  0.37275273  0.33651751  0.55397236  1
+  O  O7  1  0.77469027  0.93419123  0.09519573  1
+  O  O8  1  0.80623686  0.15382509  0.53493983  1
+  O  O9  1  0.20192440  0.96047866  0.31224686  1
+  O  O10  1  0.33231711  0.35523981  0.89168048  1
+  O  O11  1  0.32108679  0.74117416  0.91356266  1
+  O  O12  1  0.85874450  0.54013497  0.78821480  1
+  O  O13  1  0.59702736  0.37893400  0.30633745  1
+  O  O14  1  0.16306707  0.69527125  0.54919434  1
+  O  O15  1  1.01717329  0.41542277  0.28806528  1
+  O  O16  1  0.59930646  0.75272632  0.53555363  1
+  O  O17  1  0.65434325  0.08720428  0.79039836  1

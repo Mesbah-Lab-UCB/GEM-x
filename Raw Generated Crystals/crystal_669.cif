@@ -1,0 +1,29 @@
+# generated using pymatgen
+data_Si2Ru
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.93805099
+_cell_length_b   3.88585687
+_cell_length_c   3.81845188
+_cell_angle_alpha   59.45777512
+_cell_angle_beta   59.67816925
+_cell_angle_gamma   59.79227448
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Si2Ru
+_chemical_formula_sum   'Si2 Ru1'
+_cell_volume   40.98196205
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  0.57263499  0.74273497  0.82018864  1
+  Si  Si1  1  0.06279346  0.25192097  0.14342396  1
+  Ru  Ru2  1  0.33067173  0.50507230  0.41220421  1

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Sr5Ti2BiO10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.38846064
+_cell_length_b   5.39484167
+_cell_length_c   9.82465839
+_cell_angle_alpha   106.50444031
+_cell_angle_beta   107.72842407
+_cell_angle_gamma   89.78394318
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr5Ti2BiO10
+_chemical_formula_sum   'Sr5 Ti2 Bi1 O10'
+_cell_volume   259.75752125
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.59499753  0.92849326  0.20799580  1
+  Sr  Sr1  1  0.15777887  0.57662499  0.35410416  1
+  Sr  Sr2  1  0.80837178  0.09336514  0.56152231  1
+  Sr  Sr3  1  0.30733994  0.59768116  0.77135777  1
+  Sr  Sr4  1  0.78336179  0.49601734  0.93636394  1
+  Ti  Ti5  1  0.36684766  0.09467719  0.64938414  1
+  Ti  Ti6  1  0.62257266  0.49470833  0.43457207  1
+  Bi  Bi7  1  0.08329454  0.06396823  0.06557642  1
+  O  O8  1  0.35124063  0.77897120  0.56235361  1
+  O  O9  1  0.61528003  0.39324898  0.19035655  1
+  O  O10  1  0.73754013  0.66596860  0.45133942  1
+  O  O11  1  0.30810487  0.24636891  0.76029038  1
+  O  O12  1  0.31075329  0.19982691  0.43899637  1
+  O  O13  1  0.75436723  0.70525372  0.75009388  1
+  O  O14  1  0.78081965  0.21598883  0.39227057  1
+  O  O15  1  0.36633474  0.78934735  0.93397915  1
+  O  O16  1  0.78431273  0.22072715  0.72090852  1
+  O  O17  1  0.18531278  0.48914427  0.12144618  1

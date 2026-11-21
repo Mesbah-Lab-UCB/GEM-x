@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Ca3Cl2F
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.50962687
+_cell_length_b   7.42213392
+_cell_length_c   7.57681894
+_cell_angle_alpha   62.02332306
+_cell_angle_beta   62.55316925
+_cell_angle_gamma   60.87873459
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca3Cl2F
+_chemical_formula_sum   'Ca6 Cl4 F2'
+_cell_volume   310.65124114
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.77226532  0.02990016  0.15858023  1
+  Ca  Ca1  1  0.33374065  0.50856137  0.72583914  1
+  Ca  Ca2  1  0.78898704  0.47999650  0.18539710  1
+  Ca  Ca3  1  0.25685972  0.03876795  0.62845659  1
+  Ca  Ca4  1  0.79018086  0.61160469  0.63575578  1
+  Ca  Ca5  1  0.31467602  0.65518874  0.22325709  1
+  Cl  Cl6  1  0.71183014  0.16173993  0.78525913  1
+  Cl  Cl7  1  0.22244743  0.20214057  0.24099369  1
+  Cl  Cl8  1  0.60625136  0.22747171  0.39069867  1
+  F  F9  1  0.72486293  0.72954959  0.85105413  1
+  F  F10  1  0.21061814  0.21522069  0.84596390  1
+  Cl  Cl11  1  0.25671077  0.67383003  0.84077567  1

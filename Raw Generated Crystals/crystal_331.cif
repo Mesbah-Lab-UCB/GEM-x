@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Sn2F3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.56626844
+_cell_length_b   4.61605740
+_cell_length_c   4.77492857
+_cell_angle_alpha   91.58895874
+_cell_angle_beta   92.57031250
+_cell_angle_gamma   91.10264587
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sn2F3
+_chemical_formula_sum   'Sn2 F3'
+_cell_volume   100.48562305
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.33513278  0.20172195  0.94267476  1
+  Sn  Sn1  1  0.82836127  0.73409700  0.45450339  1
+  F  F2  1  0.42413849  0.59104455  0.72412640  1
+  F  F3  1  0.83789301  0.13913664  0.21520734  1
+  F  F4  1  0.33310360  0.64795333  0.22501601  1

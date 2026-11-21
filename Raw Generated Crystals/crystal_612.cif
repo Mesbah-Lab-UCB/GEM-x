@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_K2PtO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.85147953
+_cell_length_b   5.37413979
+_cell_length_c   5.86570501
+_cell_angle_alpha   71.43695831
+_cell_angle_beta   72.36583710
+_cell_angle_gamma   69.78206635
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2PtO6
+_chemical_formula_sum   'K2 Pt1 O6'
+_cell_volume   132.80665318
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.82632929  0.89168698  0.86238223  1
+  K  K1  1  0.97460592  0.36144459  0.51714444  1
+  Pt  Pt2  1  0.49432954  0.59137720  0.18104830  1
+  O  O3  1  0.57444346  0.65480626  0.79520875  1
+  O  O4  1  0.31542802  0.54718256  0.30014598  1
+  O  O5  1  0.13532048  0.04562051  0.94635236  1
+  O  O6  1  0.36686933  0.35014480  0.90247297  1
+  O  O7  1  0.47523391  0.72024530  0.44392323  1
+  O  O8  1  0.67238784  0.14685836  0.31288615  1

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_In3NiO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.18732643
+_cell_length_b   7.15487194
+_cell_length_c   7.15501070
+_cell_angle_alpha   60.31669617
+_cell_angle_beta   60.63650894
+_cell_angle_gamma   59.92698669
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   In3NiO5
+_chemical_formula_sum   'In6 Ni2 O10'
+_cell_volume   261.88188484
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.64409417  0.75540715  0.87682068  1
+  In  In1  1  0.65603185  0.23956938  0.31181502  1
+  In  In2  1  0.19544619  0.77953076  0.83492124  1
+  In  In3  1  0.20235544  0.27560726  0.77524382  1
+  In  In4  1  0.18440494  0.28117722  0.17587265  1
+  In  In5  1  0.68460041  0.60655189  0.59747082  1
+  Ni  Ni6  1  0.67820394  0.72748393  0.18877243  1
+  Ni  Ni7  1  0.14632058  0.74478257  0.33285815  1
+  O  O8  1  0.69070107  0.98423886  0.71080804  1
+  O  O9  1  0.22617945  0.44756582  0.40411413  1
+  O  O10  1  0.38130170  0.01351391  0.06648959  1
+  O  O11  1  0.93432939  0.38437039  0.04871952  1
+  O  O12  1  0.62254173  0.46943608  0.48232993  1
+  O  O13  1  0.21907744  0.46907228  0.72656411  1
+  O  O14  1  0.86984229  0.89533526  0.03898722  1
+  O  O15  1  0.89107013  0.86563003  0.43697730  1
+  O  O16  1  0.39873523  0.89029348  0.46567482  1
+  O  O17  1  0.48648402  0.47078866  0.03370474  1

@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_ReO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.51252317
+_cell_length_b   5.26360893
+_cell_length_c   5.19432068
+_cell_angle_alpha   58.76510239
+_cell_angle_beta   60.51533890
+_cell_angle_gamma   59.70681763
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ReO3
+_chemical_formula_sum   'Re2 O6'
+_cell_volume   105.70586024
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Re  Re0  1  0.48724803  0.76806229  0.28002265  1
+  Re  Re1  1  0.90245134  0.31184879  0.73714870  1
+  O  O2  1  0.65365613  0.04927576  0.51794481  1
+  O  O3  1  0.16923004  0.51310658  0.94732404  1
+  O  O4  1  0.65131861  0.51193321  0.95387715  1
+  O  O5  1  0.17190644  0.06478153  0.49677372  1
+  O  O6  1  0.63491201  0.04011790  0.92958653  1
+  O  O7  1  0.15410535  0.49637964  0.49304068  1

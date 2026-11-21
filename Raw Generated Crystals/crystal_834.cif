@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs3DyF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.27686787
+_cell_length_b   7.21082830
+_cell_length_c   7.22852278
+_cell_angle_alpha   92.60978699
+_cell_angle_beta   119.55115509
+_cell_angle_gamma   118.92460632
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs3DyF6
+_chemical_formula_sum   'Cs3 Dy1 F6'
+_cell_volume   267.94344897
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.28960058  0.08882554  0.72480106  1
+  Cs  Cs1  1  0.24528408  0.44580960  0.22527263  1
+  Cs  Cs2  1  0.80222726  0.98580742  0.19949189  1
+  Dy  Dy3  1  0.78696781  0.59557366  0.74325049  1
+  F  F4  1  0.22998895  0.55957133  0.69688785  1
+  F  F5  1  0.76967835  0.34642965  0.83837402  1
+  F  F6  1  0.18116063  0.80937642  0.23874497  1
+  F  F7  1  0.75089574  0.37643224  0.39914811  1
+  F  F8  1  0.76185250  0.74692082  0.75010753  1
+  F  F9  1  0.73952794  0.58657813  0.20741379  1

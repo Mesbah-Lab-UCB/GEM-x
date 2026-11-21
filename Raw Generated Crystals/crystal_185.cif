@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_CaAs3F11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.24915552
+_cell_length_b   5.92203379
+_cell_length_c   7.55939054
+_cell_angle_alpha   90.57255554
+_cell_angle_beta   90.33224487
+_cell_angle_gamma   90.17828369
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaAs3F11
+_chemical_formula_sum   'Ca1 As3 F11'
+_cell_volume   234.97190395
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.37667364  0.51824170  0.53237867  1
+  As  As1  1  0.83804995  0.05411278  0.50459743  1
+  As  As2  1  0.38890439  0.49798307  0.13338766  1
+  As  As3  1  0.77177405  0.73973626  0.93380260  1
+  F  F4  1  0.22617508  0.24912828  0.21728739  1
+  F  F5  1  0.65705895  0.13388444  0.56768066  1
+  F  F6  1  0.23452824  0.68896019  0.23377718  1
+  F  F7  1  0.19968626  0.29998729  0.82356513  1
+  F  F8  1  0.68804449  0.65332615  0.33199304  1
+  F  F9  1  0.22224259  0.71411461  0.85312963  1
+  F  F10  1  0.92848194  0.35986179  0.49286175  1
+  F  F11  1  0.66113353  0.62733287  0.75891900  1
+  F  F12  1  0.18864870  0.87627536  0.54432851  1
+  F  F13  1  0.65062332  0.39825809  0.07282472  1
+  F  F14  1  0.66313064  0.87621129  0.08716008  1

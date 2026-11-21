@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_NdAsPd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.34834290
+_cell_length_b   4.37226057
+_cell_length_c   8.17592716
+_cell_angle_alpha   89.58338165
+_cell_angle_beta   90.12419891
+_cell_angle_gamma   119.59885406
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdAsPd
+_chemical_formula_sum   'Nd2 As2 Pd2'
+_cell_volume   135.15333241
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nd  Nd0  1  0.94600976  0.70235473  0.39716908  1
+  Nd  Nd1  1  0.91323644  0.69321716  0.86972308  1
+  As  As2  1  0.30782256  0.39094877  0.15442613  1
+  As  As3  1  0.60600609  0.09587403  0.64295149  1
+  Pd  Pd4  1  0.62720531  0.09033752  0.16053121  1
+  Pd  Pd5  1  0.26947641  0.40394357  0.62909931  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CaCuF4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.57817841
+_cell_length_b   5.50254822
+_cell_length_c   6.55121040
+_cell_angle_alpha   113.26551819
+_cell_angle_beta   114.71095276
+_cell_angle_gamma   89.08727264
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaCuF4
+_chemical_formula_sum   'Ca2 Cu2 F8'
+_cell_volume   165.11316862
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.34465814  0.29442096  0.65152454  1
+  Ca  Ca1  1  0.80210900  0.76677251  0.69696283  1
+  Cu  Cu2  1  0.60528708  0.05115733  0.17138186  1
+  Cu  Cu3  1  0.11129990  0.52272558  0.16377063  1
+  F  F4  1  0.40266094  0.64511299  0.34413749  1
+  F  F5  1  0.79377657  0.36380437  0.35659316  1
+  F  F6  1  0.29019016  0.18150678  0.34976286  1
+  F  F7  1  0.48482451  0.63780713  0.86182338  1
+  F  F8  1  0.17053393  0.06065857  0.85900742  1
+  F  F9  1  0.94343227  0.51613468  0.83279914  1
+  F  F10  1  0.64959997  0.17089450  0.85064143  1
+  F  F11  1  0.87734616  0.85500085  0.33714640  1

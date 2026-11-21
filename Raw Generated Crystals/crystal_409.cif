@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_MgFe2O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.04231739
+_cell_length_b   4.47618723
+_cell_length_c   6.55124855
+_cell_angle_alpha   90.22691345
+_cell_angle_beta   79.38378143
+_cell_angle_gamma   93.60424042
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgFe2O3
+_chemical_formula_sum   'Mg2 Fe4 O6'
+_cell_volume   116.27643319
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.60132468  0.12300928  0.91321552  1
+  Mg  Mg1  1  0.11619285  0.23957151  0.64185113  1
+  Fe  Fe2  1  0.91462636  0.05664240  0.37568402  1
+  Fe  Fe3  1  0.39756310  0.67909873  0.49962106  1
+  Fe  Fe4  1  0.76794720  0.53959155  0.19076470  1
+  Fe  Fe5  1  0.22218356  0.67077434  0.93615270  1
+  O  O6  1  0.55592322  0.28613162  0.44102132  1
+  O  O7  1  0.62289941  0.82763159  0.73166466  1
+  O  O8  1  0.36460030  0.83880216  0.20163628  1
+  O  O9  1  0.29877114  0.39370069  0.80963558  1
+  O  O10  1  0.79016817  0.39669439  0.97597617  1
+  O  O11  1  0.96196270  0.78154027  0.45290065  1

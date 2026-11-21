@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Cu4NiSn3O8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.36367607
+_cell_length_b   5.97419500
+_cell_length_c   6.44565058
+_cell_angle_alpha   91.31070709
+_cell_angle_beta   92.22023010
+_cell_angle_gamma   90.22080994
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cu4NiSn3O8
+_chemical_formula_sum   'Cu4 Ni1 Sn3 O8'
+_cell_volume   206.33077587
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.25133210  0.74117702  0.42817926  1
+  Cu  Cu1  1  0.24895428  0.24289346  0.93330890  1
+  Cu  Cu2  1  0.27244484  0.24934569  0.44794655  1
+  Cu  Cu3  1  0.25261188  0.71204627  0.91583169  1
+  Sn  Sn4  1  0.73187935  0.95640767  0.65798014  1
+  Sn  Sn5  1  0.73360884  0.30310380  0.19583227  1
+  Sn  Sn6  1  0.71423638  0.76443422  0.21290559  1
+  Ni  Ni7  1  0.72066593  0.52555043  0.69581842  1
+  O  O8  1  0.39085650  0.52698195  0.23330539  1
+  O  O9  1  0.38761166  0.52569765  0.65485567  1
+  O  O10  1  0.88498127  0.41249710  0.41847479  1
+  O  O11  1  0.87492049  0.40293664  0.91398144  1
+  O  O12  1  0.88415945  0.89031327  0.42733079  1
+  O  O13  1  0.71547747  0.88904130  0.90357697  1
+  O  O14  1  0.37283278  0.95821041  0.22106987  1
+  O  O15  1  0.31867212  0.97671551  0.65893912  1

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Er2Al7Ni9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.92697024
+_cell_length_b   8.59611034
+_cell_length_c   8.61864853
+_cell_angle_alpha   119.62751007
+_cell_angle_beta   89.42738342
+_cell_angle_gamma   89.50848389
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er2Al7Ni9
+_chemical_formula_sum   'Er2 Al7 Ni9'
+_cell_volume   252.85588675
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.40898412  0.72110552  0.73820341  1
+  Er  Er1  1  0.86517453  0.20252930  0.19150890  1
+  Al  Al2  1  0.41052818  0.31892899  0.51230532  1
+  Al  Al3  1  0.86446321  0.92544842  0.75252122  1
+  Al  Al4  1  0.86709940  0.51845235  0.85992360  1
+  Al  Al5  1  0.84780598  0.91431504  0.54508317  1
+  Al  Al6  1  0.87015259  0.24992827  0.65476382  1
+  Al  Al7  1  0.84402937  0.79093891  0.23012257  1
+  Al  Al8  1  0.41139352  0.60051644  0.13100764  1
+  Ni  Ni9  1  0.39437008  0.48211667  0.33350787  1
+  Ni  Ni10  1  0.39795601  0.36708120  0.83987772  1
+  Ni  Ni11  1  0.40690562  0.75448406  0.41018167  1
+  Ni  Ni12  1  0.40107971  0.83452547  0.10776783  1
+  Ni  Ni13  1  0.86119640  0.50693536  0.19383885  1
+  Ni  Ni14  1  0.83939844  0.46598512  0.54417014  1
+  Ni  Ni15  1  0.86295187  0.78862423  0.93431950  1
+  Ni  Ni16  1  0.40569693  0.08676156  0.42243499  1
+  Ni  Ni17  1  0.39938766  0.09665673  0.92126554  1

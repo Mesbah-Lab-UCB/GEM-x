@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Sr2CaTlCu2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.79972720
+_cell_length_b   3.87108350
+_cell_length_c   12.35231495
+_cell_angle_alpha   89.75376129
+_cell_angle_beta   90.12303162
+_cell_angle_gamma   90.13356781
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2CaTlCu2O7
+_chemical_formula_sum   'Sr2 Ca1 Tl1 Cu2 O7'
+_cell_volume   181.68837077
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.22916140  0.68009591  0.69291300  1
+  Sr  Sr1  1  0.24771675  0.67142999  0.05324707  1
+  Ca  Ca2  1  0.24596089  0.67231399  0.41764659  1
+  Tl  Tl3  1  0.70267308  0.20532805  0.83660907  1
+  Cu  Cu4  1  0.72738242  0.21334636  0.54955316  1
+  Cu  Cu5  1  0.71423995  0.22236623  0.25933570  1
+  O  O6  1  0.71805882  0.67984354  0.45836473  1
+  O  O7  1  0.22445123  0.22189964  0.28539795  1
+  O  O8  1  0.25463027  0.20104927  0.89742839  1
+  O  O9  1  0.72322261  0.68379200  0.90592927  1
+  O  O10  1  0.70259422  0.21188530  0.66982400  1
+  O  O11  1  0.29208997  0.21513864  0.51313680  1
+  O  O12  1  0.23949887  0.67025828  0.24585852  1

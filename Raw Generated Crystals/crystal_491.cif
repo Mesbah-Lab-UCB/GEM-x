@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_ZnCl2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.74238682
+_cell_length_b   5.76716042
+_cell_length_c   6.49257278
+_cell_angle_alpha   115.82632446
+_cell_angle_beta   115.95240784
+_cell_angle_gamma   89.58876801
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnCl2
+_chemical_formula_sum   'Zn2 Cl4'
+_cell_volume   169.49279470
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.76696205  0.12657923  0.79921472  1
+  Zn  Zn1  1  0.32544813  0.68089235  0.25595993  1
+  Cl  Cl2  1  0.37845850  0.40293640  0.88753366  1
+  Cl  Cl3  1  0.58979946  0.14896202  0.39476129  1
+  Cl  Cl4  1  0.82117653  0.81930459  0.83497846  1
+  Cl  Cl5  1  0.06782292  0.59244096  0.38775522  1

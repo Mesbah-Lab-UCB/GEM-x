@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Ba2Sr2Co4O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.57601547
+_cell_length_b   5.62618828
+_cell_length_c   9.49567890
+_cell_angle_alpha   73.40744019
+_cell_angle_beta   73.84545135
+_cell_angle_gamma   60.70290375
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2Sr2Co4O11
+_chemical_formula_sum   'Ba2 Sr2 Co4 O11'
+_cell_volume   245.53327273
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.11984053  0.39748132  0.16861387  1
+  Ba  Ba1  1  0.60417867  0.90151852  0.67395937  1
+  Sr  Sr2  1  0.81761521  0.14514673  0.45114607  1
+  Sr  Sr3  1  0.30253559  0.59886920  0.91523492  1
+  Co  Co4  1  0.58560693  0.85494483  0.05909773  1
+  Co  Co5  1  0.07703939  0.22944930  0.72872168  1
+  Co  Co6  1  0.43663234  0.60773253  0.32234392  1
+  Co  Co7  1  0.06345867  0.66749060  0.48931873  1
+  O  O8  1  0.47382638  0.24616241  0.88892204  1
+  O  O9  1  0.14350545  0.92390776  0.48547921  1
+  O  O10  1  0.60825515  0.43437600  0.65822935  1
+  O  O11  1  0.13744850  0.48443973  0.48958552  1
+  O  O12  1  0.76573485  0.66215527  0.46480411  1
+  O  O13  1  0.88825178  0.29119694  0.83864045  1
+  O  O14  1  0.43089095  0.27111924  0.44140363  1
+  O  O15  1  0.84209287  0.76808691  0.88484979  1
+  O  O16  1  0.20467280  0.91629320  0.90069950  1
+  O  O17  1  0.55519611  0.78755403  0.25787953  1
+  O  O18  1  0.58888626  0.41604257  0.20196860  1

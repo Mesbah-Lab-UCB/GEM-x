@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_NdSmHg3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.50622463
+_cell_length_b   5.56587267
+_cell_length_c   5.78597355
+_cell_angle_alpha   60.65386963
+_cell_angle_beta   62.10032654
+_cell_angle_gamma   60.79547501
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdSmHg3
+_chemical_formula_sum   'Nd1 Sm1 Hg3'
+_cell_volume   128.67493562
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.29751742  0.81713665  0.91937423  1
+  Nd  Nd1  1  0.81759953  0.28154302  0.24453238  1
+  Hg  Hg2  1  0.08630864  0.54589736  0.55854422  1
+  Hg  Hg3  1  0.57274938  0.10954164  0.97293568  1
+  Hg  Hg4  1  0.52387458  0.60625112  0.49362448  1

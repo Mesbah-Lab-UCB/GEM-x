@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_ZrAl2HRu2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.79517579
+_cell_length_b   3.90312004
+_cell_length_c   5.45449114
+_cell_angle_alpha   89.49823761
+_cell_angle_beta   91.19807434
+_cell_angle_gamma   90.57985687
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrAl2HRu2
+_chemical_formula_sum   'Zr1 Al2 H1 Ru2'
+_cell_volume   80.77277146
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.47956300  0.79265940  0.26783326  1
+  Al  Al1  1  0.02550500  0.30647424  0.11964637  1
+  Al  Al2  1  0.00810628  0.28755853  0.53457558  1
+  H  H3  1  0.49213660  0.79917055  0.79946154  1
+  Ru  Ru4  1  0.00956197  0.79174352  0.83938223  1
+  Ru  Ru5  1  0.52597070  0.32103232  0.84530503  1

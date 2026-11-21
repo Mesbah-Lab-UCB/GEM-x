@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_NaErH10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.23201752
+_cell_length_b   5.13218021
+_cell_length_c   5.55289650
+_cell_angle_alpha   65.15412903
+_cell_angle_beta   63.26615906
+_cell_angle_gamma   58.06898499
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaErH10
+_chemical_formula_sum   'Na1 Er1 H10'
+_cell_volume   109.70029035
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.61943293  0.95500237  0.93629831  1
+  Er  Er1  1  0.15539572  0.39248288  0.63188505  1
+  H  H2  1  0.84109104  0.21828029  0.11120982  1
+  H  H3  1  0.85557401  0.23671904  0.43015718  1
+  H  H4  1  0.65316164  0.76085734  0.62952489  1
+  H  H5  1  0.14772713  0.30564594  0.09991494  1
+  H  H6  1  0.60434633  0.57099819  0.23468052  1
+  H  H7  1  0.75381166  0.82367885  0.24724957  1
+  H  H8  1  0.62283635  0.37634799  0.64503074  1
+  H  H9  1  0.13695699  0.86242855  0.23992904  1
+  H  H10  1  0.19378898  0.88167042  0.61193967  1
+  H  H11  1  0.35537007  0.49658108  0.21499471  1

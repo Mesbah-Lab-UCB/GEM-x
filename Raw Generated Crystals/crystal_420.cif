@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_MgS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.00516081
+_cell_length_b   3.97061968
+_cell_length_c   9.48034286
+_cell_angle_alpha   91.39846802
+_cell_angle_beta   90.92881012
+_cell_angle_gamma   119.67525482
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgS2
+_chemical_formula_sum   'Mg2 S4'
+_cell_volume   130.88350233
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.84404600  0.28225029  0.82330310  1
+  Mg  Mg1  1  0.60108519  0.50777006  0.29087439  1
+  S  S2  1  0.11686663  0.13013044  0.36409095  1
+  S  S3  1  0.76154107  0.51434082  0.58300203  1
+  S  S4  1  0.45794949  0.59517467  0.87746334  1
+  S  S5  1  0.11185656  0.11583951  0.01906510  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_ZrTiO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.35531759
+_cell_length_b   5.38124943
+_cell_length_c   5.85044146
+_cell_angle_alpha   113.27723694
+_cell_angle_beta   112.42897034
+_cell_angle_gamma   95.82881165
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrTiO4
+_chemical_formula_sum   'Zr2 Ti2 O8'
+_cell_volume   136.69302279
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zr  Zr0  1  0.05030960  0.13818976  0.14684570  1
+  Zr  Zr1  1  0.76913476  0.41196370  0.60750419  1
+  Ti  Ti2  1  0.28725702  0.84472460  0.63211739  1
+  Ti  Ti3  1  0.51355046  0.64400876  0.14663152  1
+  O  O4  1  0.26989496  0.67599607  0.84847260  1
+  O  O5  1  0.29825985  0.51540202  0.36091289  1
+  O  O6  1  0.29825103  0.19094385  0.89769959  1
+  O  O7  1  0.29270619  0.96461689  0.37457657  1
+  O  O8  1  0.79690921  0.60347128  0.38404500  1
+  O  O9  1  0.72279096  0.60209322  0.91457057  1
+  O  O10  1  0.74281681  0.12440160  0.79630154  1
+  O  O11  1  0.75974125  0.17530493  0.38522494  1

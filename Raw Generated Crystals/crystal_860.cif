@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_MnZn4S5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.79750800
+_cell_length_b   3.77112842
+_cell_length_c   30.47023010
+_cell_angle_alpha   89.23934174
+_cell_angle_beta   89.88352966
+_cell_angle_gamma   119.58412933
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnZn4S5
+_chemical_formula_sum   'Mn2 Zn8 S10'
+_cell_volume   379.42126932
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.37514538  0.18480122  0.19947878  1
+  Mn  Mn1  1  0.38397729  0.18906561  0.43965763  1
+  Zn  Zn2  1  0.72281641  0.81091475  0.08278821  1
+  Zn  Zn3  1  0.70991218  0.82078654  0.84972239  1
+  Zn  Zn4  1  0.71352065  0.78739095  0.69276911  1
+  Zn  Zn5  1  0.70501029  0.80575264  0.50982225  1
+  Zn  Zn6  1  0.69431800  0.78294301  0.29918396  1
+  Zn  Zn7  1  0.38702703  0.18978596  0.59321302  1
+  Zn  Zn8  1  0.37059170  0.20910126  0.05672472  1
+  Zn  Zn9  1  0.37805229  0.20253426  0.77117431  1
+  S  S10  1  0.36660916  0.26665607  0.13751599  1
+  S  S11  1  0.71465528  0.81581569  0.22923109  1
+  S  S12  1  0.69900596  0.77185249  0.61984408  1
+  S  S13  1  0.69370776  0.79530978  0.45691738  1
+  S  S14  1  0.70303464  0.83245927  0.83960640  1
+  S  S15  1  0.37568128  0.18432917  0.91218150  1
+  S  S16  1  0.38324878  0.19816369  0.77900380  1
+  S  S17  1  0.37149543  0.21614580  0.49819708  1
+  S  S18  1  0.35159218  0.21939392  0.64033008  1
+  S  S19  1  0.36197713  0.20358586  0.29463816  1

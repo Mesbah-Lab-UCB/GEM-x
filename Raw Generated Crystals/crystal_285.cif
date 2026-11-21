@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Fe13Ge3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.64703703
+_cell_length_b   5.59136200
+_cell_length_c   5.70065022
+_cell_angle_alpha   88.29676819
+_cell_angle_beta   89.17352295
+_cell_angle_gamma   89.49295044
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Fe13Ge3
+_chemical_formula_sum   'Fe13 Ge3'
+_cell_volume   179.89128352
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Fe  Fe0  1  0.04473607  0.39466524  0.22321513  1
+  Fe  Fe1  1  0.52436435  0.11312543  0.70490897  1
+  Fe  Fe2  1  0.53924119  0.12017138  0.22558993  1
+  Fe  Fe3  1  0.30317104  0.38513613  0.89125210  1
+  Fe  Fe4  1  0.05035986  0.10139459  0.67040169  1
+  Fe  Fe5  1  0.03819210  0.68524569  0.22774617  1
+  Fe  Fe6  1  0.52792382  0.57266170  0.20681730  1
+  Fe  Fe7  1  0.05872066  0.08717670  0.23695281  1
+  Fe  Fe8  1  0.07248700  0.57118046  0.68934083  1
+  Fe  Fe9  1  0.33687091  0.35803264  0.45672593  1
+  Fe  Fe10  1  0.74665058  0.81010127  0.90376359  1
+  Fe  Fe11  1  0.75699252  0.35147083  0.88177389  1
+  Fe  Fe12  1  0.76399601  0.80641377  0.48158479  1
+  Ge  Ge13  1  0.76053280  0.37313521  0.47430798  1
+  Ge  Ge14  1  0.29940999  0.81439543  0.94168711  1
+  Ge  Ge15  1  0.33429223  0.81359708  0.45518419  1

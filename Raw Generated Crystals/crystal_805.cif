@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_MgTi3H8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.58916092
+_cell_length_b   4.54702711
+_cell_length_c   4.62298489
+_cell_angle_alpha   89.30696106
+_cell_angle_beta   90.83055115
+_cell_angle_gamma   89.80775452
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgTi3H8
+_chemical_formula_sum   'Mg1 Ti3 H8'
+_cell_volume   96.45021364
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.66602427  1.00347686  0.87187332  1
+  Ti  Ti1  1  0.18469098  0.95734537  0.31655273  1
+  Ti  Ti2  1  0.17312115  0.55154043  0.81885672  1
+  Ti  Ti3  1  0.66260785  0.55566442  0.30190954  1
+  H  H4  1  0.89117539  0.87346578  0.66239560  1
+  H  H5  1  0.43865228  0.37721059  0.69011575  1
+  H  H6  1  0.54612911  0.32589236  0.22620973  1
+  H  H7  1  0.86569071  0.82480723  0.18073709  1
+  H  H8  1  0.07921540  0.37385130  0.19766527  1
+  H  H9  1  0.88584518  0.41510174  0.65547752  1
+  H  H10  1  0.42644978  0.78490770  0.15542032  1
+  H  H11  1  0.44142205  0.82344067  0.63020664  1

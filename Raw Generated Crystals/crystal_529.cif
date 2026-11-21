@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_Li2TiMn(NiC)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.90540886
+_cell_length_b   2.86062336
+_cell_length_c   12.84252548
+_cell_angle_alpha   89.12445831
+_cell_angle_beta   89.86903381
+_cell_angle_gamma   118.74327850
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2TiMn(NiC)2
+_chemical_formula_sum   'Li2 Ti1 Mn1 Ni2 C2'
+_cell_volume   93.56935765
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.14003783  0.38411999  0.72561347  1
+  Li  Li1  1  0.15493064  0.38790855  0.29728174  1
+  Li  Li2  1  0.78034151  0.72923887  0.37071756  1
+  Mn  Mn3  1  0.78040153  0.72350222  0.95471108  1
+  Ni  Ni4  1  0.75551414  0.71027035  0.59075284  1
+  Ni  Ni5  1  0.17650804  0.39203796  0.11807145  1
+  C  C6  1  0.47492862  0.96875346  0.82354915  1
+  C  C7  1  0.72961622  0.70826495  0.16477950  1

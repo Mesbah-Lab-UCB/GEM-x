@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiCa(WO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.30338144
+_cell_length_b   5.29494858
+_cell_length_c   6.80689430
+_cell_angle_alpha   113.34288025
+_cell_angle_beta   112.69106293
+_cell_angle_gamma   89.95146179
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCa(WO4)2
+_chemical_formula_sum   'Li1 Ca1 W2 O8'
+_cell_volume   159.28786134
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.75109780  0.66031092  0.56212640  1
+  Ca  Ca1  1  0.50377947  0.84419602  0.02864817  1
+  W  W2  1  0.96521461  0.42013973  0.07548240  1
+  W  W3  1  0.25479412  0.15626097  0.52662098  1
+  O  O4  1  0.07578991  0.24183361  0.60547960  1
+  O  O5  1  0.53080451  0.48869976  0.67307568  1
+  O  O6  1  0.66843361  0.09265612  0.36349514  1
+  O  O7  1  0.21067286  0.63171512  0.20846148  1
+  O  O8  1  0.38332888  0.06648596  0.93608499  1
+  O  O9  1  0.89903760  0.42825535  0.91893995  1
+  O  O10  1  0.71714479  0.45757273  0.24353850  1
+  O  O11  1  0.08049849  0.77283144  0.57394981  1

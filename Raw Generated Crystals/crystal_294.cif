@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_InSe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.95211697
+_cell_length_b   3.92730308
+_cell_length_c   17.47935486
+_cell_angle_alpha   90.70644379
+_cell_angle_beta   90.57343292
+_cell_angle_gamma   120.03404999
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   InSe
+_chemical_formula_sum   'In4 Se4'
+_cell_volume   234.81305922
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  0.74882686  0.99981296  0.36487833  1
+  In  In1  1  0.76348472  0.97349560  0.77496576  1
+  In  In2  1  0.40707219  0.30557072  0.47032538  1
+  In  In3  1  0.74782479  0.98176634  0.08729405  1
+  Se  Se4  1  0.41112307  0.33465508  0.27931082  1
+  Se  Se5  1  0.38778085  0.33633187  0.70503765  1
+  Se  Se6  1  0.73895508  0.82485098  0.54290044  1
+  Se  Se7  1  0.38664782  0.33368975  0.99853683  1

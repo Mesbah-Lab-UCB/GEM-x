@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cr2O3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.66316652
+_cell_length_b   4.99428988
+_cell_length_c   5.49798584
+_cell_angle_alpha   93.10540771
+_cell_angle_beta   86.00473785
+_cell_angle_gamma   85.37272644
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cr2O3
+_chemical_formula_sum   'Cr4 O6'
+_cell_volume   127.08580410
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.08126740  0.40704966  0.58406085  1
+  Cr  Cr1  1  0.41736460  0.84133935  0.39055350  1
+  Cr  Cr2  1  0.60671937  0.80051863  0.91876042  1
+  Cr  Cr3  1  0.06828585  0.26347136  0.09219538  1
+  O  O4  1  0.73149371  0.59021246  0.73229980  1
+  O  O5  1  0.83037466  0.92144340  0.38235170  1
+  O  O6  1  0.58834678  0.39324862  0.41328949  1
+  O  O7  1  0.62639993  0.14142385  0.93066621  1
+  O  O8  1  0.18204480  0.15824854  0.66707391  1
+  O  O9  1  0.18190973  0.64997071  0.13125010  1

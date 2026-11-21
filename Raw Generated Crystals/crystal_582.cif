@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Li2Cr3FeO8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.82466602
+_cell_length_b   5.83209991
+_cell_length_c   5.86394501
+_cell_angle_alpha   60.60845566
+_cell_angle_beta   60.32034683
+_cell_angle_gamma   60.26825714
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2Cr3FeO8
+_chemical_formula_sum   'Li2 Cr3 Fe1 O8'
+_cell_volume   142.12270421
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.13894817  0.47313285  0.83869964  1
+  Li  Li1  1  0.36228061  0.72706175  0.05522641  1
+  Cr  Cr2  1  0.76426697  0.58343941  0.49259067  1
+  Cr  Cr3  1  0.75700188  0.08580545  0.48025995  1
+  Cr  Cr4  1  0.23678298  0.09200854  0.49251208  1
+  Fe  Fe5  1  0.73408818  0.07769351  0.89426756  1
+  O  O6  1  0.00640685  0.30953479  0.67624927  1
+  O  O7  1  0.02245638  0.29170471  0.26538673  1
+  O  O8  1  0.50960881  0.74944627  0.25103119  1
+  O  O9  1  0.52122504  0.27170208  0.22954793  1
+  O  O10  1  0.51419896  0.30058399  0.68193704  1
+  O  O11  1  0.00948445  0.73997337  0.22668788  1
+  O  O12  1  0.01777634  0.76512873  0.66425765  1
+  O  O13  1  0.52631021  0.77152574  0.66232651  1

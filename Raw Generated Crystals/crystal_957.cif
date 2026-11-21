@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_SrMn4(AsO4)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.03263617
+_cell_length_b   5.89398432
+_cell_length_c   7.85811234
+_cell_angle_alpha   89.30162048
+_cell_angle_beta   89.63420105
+_cell_angle_gamma   89.14739990
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrMn4(AsO4)3
+_chemical_formula_sum   'Sr1 Mn4 As3 O12'
+_cell_volume   233.04191273
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.35443237  0.67741507  0.47987291  1
+  Mn  Mn1  1  0.85201848  0.67553937  0.72378689  1
+  Mn  Mn2  1  0.38693053  0.13516541  0.75674832  1
+  Mn  Mn3  1  0.87819564  0.65578377  0.23021305  1
+  Mn  Mn4  1  0.84119999  0.20319849  0.06802060  1
+  As  As5  1  0.36224145  0.61810362  0.91197515  1
+  As  As6  1  0.86731493  0.24893346  0.50075161  1
+  As  As7  1  0.43020496  0.20355535  0.25058416  1
+  O  O8  1  0.45446387  0.24323145  0.45159882  1
+  O  O9  1  0.68885958  0.10300011  0.67292368  1
+  O  O10  1  0.15345153  0.42755622  0.73830688  1
+  O  O11  1  0.77896428  0.62318635  0.48549134  1
+  O  O12  1  0.13349393  0.04579269  0.22822925  1
+  O  O13  1  0.94189650  0.73244822  0.91610628  1
+  O  O14  1  0.46039104  0.83881867  0.85970050  1
+  O  O15  1  0.85844350  0.36176187  0.27341980  1
+  O  O16  1  0.11457719  0.95027423  0.61178386  1
+  O  O17  1  0.62755376  0.91657877  0.22822376  1
+  O  O18  1  0.61704910  0.38051799  0.94740599  1
+  O  O19  1  0.29426420  0.55210650  0.20867305  1

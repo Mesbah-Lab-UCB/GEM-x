@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Sr2PrCu3(PbO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.88768291
+_cell_length_b   3.88608193
+_cell_length_c   15.41918755
+_cell_angle_alpha   90.07244873
+_cell_angle_beta   90.30329132
+_cell_angle_gamma   90.23284149
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2PrCu3(PbO4)2
+_chemical_formula_sum   'Sr2 Pr1 Cu3 Pb2 O8'
+_cell_volume   232.94545963
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.21299195  0.40513730  0.36073017  1
+  Sr  Sr1  1  0.21938843  0.41071743  0.74938971  1
+  Pr  Pr2  1  0.22179732  0.40196863  0.16259083  1
+  Cu  Cu3  1  0.71231723  0.88751090  0.81073636  1
+  Cu  Cu4  1  0.69791913  0.87951225  0.19641113  1
+  Cu  Cu5  1  0.69191724  0.88569003  0.37078005  1
+  Pb  Pb6  1  0.70458615  0.87990332  0.95541942  1
+  Pb  Pb7  1  0.69182420  0.87865138  0.54579806  1
+  O  O8  1  0.21025871  0.90999037  0.14429295  1
+  O  O9  1  0.68833309  0.41334170  0.87224305  1
+  O  O10  1  0.21327156  0.89449471  0.55768490  1
+  O  O11  1  0.69431341  0.40837264  0.19678830  1
+  O  O12  1  0.21336347  0.87781769  0.32496908  1
+  O  O13  1  0.68506277  0.88821363  0.72450858  1
+  O  O14  1  0.69424033  0.41995221  0.51168418  1
+  O  O15  1  0.21120395  0.89573133  0.85709083  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_LiCuO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.76531959
+_cell_length_b   6.25615644
+_cell_length_c   6.21243858
+_cell_angle_alpha   84.53150177
+_cell_angle_beta   72.30916595
+_cell_angle_gamma   73.80817413
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiCuO
+_chemical_formula_sum   'Li4 Cu4 O4'
+_cell_volume   133.88300866
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.46229950  0.16808161  0.59417719  1
+  Li  Li1  1  0.78736842  0.42375791  0.44416559  1
+  Li  Li2  1  0.05378207  0.74521613  0.61512911  1
+  Li  Li3  1  0.48131967  0.82876468  0.39667362  1
+  Cu  Cu4  1  0.07282413  0.80081749  0.05678770  1
+  Cu  Cu5  1  0.57355297  0.61071128  0.81134403  1
+  Cu  Cu6  1  0.59592295  0.09871677  0.05224993  1
+  Cu  Cu7  1  0.09631430  0.28968859  0.05662553  1
+  O  O8  1  0.80552101  0.74357355  0.08628747  1
+  O  O9  1  0.38655359  0.08594080  0.86228389  1
+  O  O10  1  0.37716615  0.50554186  0.43399602  1
+  O  O11  1  0.02233738  0.07254845  0.42881161  1

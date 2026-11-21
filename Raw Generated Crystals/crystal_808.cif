@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba2CoMoO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.71194124
+_cell_length_b   5.68430948
+_cell_length_c   10.08786011
+_cell_angle_alpha   72.56816864
+_cell_angle_beta   77.67913818
+_cell_angle_gamma   59.31783676
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2CoMoO6
+_chemical_formula_sum   'Ba4 Co2 Mo2 O12'
+_cell_volume   268.01678415
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.55565512  0.86015618  0.29511195  1
+  Ba  Ba1  1  0.05657423  0.39011070  0.74470943  1
+  Ba  Ba2  1  0.82801533  0.25014496  0.30306280  1
+  Ba  Ba3  1  0.35699108  0.74941659  0.85406435  1
+  Co  Co4  1  0.74760878  0.19104034  0.86523700  1
+  Co  Co5  1  0.20841414  0.66834176  0.57021630  1
+  Mo  Mo6  1  0.65771210  0.14610785  0.59902161  1
+  Mo  Mo7  1  0.22091691  0.57300615  0.21294902  1
+  O  O8  1  0.57378519  0.88148648  0.04895172  1
+  O  O9  1  0.05547212  0.42275432  0.47827876  1
+  O  O10  1  0.78375703  0.62816262  0.12420210  1
+  O  O11  1  0.37172318  0.16977337  0.69026059  1
+  O  O12  1  0.04934443  0.44180483  0.05338667  1
+  O  O13  1  0.06743497  0.84991372  0.49772170  1
+  O  O14  1  0.41849205  0.24066198  0.13685514  1
+  O  O15  1  0.81987929  0.69222414  0.70015407  1
+  O  O16  1  0.08835559  0.81928068  0.21391767  1
+  O  O17  1  0.60014105  0.36789152  0.52495533  1
+  O  O18  1  0.85328925  0.17247748  0.05920529  1
+  O  O19  1  0.46629104  0.77001315  0.56825876  1

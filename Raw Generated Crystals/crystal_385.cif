@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Tb2Fe2Ge3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.19438744
+_cell_length_b   4.20242453
+_cell_length_c   7.87534094
+_cell_angle_alpha   100.11542511
+_cell_angle_beta   103.72669983
+_cell_angle_gamma   90.38280487
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb2Fe2Ge3
+_chemical_formula_sum   'Tb2 Fe2 Ge3'
+_cell_volume   132.58475116
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.37503082  0.21934228  0.82504231  1
+  Tb  Tb1  1  0.67521626  0.08745361  0.39701024  1
+  Fe  Fe2  1  0.50319856  0.59617352  0.07416865  1
+  Fe  Fe3  1  0.12278838  0.57669646  0.57738525  1
+  Ge  Ge4  1  0.77422547  0.61108637  0.71435714  1
+  Ge  Ge5  1  0.18863074  0.45217803  0.29285643  1
+  Ge  Ge6  1  0.95619875  0.80240357  0.08033776  1

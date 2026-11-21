@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Sm2Al2As3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.27574635
+_cell_length_b   4.26935673
+_cell_length_c   8.83176899
+_cell_angle_alpha   103.96743011
+_cell_angle_beta   103.62267303
+_cell_angle_gamma   88.86861420
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sm2Al2As3
+_chemical_formula_sum   'Sm2 Al2 As3'
+_cell_volume   151.93525347
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.04122156  0.56378114  0.89896369  1
+  Sm  Sm1  1  0.49646944  0.06202821  0.63686740  1
+  Al  Al2  1  0.26590681  0.90276706  0.22435412  1
+  Al  Al3  1  0.76304412  0.41844559  0.40964216  1
+  As  As4  1  0.21779643  0.18960945  0.23119664  1
+  As  As5  1  0.72232199  0.72195387  0.26736015  1
+  As  As6  1  0.46721900  0.56764966  0.66395181  1

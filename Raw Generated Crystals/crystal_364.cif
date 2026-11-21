@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_AlAgI4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.13638878
+_cell_length_b   8.15425014
+_cell_length_c   8.06465912
+_cell_angle_alpha   61.98281479
+_cell_angle_beta   61.47270203
+_cell_angle_gamma   61.14060211
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AlAgI4
+_chemical_formula_sum   'Al2 Ag2 I8'
+_cell_volume   391.31129384
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.74423909  0.87161183  0.94457847  1
+  Al  Al1  1  0.74226832  0.41963732  0.54314655  1
+  Al  Al2  1  0.24671018  0.95818055  0.22820373  1
+  Ag  Ag3  1  0.60496485  0.41976863  0.92863059  1
+  I  I4  1  0.50187999  0.20387860  0.34023678  1
+  I  I5  1  0.49906781  0.73040843  0.76383758  1
+  I  I6  1  0.97446954  0.69486243  0.34940493  1
+  I  I7  1  0.49446690  0.17962314  0.76423359  1
+  I  I8  1  0.97700834  0.67566442  0.78610373  1
+  I  I9  1  0.97287256  0.20751186  0.76040792  1
+  I  I10  1  0.92762500  0.25373068  0.26324242  1
+  I  I11  1  0.50403255  0.63335484  0.33415332  1

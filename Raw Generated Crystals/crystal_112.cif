@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_NdTa2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.22242546
+_cell_length_b   7.21848440
+_cell_length_c   7.21870232
+_cell_angle_alpha   60.38077927
+_cell_angle_beta   60.52615738
+_cell_angle_gamma   60.00489426
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NdTa2O7
+_chemical_formula_sum   'Nd2 Ta4 O14'
+_cell_volume   267.93600334
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nd  Nd0  1  0.84221697  0.40650722  0.85314554  1
+  Nd  Nd1  1  0.84348971  0.89413857  0.83142877  1
+  Ta  Ta2  1  0.41300541  0.88208991  0.36318588  1
+  Ta  Ta3  1  0.41583273  0.41235998  0.40076578  1
+  Ta  Ta4  1  0.84332371  0.88095188  0.38407010  1
+  Ta  Ta5  1  0.41116375  0.88007939  0.87288737  1
+  O  O6  1  0.33038402  0.91686046  0.48669618  1
+  O  O7  1  0.76880622  0.15463898  0.49991870  1
+  O  O8  1  0.95218253  0.67475754  0.66822565  1
+  O  O9  1  0.30571282  0.95048499  0.15365781  1
+  O  O10  1  0.92740035  0.71519506  0.16007411  1
+  O  O11  1  0.51094431  0.42569539  0.72241855  1
+  O  O12  1  0.27995908  0.58418500  0.90437627  1
+  O  O13  1  0.15670907  0.35373467  0.34764251  1
+  O  O14  1  0.49755684  0.35428050  0.19034587  1
+  O  O15  1  0.03736476  0.12980554  0.78645015  1
+  O  O16  1  0.75705969  0.04081681  0.16953607  1
+  O  O17  1  0.57278758  0.76971519  0.70951164  1
+  O  O18  1  0.54557920  0.65395159  0.29971552  1
+  O  O19  1  0.36078903  0.12497711  0.72087681  1

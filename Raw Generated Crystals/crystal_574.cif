@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_SrTl2IO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.64602065
+_cell_length_b   5.92325354
+_cell_length_c   14.50955200
+_cell_angle_alpha   90.22295380
+_cell_angle_beta   90.13809967
+_cell_angle_gamma   107.55701447
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrTl2IO5
+_chemical_formula_sum   'Sr2 Tl4 I2 O10'
+_cell_volume   298.75150239
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.09064446  0.47292465  0.11056801  1
+  Sr  Sr1  1  0.35420391  0.05334376  0.51815850  1
+  I  I2  1  0.34520930  0.05252348  0.16875231  1
+  I  I3  1  0.04291336  0.51341772  0.66604495  1
+  Tl  Tl4  1  0.67409915  0.47418535  0.38918984  1
+  Tl  Tl5  1  0.72491425  0.49864715  0.82550895  1
+  Tl  Tl6  1  0.78465676  0.94970250  0.36304739  1
+  Tl  Tl7  1  0.37169129  0.94389462  0.86335635  1
+  O  O8  1  0.05494375  0.21397561  0.85545039  1
+  O  O9  1  0.48539019  0.25449753  0.66517413  1
+  O  O10  1  0.58995897  0.46203536  0.16160032  1
+  O  O11  1  0.93301618  0.21137393  0.53177398  1
+  O  O12  1  0.76501322  0.97612703  0.05627240  1
+  O  O13  1  0.78827882  0.66411483  0.50941145  1
+  O  O14  1  0.27108487  0.71116287  0.29955509  1
+  O  O15  1  0.54867142  0.24319428  0.34676421  1
+  O  O16  1  0.16020286  0.61741412  0.95335340  1
+  O  O17  1  0.56746984  0.76303530  0.71472716  1

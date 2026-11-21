@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_CaMn2Cu3(SbO6)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.62628078
+_cell_length_b   6.54050255
+_cell_length_c   6.48469734
+_cell_angle_alpha   108.67230225
+_cell_angle_beta   110.15290070
+_cell_angle_gamma   109.44615173
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaMn2Cu3(SbO6)2
+_chemical_formula_sum   'Ca1 Mn2 Cu3 Sb2 O12'
+_cell_volume   216.69791716
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.35707623  0.68912363  0.20491189  1
+  Mn  Mn1  1  0.82895446  0.15657516  0.68371779  1
+  Mn  Mn2  1  0.85025972  0.28001294  0.20466994  1
+  Cu  Cu3  1  0.81502676  0.81748557  0.17539607  1
+  Cu  Cu4  1  0.37757891  0.57921112  0.64863199  1
+  Cu  Cu5  1  0.34038362  0.18771242  0.13012081  1
+  Sb  Sb6  1  0.36158350  0.15056847  0.66437584  1
+  Sb  Sb7  1  0.83970606  0.67249250  0.68080598  1
+  O  O8  1  0.71780586  0.42777932  0.83024204  1
+  O  O9  1  0.67689908  0.77462190  0.86587214  1
+  O  O10  1  0.32969016  0.85328925  0.68123347  1
+  O  O11  1  0.73292649  0.03220861  0.30219615  1
+  O  O12  1  0.11564088  0.38364977  0.61429107  1
+  O  O13  1  0.20662464  0.25360671  0.92087829  1
+  O  O14  1  0.46629626  0.28614777  0.39524055  1
+  O  O15  1  0.07745162  0.63557607  0.89446354  1
+  O  O16  1  0.66758007  0.59841877  0.37433416  1
+  O  O17  1  0.12931694  0.02382331  0.36532298  1
+  O  O18  1  0.94070637  0.61962974  0.23104621  1
+  O  O19  1  0.57264078  0.14784136  0.99051887  1

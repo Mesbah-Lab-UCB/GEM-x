@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_MgCr2O4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.97772074
+_cell_length_b   5.95092821
+_cell_length_c   5.92832088
+_cell_angle_alpha   91.80874634
+_cell_angle_beta   117.11202240
+_cell_angle_gamma   120.94890594
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgCr2O4
+_chemical_formula_sum   'Mg2 Cr4 O8'
+_cell_volume   150.90514000
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.88783193  0.51972818  0.61341041  1
+  Mg  Mg1  1  0.82511097  0.32939103  0.91092253  1
+  Cr  Cr2  1  0.51218343  0.59663957  0.29411143  1
+  Cr  Cr3  1  0.19381945  0.07273968  0.33054236  1
+  Cr  Cr4  1  0.69060600  0.04108776  0.30721903  1
+  Cr  Cr5  1  0.22309700  0.07184719  0.78228748  1
+  O  O6  1  0.42241424  0.79042423  0.03359932  1
+  O  O7  1  0.89495611  0.27130634  0.06474259  1
+  O  O8  1  0.43612215  0.27480683  0.03250389  1
+  O  O9  1  0.88664478  0.25823042  0.49528220  1
+  O  O10  1  0.39628983  0.75458485  0.53912747  1
+  O  O11  1  0.93323874  0.80431318  0.06711008  1
+  O  O12  1  0.38307661  0.28678253  0.50545186  1
+  O  O13  1  0.90849757  0.78897929  0.53427726  1

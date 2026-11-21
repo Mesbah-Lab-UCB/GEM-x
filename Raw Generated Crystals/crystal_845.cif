@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Na5CoSO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.00526476
+_cell_length_b   7.07483149
+_cell_length_c   8.35619640
+_cell_angle_alpha   92.75321198
+_cell_angle_beta   89.91029358
+_cell_angle_gamma   89.85134125
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na5CoSO2
+_chemical_formula_sum   'Na10 Co2 S2 O4'
+_cell_volume   354.61182764
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.55615127  0.51105314  0.17991938  1
+  Na  Na1  1  0.51313138  0.04660733  0.91110796  1
+  Na  Na2  1  0.08253282  0.54917312  0.85227394  1
+  Na  Na3  1  0.57993078  0.04763816  0.54428047  1
+  Na  Na4  1  0.55689967  0.48241672  0.87624383  1
+  Na  Na5  1  0.04708443  0.10504601  0.03934115  1
+  Na  Na6  1  0.03486543  0.54753500  0.27951062  1
+  Na  Na7  1  0.54798847  0.01434591  0.21462491  1
+  Na  Na8  1  0.55407488  0.48409513  0.51798075  1
+  Na  Na9  1  0.05770100  -0.01601151  0.54847527  1
+  Co  Co10  1  0.76696146  0.76539624  0.07263096  1
+  Co  Co11  1  0.23820704  0.24603838  0.34805694  1
+  S  S12  1  0.77121973  0.73673922  0.73567402  1
+  S  S13  1  0.26728448  0.23655720  0.69764715  1
+  O  O14  1  0.33251542  0.75702310  0.40520364  1
+  O  O15  1  0.27640811  0.69871986  0.06101633  1
+  O  O16  1  0.74803245  0.26022094  0.29104537  1
+  O  O17  1  0.77852547  0.28204837  0.58036691  1

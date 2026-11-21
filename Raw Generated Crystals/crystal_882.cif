@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_EuAs
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.31936932
+_cell_length_b   8.18572140
+_cell_length_c   8.05783653
+_cell_angle_alpha   119.96372223
+_cell_angle_beta   89.91689301
+_cell_angle_gamma   91.05944061
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   EuAs
+_chemical_formula_sum   'Eu6 As6'
+_cell_volume   361.03278286
+_cell_formula_units_Z   6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Eu  Eu0  1  0.08333369  0.88631535  0.31683940  1
+  Eu  Eu1  1  0.07348678  0.13526255  0.82351649  1
+  Eu  Eu2  1  0.06944363  0.41362339  0.27162021  1
+  Eu  Eu3  1  0.59082139  0.11057466  0.25502315  1
+  Eu  Eu4  1  0.59674180  0.74870807  0.63145274  1
+  Eu  Eu5  1  0.56734049  0.47366053  0.90472430  1
+  As  As6  1  0.84023619  0.77121079  0.92809492  1
+  As  As7  1  0.27441037  0.69232512  0.83378220  1
+  As  As8  1  0.30084136  0.21291299  0.50219780  1
+  As  As9  1  0.74862838  0.12322527  0.92802155  1
+  As  As10  1  0.59521621  0.65878320  0.24114424  1
+  As  As11  1  0.78394949  0.38821137  0.57172620  1

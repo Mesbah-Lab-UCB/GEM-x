@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_BaNd3Zn2Ni2Rh
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.17515278
+_cell_length_b   7.48401117
+_cell_length_c   7.52956724
+_cell_angle_alpha   118.87266541
+_cell_angle_beta   90.07836914
+_cell_angle_gamma   89.75669098
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaNd3Zn2Ni2Rh
+_chemical_formula_sum   'Ba1 Nd3 Zn2 Ni2 Rh1'
+_cell_volume   206.02770885
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.35623968  0.65931284  0.35220027  1
+  Nd  Nd1  1  0.81911045  0.71806622  0.81219232  1
+  Nd  Nd2  1  0.82788742  0.10420461  0.62910259  1
+  Nd  Nd3  1  0.83151644  0.11425950  0.21196483  1
+  Zn  Zn4  1  0.86111563  0.40916163  0.06117907  1
+  Zn  Zn5  1  0.36281776  0.39053857  0.61604428  1
+  Ni  Ni6  1  0.37417936  0.22177532  0.04656072  1
+  Ni  Ni7  1  0.35236210  0.92170358  0.86899287  1
+  Rh  Rh8  1  0.85234517  0.44283387  0.44877964  1

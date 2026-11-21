@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Ce2Ge5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.12390327
+_cell_length_b   4.27986526
+_cell_length_c   9.19257450
+_cell_angle_alpha   97.34506226
+_cell_angle_beta   102.67093658
+_cell_angle_gamma   90.71309662
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce2Ge5
+_chemical_formula_sum   'Ce2 Ge5'
+_cell_volume   156.85884661
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.75817519  0.80517805  0.42482811  1
+  Ce  Ce1  1  0.04858059  0.16252783  0.78033757  1
+  Ge  Ge2  1  0.53916967  0.71476901  0.72736800  1
+  Ge  Ge3  1  0.33593553  0.29001132  0.27814698  1
+  Ge  Ge4  1  0.66833562  0.35851800  0.96370053  1
+  Ge  Ge5  1  0.24871802  0.31419528  0.51494038  1
+  Ge  Ge6  1  0.27509284  0.70993829  0.11099353  1

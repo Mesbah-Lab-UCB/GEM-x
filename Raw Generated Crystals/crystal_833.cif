@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_SrHfO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.76761818
+_cell_length_b   5.76635408
+_cell_length_c   5.75390625
+_cell_angle_alpha   60.37404251
+_cell_angle_beta   60.44748306
+_cell_angle_gamma   59.96528625
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrHfO3
+_chemical_formula_sum   'Sr2 Hf2 O6'
+_cell_volume   136.11263884
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.28883249  0.69807148  0.31447965  1
+  Sr  Sr1  1  0.77342916  0.16001223  0.80652916  1
+  Hf  Hf2  1  0.54321092  0.09455365  0.52761143  1
+  Hf  Hf3  1  0.08916427  0.53669733  0.99354887  1
+  O  O4  1  0.75917196  0.59194934  0.31165552  1
+  O  O5  1  0.80071747  0.10963478  0.32029271  1
+  O  O6  1  0.29199508  0.06614047  0.78780574  1
+  O  O7  1  0.78256643  0.64049435  0.76146305  1
+  O  O8  1  0.31344944  0.60126448  0.76542318  1
+  O  O9  1  0.30078855  0.24391763  0.27951208  1

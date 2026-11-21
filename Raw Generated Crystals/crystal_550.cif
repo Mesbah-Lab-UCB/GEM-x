@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_ZnSnAs2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.13116026
+_cell_length_b   4.16770220
+_cell_length_c   5.99879026
+_cell_angle_alpha   89.94690704
+_cell_angle_beta   90.81499481
+_cell_angle_gamma   90.76757050
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnSnAs2
+_chemical_formula_sum   'Zn1 Sn1 As2'
+_cell_volume   103.26410189
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.51526600  0.63440818  0.69620192  1
+  Sn  Sn1  1  0.01149715  0.12924430  0.85805720  1
+  As  As2  1  0.49380192  0.10039742  0.42053285  1
+  As  As3  1  0.00960428  0.63006049  0.21548414  1

@@ -1,0 +1,28 @@
+# generated using pymatgen
+data_ZrGe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.00010061
+_cell_length_b   3.11035705
+_cell_length_c   5.07895947
+_cell_angle_alpha   72.77124023
+_cell_angle_beta   73.26683807
+_cell_angle_gamma   63.29649734
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZrGe
+_chemical_formula_sum   'Zr1 Ge1'
+_cell_volume   39.76792529
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.76555663  0.48323271  0.75294739  1
+  Zr  Zr1  1  0.27319321  0.06639620  0.45498854  1

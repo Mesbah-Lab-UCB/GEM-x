@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_RbNaF3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.20195913
+_cell_length_b   6.26683521
+_cell_length_c   6.30306721
+_cell_angle_alpha   117.36711884
+_cell_angle_beta   118.85269928
+_cell_angle_gamma   94.56008911
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbNaF3
+_chemical_formula_sum   'Rb2 Na2 F6'
+_cell_volume   175.67372798
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.11439608  0.36912656  0.87777293  1
+  Rb  Rb1  1  0.56783420  0.84951293  0.88817513  1
+  Na  Na2  1  0.12420435  0.79727721  0.37157306  1
+  Na  Na3  1  0.63943964  0.29433525  0.40968633  1
+  F  F4  1  0.40161109  0.42406303  0.24334008  1
+  F  F5  1  0.89491594  0.17425166  0.22925714  1
+  F  F6  1  0.39241523  0.91364235  0.25002745  1
+  F  F7  1  0.85914689  0.68186980  0.23513918  1
+  F  F8  1  0.90700871  0.62848455  0.74708420  1
+  F  F9  1  0.35823816  0.34331694  0.61626166  1

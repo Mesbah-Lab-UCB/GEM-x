@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_BaEu2SbO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.01585054
+_cell_length_b   6.07923555
+_cell_length_c   8.40717506
+_cell_angle_alpha   89.58455658
+_cell_angle_beta   90.00543213
+_cell_angle_gamma   89.78683472
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaEu2SbO6
+_chemical_formula_sum   'Ba2 Eu4 Sb2 O12'
+_cell_volume   307.45508134
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.42585510  0.11880714  0.91366994  1
+  Ba  Ba1  1  0.90745527  0.78013074  0.09767117  1
+  Eu  Eu2  1  0.37110907  0.19395527  0.55449378  1
+  Eu  Eu3  1  0.89325309  0.68287718  0.53528583  1
+  Eu  Eu4  1  0.89084750  0.32617420  0.78662884  1
+  Eu  Eu5  1  0.40080273  0.56152749  0.24985293  1
+  Sb  Sb6  1  0.42445159  0.65570784  0.81575763  1
+  Sb  Sb7  1  0.87712133  0.18494216  0.32853243  1
+  O  O8  1  0.69630826  0.75897717  0.34799898  1
+  O  O9  1  0.63916242  0.42432854  0.92190593  1
+  O  O10  1  0.18506931  0.48587185  0.43176836  1
+  O  O11  1  0.07496290  0.11313298  0.72358966  1
+  O  O12  1  0.66007584  0.93194485  0.64229548  1
+  O  O13  1  0.56841934  0.20928092  0.29779199  1
+  O  O14  1  0.19075987  0.93530673  0.38819090  1
+  O  O15  1  0.25393611  0.46760085  0.92918587  1
+  O  O16  1  0.69453526  0.41901654  0.60654604  1
+  O  O17  1  0.27050915  0.71722984  0.67034447  1
+  O  O18  1  0.95062554  0.25270224  0.15189448  1
+  O  O19  1  0.42610878  0.77647990  0.06265308  1

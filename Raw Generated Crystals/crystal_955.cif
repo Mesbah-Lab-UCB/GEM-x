@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Li3Fe(CoO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.96256709
+_cell_length_b   5.77361870
+_cell_length_c   6.76185274
+_cell_angle_alpha   104.71099854
+_cell_angle_beta   102.98156738
+_cell_angle_gamma   90.48242950
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3Fe(CoO3)2
+_chemical_formula_sum   'Li3 Fe1 Co2 O6'
+_cell_volume   108.74588184
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.55676401  0.91906720  0.89082408  1
+  Li  Li1  1  0.23960808  0.73429781  0.22371896  1
+  Li  Li2  1  0.85773236  0.30705750  0.51853502  1
+  Fe  Fe3  1  0.55087239  0.47236422  0.78411257  1
+  Co  Co4  1  0.31114525  0.76010722  0.55984867  1
+  Co  Co5  1  0.72622693  0.26407892  0.11094253  1
+  O  O6  1  0.91401690  0.68653798  0.71605706  1
+  O  O7  1  0.64718497  0.53128189  0.11699960  1
+  O  O8  1  0.27619740  0.46822649  0.41367158  1
+  O  O9  1  0.60573715  0.05163573  0.38238803  1
+  O  O10  1  0.42700851  0.17038231  0.75101638  1
+  O  O11  1  0.09353234  0.04591194  0.08576765  1

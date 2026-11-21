@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_TaNiO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.24903727
+_cell_length_b   5.04571390
+_cell_length_c   7.76050758
+_cell_angle_alpha   91.38899994
+_cell_angle_beta   90.12014008
+_cell_angle_gamma   108.36879730
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TaNiO3
+_chemical_formula_sum   'Ta2 Ni2 O6'
+_cell_volume   120.69937413
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ta  Ta0  1  0.86740786  0.78652346  0.64180696  1
+  Ta  Ta1  1  0.34244400  0.07266778  0.25658980  1
+  Ni  Ni2  1  0.15644641  0.52153265  0.10067246  1
+  Ni  Ni3  1  0.81498277  0.27734923  0.83734787  1
+  O  O4  1  0.44922256  0.16359374  0.44878083  1
+  O  O5  1  0.44875714  0.11640787  0.74171591  1
+  O  O6  1  0.60197484  0.21044743  0.09705158  1
+  O  O7  1  0.80886954  0.69097352  0.84381890  1
+  O  O8  1  0.15164800  0.55258125  0.56868219  1
+  O  O9  1  0.79940826  0.71282101  0.28650430  1

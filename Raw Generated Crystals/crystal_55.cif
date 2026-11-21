@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_CsC8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.18557739
+_cell_length_b   5.09614372
+_cell_length_c   6.37735653
+_cell_angle_alpha   88.18449402
+_cell_angle_beta   88.61963654
+_cell_angle_gamma   118.58820343
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsC8
+_chemical_formula_sum   'Cs1 C8'
+_cell_volume   147.76158026
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.88489449  0.67263258  0.20948553  1
+  C  C1  1  0.79508567  0.85555351  0.83539808  1
+  C  C2  1  0.43749505  0.83498919  0.58563048  1
+  C  C3  1  0.42755428  0.48377827  0.77685970  1
+  C  C4  1  0.15947565  0.12812258  0.50403857  1
+  C  C5  1  0.19425805  0.16717765  0.74700135  1
+  C  C6  1  0.39207730  0.21375687  0.50631642  1
+  C  C7  1  0.64180785  0.25012141  0.76395327  1
+  C  C8  1  0.33189633  0.35856277  0.87319112  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Dy5SbPd2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.62644386
+_cell_length_b   7.52190924
+_cell_length_c   8.79118061
+_cell_angle_alpha   115.21392822
+_cell_angle_beta   114.17159271
+_cell_angle_gamma   89.51377106
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy5SbPd2
+_chemical_formula_sum   'Dy10 Sb2 Pd4'
+_cell_volume   407.75771897
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.59938049  0.31248468  0.92678505  1
+  Dy  Dy1  1  0.10618924  0.39755255  0.89584035  1
+  Dy  Dy2  1  0.31331009  0.44683611  0.66531980  1
+  Dy  Dy3  1  0.53877532  0.78029001  0.62635267  1
+  Dy  Dy4  1  0.08372906  0.81967628  0.65511817  1
+  Dy  Dy5  1  0.79254448  0.22075558  0.61534977  1
+  Dy  Dy6  1  0.73211801  0.27065247  0.24956083  1
+  Dy  Dy7  1  0.23275554  0.22394052  0.24077448  1
+  Dy  Dy8  1  0.14820658  0.78361779  0.25361830  1
+  Dy  Dy9  1  0.56010759  0.76084363  0.23972398  1
+  Sb  Sb10  1  0.33717489  0.07793285  0.86482090  1
+  Sb  Sb11  1  0.77669650  0.64255404  0.90903652  1
+  Pd  Pd12  1  0.55404198  0.46655813  0.41326749  1
+  Pd  Pd13  1  0.06913538  0.49836913  0.40456873  1
+  Pd  Pd14  1  0.89146376  0.89574194  0.41505277  1
+  Pd  Pd15  1  0.38920227  0.08389483  0.47970521  1

@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CsCu2Cl3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.18818855
+_cell_length_b   7.82184982
+_cell_length_c   7.97274971
+_cell_angle_alpha   110.23183441
+_cell_angle_beta   89.49357605
+_cell_angle_gamma   90.01103210
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsCu2Cl3
+_chemical_formula_sum   'Cs2 Cu4 Cl6'
+_cell_volume   303.56839731
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.85083061  0.02562599  0.99778461  1
+  Cs  Cs1  1  0.36835194  0.74206197  0.60717291  1
+  Cu  Cu2  1  0.27017072  0.45526344  0.97855723  1
+  Cu  Cu3  1  0.22905539  0.04494289  0.27424914  1
+  Cu  Cu4  1  0.73421693  0.34729111  0.26647833  1
+  Cu  Cu5  1  0.72957981  0.33496109  0.60190141  1
+  Cl  Cl6  1  0.86275208  0.06417203  0.54614210  1
+  Cl  Cl7  1  0.36977434  0.22858234  0.77340198  1
+  Cl  Cl8  1  0.34232914  0.76042783  0.05292444  1
+  Cl  Cl9  1  0.83354247  0.53739071  0.75527287  1
+  Cl  Cl10  1  0.33972627  0.28007954  0.36717191  1
+  Cl  Cl11  1  0.85723674  0.57675421  0.28629807  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Mg2H2CO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.81971502
+_cell_length_b   6.63903999
+_cell_length_c   6.65202093
+_cell_angle_alpha   114.22364807
+_cell_angle_beta   93.10531616
+_cell_angle_gamma   91.42406464
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg2H2CO5
+_chemical_formula_sum   'Mg4 H4 C2 O10'
+_cell_volume   233.72904802
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.47760147  0.28345847  0.64162385  1
+  Mg  Mg1  1  0.12572518  0.43294454  0.21909055  1
+  Mg  Mg2  1  0.63438952  0.69269848  0.13569249  1
+  Mg  Mg3  1  0.13585319  0.62485206  0.77166998  1
+  H  H4  1  0.62928826  0.57838130  0.51040769  1
+  H  H5  1  0.90678418  0.20940217  0.82983983  1
+  H  H6  1  0.65578872  0.89074242  0.54407495  1
+  H  H7  1  0.19697231  0.90887338  0.13854052  1
+  C  C8  1  0.13168564  0.90868688  0.48280120  1
+  C  C9  1  0.61615431  0.21022445  0.05600399  1
+  O  O10  1  0.69642842  0.97872543  0.21101612  1
+  O  O11  1  0.24121767  0.02591122  0.88524914  1
+  O  O12  1  0.86345798  0.37702399  0.75394750  1
+  O  O13  1  0.40548754  0.36601028  0.89391893  1
+  O  O14  1  1.00531888  0.72784925  0.18512681  1
+  O  O15  1  0.40652293  0.63128579  0.21385592  1
+  O  O16  1  0.44427621  0.69657749  0.63453329  1
+  O  O17  1  0.96215940  0.59059894  0.53334802  1
+  O  O18  1  0.86372656  0.27423525  0.17779453  1
+  O  O19  1  0.37590647  0.25601703  0.33119848  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Tb3AlCo11Rh5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.08073950
+_cell_length_b   8.62666225
+_cell_length_c   8.68966961
+_cell_angle_alpha   119.06429291
+_cell_angle_beta   89.85648346
+_cell_angle_gamma   89.72499847
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb3AlCo11Rh5
+_chemical_formula_sum   'Tb3 Al1 Co11 Rh5'
+_cell_volume   267.37577038
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.12552632  0.29215470  0.11557116  1
+  Tb  Tb1  1  0.12031201  0.75050271  0.44085643  1
+  Tb  Tb2  1  0.13315997  0.64175475  0.76525164  1
+  Co  Co3  1  0.59182775  0.97877491  0.59100497  1
+  Co  Co4  1  0.60210675  0.85752046  0.94940358  1
+  Co  Co5  1  0.59396917  0.41480130  0.40309143  1
+  Co  Co6  1  0.14821169  0.97255546  0.37914032  1
+  Co  Co7  1  0.15167814  0.32789487  0.46682087  1
+  Co  Co8  1  0.14127201  0.23891251  0.69309819  1
+  Co  Co9  1  0.13844408  0.82383013  0.10975876  1
+  Al  Al10  1  0.59863639  0.32512948  0.88119912  1
+  Co  Co11  1  0.60200047  0.41021556  0.69963706  1
+  Co  Co12  1  0.59813011  0.52364719  0.24236980  1
+  Co  Co13  1  0.60681081  0.60612714  0.91393328  1
+  Rh  Rh14  1  0.59637529  0.83600426  0.28132737  1
+  Rh  Rh15  1  0.61161059  0.11202667  0.88779795  1
+  Co  Co16  1  0.60017133  0.22271192  0.52594590  1
+  Rh  Rh17  1  0.60455209  0.15394410  0.25007093  1
+  Rh  Rh18  1  0.58555937  0.77367914  0.64673573  1
+  Rh  Rh19  1  0.58863246  0.58863515  0.58987558  1

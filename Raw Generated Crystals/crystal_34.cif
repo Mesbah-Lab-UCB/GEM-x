@@ -1,0 +1,39 @@
+# generated using pymatgen
+data_Ge8As5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.77691007
+_cell_length_b   7.67708111
+_cell_length_c   10.83339119
+_cell_angle_alpha   96.33377075
+_cell_angle_beta   95.38558960
+_cell_angle_gamma   93.05884552
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ge8As5
+_chemical_formula_sum   'Ge8 As5'
+_cell_volume   310.18055669
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ge  Ge0  1  0.85223699  0.53893298  0.11110365  1
+  Ge  Ge1  1  0.86238652  0.09128407  0.13546115  1
+  Ge  Ge2  1  0.55407250  0.18260208  0.88194573  1
+  Ge  Ge3  1  0.08296411  0.90057933  0.22957841  1
+  Ge  Ge4  1  0.49656183  0.87074798  0.76504159  1
+  Ge  Ge5  1  0.91489971  0.56644440  0.86283416  1
+  Ge  Ge6  1  0.26311195  0.43172336  0.47217432  1
+  Ge  Ge7  1  0.80951881  0.62862855  0.61142218  1
+  As  As8  1  0.69652677  0.15010905  0.53794867  1
+  As  As9  1  0.51467311  0.34029812  0.12388687  1
+  As  As10  1  0.28204435  0.26226339  0.75023806  1
+  As  As11  1  0.37667906  0.73559552  0.96027035  1
+  As  As12  1  0.23440389  0.78876281  0.43377584  1

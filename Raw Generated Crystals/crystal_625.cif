@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Rb2Sr2Cl5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.91257095
+_cell_length_b   8.01449394
+_cell_length_c   8.76106453
+_cell_angle_alpha   114.64456177
+_cell_angle_beta   90.21138000
+_cell_angle_gamma   89.89704132
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2Sr2Cl5
+_chemical_formula_sum   'Rb2 Sr2 Cl5'
+_cell_volume   313.51672847
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.84269077  0.72803104  0.98337144  1
+  Rb  Rb1  1  0.33186671  0.29533854  0.82896531  1
+  Sr  Sr2  1  0.31285292  0.71689010  0.49043655  1
+  Sr  Sr3  1  0.82869226  0.19558048  0.40985253  1
+  Cl  Cl4  1  0.29392129  0.63027507  0.14297064  1
+  Cl  Cl5  1  0.84066486  0.19215792  0.99093753  1
+  Cl  Cl6  1  0.31626469  0.04843467  0.45674866  1
+  Cl  Cl7  1  0.83095300  0.52110958  0.42866668  1
+  Cl  Cl8  1  0.81743813  0.87144858  0.71122003  1

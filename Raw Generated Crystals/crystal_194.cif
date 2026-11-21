@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_ZnSiNi6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.50406241
+_cell_length_b   3.53018999
+_cell_length_c   7.36117840
+_cell_angle_alpha   89.36004639
+_cell_angle_beta   89.81260681
+_cell_angle_gamma   90.34411621
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnSiNi6
+_chemical_formula_sum   'Zn1 Si1 Ni6'
+_cell_volume   91.04999215
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.25464496  0.61310935  0.44023335  1
+  Si  Si1  1  0.69908261  0.15217808  0.45292902  1
+  Ni  Ni2  1  0.22249846  0.14104660  0.70186555  1
+  Ni  Ni3  1  0.24165247  0.61141509  0.93572837  1
+  Ni  Ni4  1  0.24966355  0.13757768  0.22789851  1
+  Ni  Ni5  1  0.71073151  0.14227703  0.89279985  1
+  Ni  Ni6  1  0.72585857  0.63608694  0.22944739  1
+  Ni  Ni7  1  0.72475338  0.61132967  0.66353136  1

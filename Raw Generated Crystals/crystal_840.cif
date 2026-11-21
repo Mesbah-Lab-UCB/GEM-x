@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Y2AlCo3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.03671455
+_cell_length_b   5.00701761
+_cell_length_c   5.02779341
+_cell_angle_alpha   61.91186142
+_cell_angle_beta   62.41567612
+_cell_angle_gamma   61.52701950
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Y2AlCo3
+_chemical_formula_sum   'Y2 Al1 Co3'
+_cell_volume   93.56227771
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.57631397  0.13960016  0.73369694  1
+  Y  Y1  1  0.82808959  0.35014856  0.04871096  1
+  Al  Al2  1  0.18841127  0.71527910  0.37738413  1
+  Co  Co3  1  0.68213880  0.67218953  0.40316364  1
+  Co  Co4  1  0.22577284  0.22479209  0.39889038  1
+  Co  Co5  1  0.21283814  0.70783925  0.83232665  1

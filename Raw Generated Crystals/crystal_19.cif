@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Li2SnAu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.60034847
+_cell_length_b   4.57071495
+_cell_length_c   4.61984491
+_cell_angle_alpha   60.14014435
+_cell_angle_beta   60.70528030
+_cell_angle_gamma   60.18165970
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2SnAu
+_chemical_formula_sum   'Li2 Sn1 Au1'
+_cell_volume   69.21686968
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.15291771  0.55388141  0.94718504  1
+  Li  Li1  1  0.88877153  0.33608457  0.72182965  1
+  Sn  Sn2  1  0.40443578  0.83899343  0.21598604  1
+  Au  Au3  1  0.66226494  0.07385947  0.47446540  1

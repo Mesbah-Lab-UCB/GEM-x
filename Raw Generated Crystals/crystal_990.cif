@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Ca2Ge6Pt
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.33185482
+_cell_length_b   4.40276003
+_cell_length_c   10.03226566
+_cell_angle_alpha   94.28952026
+_cell_angle_beta   102.88808441
+_cell_angle_gamma   90.60507965
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2Ge6Pt
+_chemical_formula_sum   'Ca2 Ge6 Pt1'
+_cell_volume   185.92079665
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.27987564  0.57059789  0.12682444  1
+  Ca  Ca1  1  0.78359425  0.51559347  0.63088751  1
+  Ge  Ge2  1  0.22183001  0.93489873  0.78197026  1
+  Ge  Ge3  1  0.47786739  0.27335373  0.87537688  1
+  Ge  Ge4  1  0.90305042  0.27355406  0.34569600  1
+  Ge  Ge5  1  0.43631098  0.79380506  0.41384333  1
+  Ge  Ge6  1  0.72412062  0.76852864  0.92337346  1
+  Ge  Ge7  1  0.73138344  0.18038890  0.12095307  1
+  Pt  Pt8  1  0.12534264  0.08011757  0.51012564  1

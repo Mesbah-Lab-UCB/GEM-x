@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Tb4Cd(NiGe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.29903030
+_cell_length_b   6.95834017
+_cell_length_c   8.17821884
+_cell_angle_alpha   112.56349945
+_cell_angle_beta   105.69377899
+_cell_angle_gamma   90.42861938
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb4Cd(NiGe2)2
+_chemical_formula_sum   'Tb4 Cd1 Ni2 Ge4'
+_cell_volume   215.78559519
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.53858376  0.75508177  0.36786500  1
+  Tb  Tb1  1  0.28304112  0.21566632  0.38796988  1
+  Tb  Tb2  1  0.46686664  0.45146662  0.03053947  1
+  Tb  Tb3  1  0.47468972  0.90625417  0.01874104  1
+  Cd  Cd4  1  0.79412377  0.49284220  0.68556875  1
+  Ni  Ni5  1  0.67614293  0.90295035  0.69559634  1
+  Ni  Ni6  1  0.13609305  0.14921609  0.67655182  1
+  Ge  Ge7  1  0.07167885  0.84293658  0.19044057  1
+  Ge  Ge8  1  0.84283757  0.22663498  0.87332022  1
+  Ge  Ge9  1  0.88721806  0.39933056  0.27604213  1
+  Ge  Ge10  1  0.22823974  0.69454503  0.61888880  1

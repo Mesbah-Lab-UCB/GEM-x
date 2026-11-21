@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_NaAgO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.56028128
+_cell_length_b   7.23490047
+_cell_length_c   7.32490683
+_cell_angle_alpha   83.30337524
+_cell_angle_beta   72.34028625
+_cell_angle_gamma   72.32655334
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaAgO
+_chemical_formula_sum   'Na4 Ag4 O4'
+_cell_volume   219.33435570
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.86067492  0.37217245  0.04772961  1
+  Na  Na1  1  0.64010262  0.59664088  0.46599340  1
+  Na  Na2  1  0.87857503  0.98664069  0.37644321  1
+  Na  Na3  1  0.42866775  0.05924649  0.65422434  1
+  Ag  Ag4  1  0.17754053  0.44785663  0.67215395  1
+  Ag  Ag5  1  0.55413365  0.77170968  0.05550755  1
+  Ag  Ag6  1  0.07644499  0.80293238  0.88517380  1
+  Ag  Ag7  1  0.32658485  0.31555206  0.29985812  1
+  O  O8  1  0.87258148  0.83490139  0.67177606  1
+  O  O9  1  0.56062537  0.35256773  0.48070985  1
+  O  O10  1  0.35448793  0.85627502  0.29829705  1
+  O  O11  1  0.37945712  0.54423237  0.07508934  1

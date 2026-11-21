@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_MnNiSnO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.18909788
+_cell_length_b   6.17551565
+_cell_length_c   6.72463036
+_cell_angle_alpha   112.13218689
+_cell_angle_beta   110.91754913
+_cell_angle_gamma   90.04237366
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnNiSnO4
+_chemical_formula_sum   'Mn2 Ni2 Sn2 O8'
+_cell_volume   184.16759142
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.08144715  0.22360158  0.16589427  1
+  Mn  Mn1  1  0.56192070  0.76832914  0.53099126  1
+  Ni  Ni2  1  0.09254801  0.49029049  0.62531441  1
+  Ni  Ni3  1  0.58942008  0.74425018  0.13694260  1
+  Sn  Sn4  1  0.59379745  0.29167962  0.49033722  1
+  Sn  Sn5  1  0.11366501  -0.00447409  0.83586234  1
+  O  O6  1  0.75074190  0.16666207  0.38358974  1
+  O  O7  1  0.31451806  0.67005193  0.61089641  1
+  O  O8  1  0.74772406  0.55534601  0.75510705  1
+  O  O9  1  0.75345659  0.59709752  0.38721967  1
+  O  O10  1  0.69916916  0.07800728  0.88782388  1
+  O  O11  1  0.30152422  0.95858634  0.29727465  1
+  O  O12  1  0.20809741  0.45280945  0.23361681  1
+  O  O13  1  0.30758953  0.32494739  0.80554849  1

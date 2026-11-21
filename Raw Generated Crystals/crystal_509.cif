@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Gd2(Zn2Ge)3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.98274088
+_cell_length_b   7.65966606
+_cell_length_c   7.52395391
+_cell_angle_alpha   119.37347412
+_cell_angle_beta   89.61949921
+_cell_angle_gamma   89.65927887
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Gd2(Zn2Ge)3
+_chemical_formula_sum   'Gd2 Zn6 Ge3'
+_cell_volume   200.00561810
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Gd  Gd0  1  0.61043191  0.68037367  0.14041114  1
+  Gd  Gd1  1  0.62456429  0.09664179  0.61184698  1
+  Zn  Zn2  1  0.14552742  0.36923233  0.16609572  1
+  Zn  Zn3  1  0.14017482  0.40846509  0.83946717  1
+  Zn  Zn4  1  0.62256885  0.15935361  0.98742437  1
+  Zn  Zn5  1  0.64360404  0.67070919  0.60841423  1
+  Zn  Zn6  1  0.14126348  0.74542856  0.47538739  1
+  Zn  Zn7  1  0.64187044  0.38599646  0.39395007  1
+  Ge  Ge8  1  0.13705197  0.03746719  0.23430055  1
+  Ge  Ge9  1  0.15359563  0.78090554  0.88108385  1
+  Ge  Ge10  1  0.14504991  0.40135986  0.61051422  1

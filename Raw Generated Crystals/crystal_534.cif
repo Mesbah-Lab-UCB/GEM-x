@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_As4Pt
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.82043815
+_cell_length_b   4.16499329
+_cell_length_c   6.71013260
+_cell_angle_alpha   89.72722626
+_cell_angle_beta   90.25983429
+_cell_angle_gamma   100.27011871
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   As4Pt
+_chemical_formula_sum   'As4 Pt1'
+_cell_volume   105.05967868
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  As  As0  1  0.16826668  0.20569009  0.89200956  1
+  As  As1  1  0.66541910  0.09016570  0.39754772  1
+  As  As2  1  0.14925376  0.65601301  0.66389179  1
+  As  As3  1  0.65532100  0.59885609  0.07847038  1
+  Pt  Pt4  1  0.17566223  0.45015413  0.32266289  1

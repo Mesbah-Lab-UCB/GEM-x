@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Sr2LiCO5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.43699551
+_cell_length_b   5.89857197
+_cell_length_c   8.21326637
+_cell_angle_alpha   111.90876007
+_cell_angle_beta   110.07742310
+_cell_angle_gamma   89.58615875
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2LiCO5
+_chemical_formula_sum   'Sr4 Li2 C2 O10'
+_cell_volume   227.31057732
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.44658646  0.66488731  0.31172898  1
+  Sr  Sr1  1  0.91476929  0.24528861  0.85805058  1
+  Sr  Sr2  1  0.14946625  0.16366409  0.33505440  1
+  Sr  Sr3  1  0.65393019  0.69164324  0.91325331  1
+  Li  Li4  1  0.36589298  0.75987411  0.60637319  1
+  Li  Li5  1  0.68190378  0.23428065  0.44174597  1
+  C  C6  1  0.39335799  0.25413358  0.92100292  1
+  C  C7  1  0.89651138  0.70697653  0.44703811  1
+  O  O8  1  0.27777565  0.34160879  0.85077375  1
+  O  O9  1  0.70125532  0.12983312  0.88408393  1
+  O  O10  1  0.41587412  0.09044646  0.14520836  1
+  O  O11  1  0.28181165  0.31133518  0.60753584  1
+  O  O12  1  0.05054535  0.45661774  0.21288881  1
+  O  O13  1  0.86422837  0.54485607  0.49071577  1
+  O  O14  1  0.28001261  0.78023225  0.85807061  1
+  O  O15  1  0.86897016  0.88440281  0.26146901  1
+  O  O16  1  0.80083191  0.83886349  0.49773717  1
+  O  O17  1  0.55685717  0.51000011  0.60063142  1

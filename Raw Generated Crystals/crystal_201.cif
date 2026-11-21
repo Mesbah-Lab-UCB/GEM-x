@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Sr4Ni2Pd2O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.65872383
+_cell_length_b   5.68691492
+_cell_length_c   7.56410027
+_cell_angle_alpha   92.99880219
+_cell_angle_beta   91.22268677
+_cell_angle_gamma   89.50262451
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr4Ni2Pd2O11
+_chemical_formula_sum   'Sr4 Ni2 Pd2 O11'
+_cell_volume   243.02224539
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.67003155  0.08442244  0.22368719  1
+  Sr  Sr1  1  0.19026834  0.56276667  0.76789093  1
+  Sr  Sr2  1  0.48498744  0.56420004  0.42548662  1
+  Sr  Sr3  1  0.96681070  0.09835392  0.75252640  1
+  Pd  Pd4  1  0.16083848  0.08405174  0.07287095  1
+  Pd  Pd5  1  0.56295884  0.11549482  0.60367578  1
+  Ni  Ni6  1  0.75979358  0.58416224  0.94865185  1
+  Ni  Ni7  1  0.10670842  0.05894739  0.43785462  1
+  O  O8  1  0.84799558  0.77597153  0.95833451  1
+  O  O9  1  0.36500376  0.21612684  0.51405793  1
+  O  O10  1  0.85722905  0.28291932  0.50612962  1
+  O  O11  1  0.36720473  0.78132868  0.96413660  1
+  O  O12  1  0.36912966  0.77347964  0.58089685  1
+  O  O13  1  0.70096737  0.47672394  0.72460639  1
+  O  O14  1  0.39008191  0.81603658  0.28786260  1
+  O  O15  1  0.84345210  0.32155642  0.97771692  1
+  O  O16  1  0.86097974  0.79883069  0.48250633  1
+  O  O17  1  0.33214197  0.24993375  0.92166805  1
+  O  O18  1  0.21475783  0.35801649  0.25205007  1

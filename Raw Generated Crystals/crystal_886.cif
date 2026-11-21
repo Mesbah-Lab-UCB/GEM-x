@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Th2Br7Cl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.99867249
+_cell_length_b   7.08503389
+_cell_length_c   8.40050697
+_cell_angle_alpha   113.01770782
+_cell_angle_beta   113.23962402
+_cell_angle_gamma   91.82266998
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Th2Br7Cl
+_chemical_formula_sum   'Th2 Br7 Cl1'
+_cell_volume   343.64153666
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Th  Th0  1  0.57423431  0.48442417  0.82861292  1
+  Th  Th1  1  0.19522703  0.88931245  0.41148958  1
+  Br  Br2  1  0.55987990  0.52593940  0.34293416  1
+  Br  Br3  1  0.35401404  0.72216845  0.66321856  1
+  Br  Br4  1  0.57125175  0.22418512  1.00370800  1
+  Br  Br5  1  0.89502406  0.50866061  0.74759585  1
+  Br  Br6  1  0.91984177  0.01181615  0.66368783  1
+  Br  Br7  1  0.64901543  0.76403445  0.07059089  1
+  Br  Br8  1  0.13475806  0.82333618  0.10899850  1
+  Cl  Cl9  1  0.32945344  0.26411864  0.55585361  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Sr2VMoO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.87434006
+_cell_length_b   6.81695938
+_cell_length_c   7.02486277
+_cell_angle_alpha   108.48983765
+_cell_angle_beta   108.85109711
+_cell_angle_gamma   108.61594391
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2VMoO6
+_chemical_formula_sum   'Sr4 V2 Mo2 O12'
+_cell_volume   260.81677231
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.80261564  0.73239452  0.66091716  1
+  Sr  Sr1  1  0.31676745  0.94034791  0.23566687  1
+  Sr  Sr2  1  0.32930845  0.25519431  0.65175992  1
+  Sr  Sr3  1  0.75071597  0.43933946  0.14267232  1
+  V  V4  1  0.31481346  0.43691504  0.15996891  1
+  V  V5  1  0.32440090  0.74314868  0.64225376  1
+  Mo  Mo6  1  0.78741181  0.28953725  0.63455880  1
+  Mo  Mo7  1  0.78500295  0.88998234  0.12451228  1
+  O  O8  1  0.11104190  0.24032611  0.25715852  1
+  O  O9  1  0.51520598  0.94131935  0.61848015  1
+  O  O10  1  0.57602620  0.69279087  0.26411068  1
+  O  O11  1  0.11119457  0.89404202  0.41669196  1
+  O  O12  1  0.12261829  0.30703235  0.94796950  1
+  O  O13  1  0.55658746  0.38015398  0.40538463  1
+  O  O14  1  0.55675638  0.95252180  0.95384526  1
+  O  O15  1  0.10380933  0.58081353  0.71511215  1
+  O  O16  1  0.24681741  0.61103958  0.44398236  1
+  O  O17  1  0.95525438  0.70053160  0.98834801  1
+  O  O18  1  0.56857437  0.62990987  0.79859626  1
+  O  O19  1  0.78259528  0.19122930  0.45372134  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Cs2AlCu(CN)6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.27308226
+_cell_length_b   7.32089663
+_cell_length_c   7.19777584
+_cell_angle_alpha   59.79131317
+_cell_angle_beta   59.95355606
+_cell_angle_gamma   60.09287262
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2AlCu(CN)6
+_chemical_formula_sum   'Cs2 Al1 Cu1 C6 N6'
+_cell_volume   270.66181481
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.40794593  0.23756924  0.25332743  1
+  Cs  Cs1  1  0.81934112  0.64148116  0.71412206  1
+  Al  Al2  1  0.97636259  0.84377575  0.92134523  1
+  Cu  Cu3  1  0.54517299  0.40164763  0.48432815  1
+  C  C4  1  0.79526901  0.20719427  0.70489287  1
+  C  C5  1  0.32806975  0.59044635  0.70170695  1
+  C  C6  1  0.41226643  0.16950794  0.72106647  1
+  C  C7  1  0.37538698  0.58482409  0.25006551  1
+  C  C8  1  0.30214202  0.15371928  0.65321624  1
+  C  C9  1  0.84505445  0.20442671  0.21577820  1
+  N  N10  1  0.46997350  0.69643927  0.07003432  1
+  N  N11  1  0.89932752  0.17193756  0.54483122  1
+  N  N12  1  0.38438967  0.10594603  0.05038738  1
+  N  N13  1  0.88725889  0.73807406  0.41948780  1
+  N  N14  1  0.44710141  0.17580745  0.58253562  1
+  N  N15  1  0.89741361  0.70935082  0.08313423  1

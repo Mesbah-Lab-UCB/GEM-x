@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_NaPd3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.97687578
+_cell_length_b   3.92837501
+_cell_length_c   4.05447102
+_cell_angle_alpha   89.78808594
+_cell_angle_beta   90.26671600
+_cell_angle_gamma   90.23325348
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaPd3
+_chemical_formula_sum   'Na1 Pd3'
+_cell_volume   63.33997982
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.69849026  0.62095439  0.17546815  1
+  Pd  Pd1  1  0.70343149  0.18031010  0.70092571  1
+  Pd  Pd2  1  0.22585548  0.14919463  0.18150175  1
+  Pd  Pd3  1  0.22405003  0.62796277  0.67289448  1

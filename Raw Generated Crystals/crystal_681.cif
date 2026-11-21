@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Nb2Ru
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.30847597
+_cell_length_b   4.43835545
+_cell_length_c   5.72052574
+_cell_angle_alpha   90.40739441
+_cell_angle_beta   89.66414642
+_cell_angle_gamma   90.27831268
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Nb2Ru
+_chemical_formula_sum   'Nb4 Ru2'
+_cell_volume   109.38511379
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Nb  Nb0  1  0.90224242  0.20780486  0.92253518  1
+  Nb  Nb1  1  0.45785791  0.34449425  0.57167912  1
+  Nb  Nb2  1  0.43342602  0.83799642  0.09416412  1
+  Nb  Nb3  1  0.90756947  0.76842821  0.48575962  1
+  Ru  Ru4  1  0.93188626  0.32144469  0.26288146  1
+  Ru  Ru5  1  0.47120279  0.79228795  0.74384761  1

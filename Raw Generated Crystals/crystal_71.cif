@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_SmUTe6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.18654919
+_cell_length_b   4.23653412
+_cell_length_c   13.59379578
+_cell_angle_alpha   88.85009003
+_cell_angle_beta   97.96571350
+_cell_angle_gamma   89.36306763
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SmUTe6
+_chemical_formula_sum   'Sm1 U1 Te6'
+_cell_volume   238.70780254
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.67914134  0.27807194  0.48860943  1
+  U  U1  1  0.41005650  0.77127707  0.94383222  1
+  Te  Te2  1  0.20984706  0.74820757  0.45333093  1
+  Te  Te3  1  0.14019951  0.29574120  0.29167712  1
+  Te  Te4  1  0.34030116  0.28162149  0.77688611  1
+  Te  Te5  1  0.83176208  0.78009784  0.78738821  1
+  Te  Te6  1  0.56798971  0.79292774  0.24541607  1
+  Te  Te7  1  0.94185644  0.34902582  0.03237252  1

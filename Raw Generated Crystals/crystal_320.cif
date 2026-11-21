@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_YbSmNi
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.88570452
+_cell_length_b   5.33933783
+_cell_length_c   6.05103397
+_cell_angle_alpha   85.46244049
+_cell_angle_beta   80.98561859
+_cell_angle_gamma   78.38794708
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YbSmNi
+_chemical_formula_sum   'Yb2 Sm2 Ni2'
+_cell_volume   152.52467561
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sm  Sm0  1  0.73194528  0.04132024  0.54224849  1
+  Sm  Sm1  1  0.22240521  0.53635144  0.48727787  1
+  Yb  Yb2  1  0.73546785  0.74439931  0.02334756  1
+  Yb  Yb3  1  0.22153604  0.23058262  0.01576941  1
+  Ni  Ni4  1  0.69894993  0.38817775  0.87190974  1
+  Ni  Ni5  1  0.26316506  0.80308414  0.89032763  1

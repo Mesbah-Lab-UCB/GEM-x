@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_BaRhO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.77841902
+_cell_length_b   5.65934086
+_cell_length_c   10.22347736
+_cell_angle_alpha   89.86380768
+_cell_angle_beta   89.29463959
+_cell_angle_gamma   119.83859253
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaRhO3
+_chemical_formula_sum   'Ba4 Rh4 O12'
+_cell_volume   289.97091579
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.76143426  0.23593576  0.60159087  1
+  Ba  Ba1  1  0.12916516  0.84930885  1.00860357  1
+  Ba  Ba2  1  0.41375920  0.50528055  0.80392468  1
+  Ba  Ba3  1  0.76351368  0.51451337  0.29429305  1
+  Rh  Rh4  1  0.48035902  0.94268370  0.22954412  1
+  Rh  Rh5  1  0.78732967  0.22742234  0.93706012  1
+  Rh  Rh6  1  0.35478902  0.92239940  0.45159787  1
+  Rh  Rh7  1  0.10523734  0.76523030  0.65712935  1
+  O  O8  1  0.76879251  0.89461505  0.11492118  1
+  O  O9  1  0.75034177  0.65077686  0.54208958  1
+  O  O10  1  0.77757996  0.90483588  0.37084109  1
+  O  O11  1  0.31251821  0.63296592  0.10179242  1
+  O  O12  1  0.33097214  0.17686436  0.10344374  1
+  O  O13  1  0.30640110  0.19085608  0.52388537  1
+  O  O14  1  0.11967976  0.17230025  0.81148624  1
+  O  O15  1  0.30804893  0.69392109  0.54583120  1
+  O  O16  1  0.60732466  0.13526851  0.86411244  1
+  O  O17  1  0.33932906  0.66642869  0.34340876  1
+  O  O18  1  0.80205303  0.57348788  0.81830096  1
+  O  O19  1  0.89498878  0.28666893  0.12314798  1

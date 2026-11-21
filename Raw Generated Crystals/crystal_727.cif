@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Ca2CeTa3O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.86360765
+_cell_length_b   3.89028358
+_cell_length_c   14.59625912
+_cell_angle_alpha   98.38405609
+_cell_angle_beta   97.98805237
+_cell_angle_gamma   90.14218903
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2CeTa3O11
+_chemical_formula_sum   'Ca2 Ce1 Ta3 O11'
+_cell_volume   214.88097561
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.89585429  0.19375020  0.77637506  1
+  Ca  Ca1  1  0.13833129  0.77712500  0.33260828  1
+  Ca  Ca2  1  0.63922143  0.68303484  0.16221002  1
+  Ta  Ta3  1  0.95677555  0.67519665  0.93344927  1
+  Ta  Ta4  1  0.45528013  0.38906732  0.47536865  1
+  Ta  Ta5  1  0.33531672  0.07057460  0.60901737  1
+  O  O6  1  0.34925771  0.15966368  0.32273015  1
+  O  O7  1  0.69724214  0.90360463  0.05523309  1
+  O  O8  1  0.30016199  0.43833151  0.61903787  1
+  O  O9  1  0.78019851  0.92849302  0.59539425  1
+  O  O10  1  0.88642597  0.36505470  0.47356427  1
+  O  O11  1  0.45421609  0.63661349  0.83086479  1
+  O  O12  1  0.65851736  0.76326871  0.36239141  1
+  O  O13  1  0.19054517  0.44328797  0.09541789  1
+  O  O14  1  0.73320884  0.33037111  0.20376593  1
+  O  O15  1  0.32430756  0.11079522  0.96595430  1
+  O  O16  1  0.42167416  0.65364575  0.49419224  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Sr3In3Pb2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.06728506
+_cell_length_b   6.97085476
+_cell_length_c   16.90182495
+_cell_angle_alpha   89.81632233
+_cell_angle_beta   90.10328674
+_cell_angle_gamma   113.70228577
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr3In3Pb2
+_chemical_formula_sum   'Sr6 In6 Pb4'
+_cell_volume   546.66407784
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.64798516  0.08076970  0.05083696  1
+  Sr  Sr1  1  0.62463152  0.06092142  0.57341802  1
+  Sr  Sr2  1  0.83755171  0.64229280  0.36296886  1
+  Sr  Sr3  1  0.42942438  0.65831220  0.75834340  1
+  Sr  Sr4  1  0.08730626  0.16661435  0.88582736  1
+  Sr  Sr5  1  0.34212461  0.16965766  0.29676268  1
+  In  In6  1  0.87070751  0.63367593  0.05127252  1
+  In  In7  1  0.35112116  0.69462121  0.98336375  1
+  In  In8  1  0.11579385  0.33314764  0.48377085  1
+  In  In9  1  0.36663431  0.65898204  0.56140184  1
+  In  In10  1  0.13791421  0.36598951  0.13021725  1
+  In  In11  1  0.70569634  0.49208635  0.62320399  1
+  Pb  Pb12  1  0.49805886  0.69324267  0.16767916  1
+  Pb  Pb13  1  0.16490296  0.06050953  0.68746865  1
+  Pb  Pb14  1  0.75977838  0.45681074  0.82852137  1
+  Pb  Pb15  1  0.37073714  0.03702636  0.43158191  1

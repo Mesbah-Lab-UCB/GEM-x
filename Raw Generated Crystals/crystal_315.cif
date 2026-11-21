@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Lu5Co2Sb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.54017115
+_cell_length_b   7.45260143
+_cell_length_c   8.30111694
+_cell_angle_alpha   115.72621918
+_cell_angle_beta   116.44660950
+_cell_angle_gamma   90.07616425
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Lu5Co2Sb
+_chemical_formula_sum   'Lu10 Co4 Sb2'
+_cell_volume   365.13693910
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Lu  Lu0  1  0.13341579  0.69315505  0.48147288  1
+  Lu  Lu1  1  0.59747112  0.37875906  0.48182994  1
+  Lu  Lu2  1  0.94579279  0.84822774  0.10396804  1
+  Lu  Lu3  1  0.60657275  0.41615826  0.10204422  1
+  Lu  Lu4  1  0.46239436  0.87856346  0.16949968  1
+  Lu  Lu5  1  0.10712785  0.34090495  0.10457651  1
+  Lu  Lu6  1  0.20821492  0.54915106  0.76343846  1
+  Lu  Lu7  1  0.17881213  0.13442193  0.46593225  1
+  Lu  Lu8  1  0.69860482  0.30832154  0.74173939  1
+  Lu  Lu9  1  0.58468270  0.93587911  0.74975395  1
+  Co  Co10  1  0.41915524  0.64397269  0.34862545  1
+  Co  Co11  1  0.29008541  0.18953249  0.30794299  1
+  Co  Co12  1  0.79225636  0.85243374  0.36402449  1
+  Co  Co13  1  0.92129230  0.34292516  0.36145115  1
+  Sb  Sb14  1  0.21038920  0.11358750  0.79738081  1
+  Sb  Sb15  1  0.64205563  0.66451776  0.79358470  1

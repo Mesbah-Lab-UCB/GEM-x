@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_BaSmCu2F5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.77097273
+_cell_length_b   5.76749134
+_cell_length_c   8.13730812
+_cell_angle_alpha   97.48255157
+_cell_angle_beta   89.71667480
+_cell_angle_gamma   90.21893311
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaSmCu2F5
+_chemical_formula_sum   'Ba2 Sm2 Cu4 F10'
+_cell_volume   268.53144700
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.84322882  0.84639025  0.49354377  1
+  Ba  Ba1  1  0.36103013  0.36889553  0.47241759  1
+  Sm  Sm2  1  0.87253296  0.84031510  0.94646484  1
+  Sm  Sm3  1  0.42025730  0.35889709  0.98791409  1
+  Cu  Cu4  1  0.41944101  0.85409886  0.23773140  1
+  Cu  Cu5  1  0.87904876  0.37837952  0.23172230  1
+  Cu  Cu6  1  0.39945054  0.87041885  0.71284735  1
+  Cu  Cu7  1  0.88167489  0.37612057  0.70114875  1
+  F  F8  1  0.38251498  0.86123323  0.42769983  1
+  F  F9  1  0.68216026  0.61860484  0.66722655  1
+  F  F10  1  0.65845859  0.60737914  0.22766727  1
+  F  F11  1  0.16580071  0.13997591  0.67516309  1
+  F  F12  1  0.66003418  0.13267280  0.68930221  1
+  F  F13  1  0.19357273  0.57212448  0.20807789  1
+  F  F14  1  0.70854396  0.12734838  0.22688109  1
+  F  F15  1  0.20089293  0.56663501  0.73541921  1
+  F  F16  1  0.33093548  0.93156713  0.94800442  1
+  F  F17  1  0.82325649  0.38025099  0.92947423  1

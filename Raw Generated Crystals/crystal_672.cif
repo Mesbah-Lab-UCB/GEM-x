@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_MgMnCuO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.83957291
+_cell_length_b   5.71100569
+_cell_length_c   6.01138544
+_cell_angle_alpha   118.28146362
+_cell_angle_beta   118.33577728
+_cell_angle_gamma   88.55688477
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgMnCuO4
+_chemical_formula_sum   'Mg2 Mn2 Cu2 O8'
+_cell_volume   150.14800640
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.49141511  0.55422169  0.74513102  1
+  Mg  Mg1  1  0.35903150  0.74132866  0.27335322  1
+  Mn  Mn2  1  0.93035346  0.00981025  0.18837333  1
+  Mn  Mn3  1  0.93231493  0.01580682  0.58630466  1
+  Cu  Cu4  1  0.88664770  0.40835091  0.94123411  1
+  Cu  Cu5  1  0.87293804  0.45918882  0.45905459  1
+  O  O6  1  0.17075583  0.81687295  0.87163866  1
+  O  O7  1  0.70664877  0.31584194  0.41994756  1
+  O  O8  1  0.71283555  0.84159231  0.94934398  1
+  O  O9  1  0.67492753  0.33800569  0.95053273  1
+  O  O10  1  0.16712806  0.83444178  0.40039924  1
+  O  O11  1  0.71329546  0.83469212  0.41439283  1
+  O  O12  1  0.16427827  0.35249591  0.39484304  1
+  O  O13  1  0.18649223  0.34159148  0.90489399  1

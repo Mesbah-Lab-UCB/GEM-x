@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Sr2NdMg
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.00473213
+_cell_length_b   5.81068850
+_cell_length_c   6.95490980
+_cell_angle_alpha   115.22106171
+_cell_angle_beta   111.46541595
+_cell_angle_gamma   89.39110565
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2NdMg
+_chemical_formula_sum   'Sr2 Nd1 Mg1'
+_cell_volume   167.72784813
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.77254778  0.09024204  0.78912568  1
+  Sr  Sr1  1  0.25481105  0.90241373  0.21987714  1
+  Nd  Nd2  1  0.90769786  0.38490301  0.29745334  1
+  Mg  Mg3  1  0.49613351  0.58103752  0.75959671  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_BaAlGe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.03106403
+_cell_length_b   6.41322184
+_cell_length_c   7.08286619
+_cell_angle_alpha   117.24667358
+_cell_angle_beta   91.16320038
+_cell_angle_gamma   90.10285950
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   BaAlGe3
+_chemical_formula_sum   'Ba2 Al2 Ge6'
+_cell_volume   243.48883628
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.61855733  0.18671156  0.98441535  1
+  Ba  Ba1  1  0.15341084  0.73607719  0.72376943  1
+  Al  Al2  1  0.87182510  0.48824683  0.26856273  1
+  Al  Al3  1  0.37507138  0.47377998  0.29616848  1
+  Ge  Ge4  1  0.14456305  0.30388355  0.68050832  1
+  Ge  Ge5  1  0.14580581  0.23396432  0.24280252  1
+  Ge  Ge6  1  0.13967924  0.78938264  0.24532863  1
+  Ge  Ge7  1  0.59279144  0.26258326  0.46484950  1
+  Ge  Ge8  1  0.59574491  0.75265473  0.47741914  1
+  Ge  Ge9  1  0.61695790  0.69103676  0.91894186  1

@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_LaNb2O6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.05182695
+_cell_length_b   4.04619789
+_cell_length_c   7.69677210
+_cell_angle_alpha   89.80824280
+_cell_angle_beta   90.54359436
+_cell_angle_gamma   90.08604431
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaNb2O6
+_chemical_formula_sum   'La1 Nb2 O6'
+_cell_volume   126.17815941
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.88618159  0.64083344  0.59195405  1
+  Nb  Nb1  1  0.42181343  0.16234586  0.20117524  1
+  Nb  Nb2  1  0.44600749  0.17828754  0.81142890  1
+  O  O3  1  0.91489106  0.64357853  0.29327613  1
+  O  O4  1  0.90976387  0.18073878  0.06439567  1
+  O  O5  1  0.44208723  0.61937773  0.81943119  1
+  O  O6  1  0.90432668  0.17375748  0.78636622  1
+  O  O7  1  0.43849099  0.17844173  0.28789046  1
+  O  O8  1  0.43943828  0.16728672  0.58655888  1

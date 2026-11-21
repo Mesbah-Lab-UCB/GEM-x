@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Sc(BiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.00098419
+_cell_length_b   5.02067804
+_cell_length_c   10.30966854
+_cell_angle_alpha   90.85188293
+_cell_angle_beta   89.82447815
+_cell_angle_gamma   91.02392578
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc(BiO3)2
+_chemical_formula_sum   'Sc2 Bi4 O12'
+_cell_volume   258.78762096
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc  Sc0  1  0.81498384  0.10593779  0.92667061  1
+  Sc  Sc1  1  0.34515628  0.60099554  0.44174886  1
+  Bi  Bi2  1  0.82008624  0.13976093  0.32831508  1
+  Bi  Bi3  1  0.34708124  0.60236859  0.80771858  1
+  Bi  Bi4  1  0.83509743  0.08299388  0.62709200  1
+  Bi  Bi5  1  0.35352898  0.15111563  0.13157915  1
+  O  O6  1  0.56855834  0.41754824  0.90878254  1
+  O  O7  1  0.56756520  0.36339834  0.28069186  1
+  O  O8  1  0.56009519  0.39170039  0.60239828  1
+  O  O9  1  0.67468703  0.86611098  0.46457547  1
+  O  O10  1  0.65351558  0.86780345  0.78686583  1
+  O  O11  1  0.66870952  0.87483519  0.10813317  1
+  O  O12  1  0.09032534  0.33491707  0.79182136  1
+  O  O13  1  0.09137839  0.33731899  0.09614022  1
+  O  O14  1  0.11285715  0.29866657  0.46721184  1
+  O  O15  1  0.18097754  0.80824691  0.94446445  1
+  O  O16  1  0.17579874  0.78228700  0.60215646  1
+  O  O17  1  0.15152873  0.77048105  0.28533933  1

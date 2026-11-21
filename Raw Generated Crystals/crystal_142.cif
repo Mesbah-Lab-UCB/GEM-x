@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Ba2TaFeO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.73285294
+_cell_length_b   5.68049574
+_cell_length_c   9.96643639
+_cell_angle_alpha   73.07506561
+_cell_angle_beta   72.76645660
+_cell_angle_gamma   59.14147568
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba2TaFeO6
+_chemical_formula_sum   'Ba4 Ta2 Fe2 O12'
+_cell_volume   262.24612756
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.86254448  0.12493658  0.56584203  1
+  Ba  Ba1  1  0.37771568  0.61690038  0.93362433  1
+  Ba  Ba2  1  0.14417265  0.41206437  0.71793950  1
+  Ba  Ba3  1  0.61618769  0.86842537  0.32069650  1
+  Ta  Ta4  1  0.66961843  0.97955728  0.90659428  1
+  Ta  Ta5  1  0.20809461  0.43554085  0.37966776  1
+  Fe  Fe6  1  0.39008632  0.66994309  0.57374966  1
+  Fe  Fe7  1  0.86556703  0.28844991  0.12362823  1
+  O  O8  1  0.45625168  0.12925282  0.66406590  1
+  O  O9  1  0.89704204  0.67905545  0.20132363  1
+  O  O10  1  0.88052309  0.58221883  0.92583650  1
+  O  O11  1  0.39258152  0.31407422  0.36470026  1
+  O  O12  1  0.67372662  0.82833964  0.89547944  1
+  O  O13  1  0.19333273  0.30109063  0.20384589  1
+  O  O14  1  0.39048237  0.14325397  0.93384880  1
+  O  O15  1  0.36060578  0.65784597  0.49164164  1
+  O  O16  1  0.24440160  0.83106148  0.22754036  1
+  O  O17  1  0.69054091  0.63826978  0.62755346  1
+  O  O18  1  0.81369895  0.22812425  0.91611201  1
+  O  O19  1  0.77966255  0.40911770  0.36993334  1

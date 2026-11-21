@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_CuPt6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.22052288
+_cell_length_b   5.26429558
+_cell_length_c   5.42335176
+_cell_angle_alpha   62.92535019
+_cell_angle_beta   60.30339813
+_cell_angle_gamma   58.74402618
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CuPt6
+_chemical_formula_sum   'Cu1 Pt6'
+_cell_volume   106.66807192
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.38818192  0.65587008  0.86731768  1
+  Pt  Pt1  1  0.39475587  0.73523289  0.34313059  1
+  Pt  Pt2  1  0.90718722  0.20713934  0.35525164  1
+  Pt  Pt3  1  0.90112197  0.71749389  0.66224957  1
+  Pt  Pt4  1  0.90801769  0.68566757  0.09922612  1
+  Pt  Pt5  1  0.40217379  0.26427040  0.61033618  1
+  Pt  Pt6  1  0.38717034  0.20792131  0.09077486  1

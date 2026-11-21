@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_K2HgBiI6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.73834324
+_cell_length_b   8.69929409
+_cell_length_c   8.62398624
+_cell_angle_alpha   60.03042221
+_cell_angle_beta   60.26588058
+_cell_angle_gamma   60.09727859
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2HgBiI6
+_chemical_formula_sum   'K2 Hg1 Bi1 I6'
+_cell_volume   464.93378352
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.31716791  0.79401278  0.18254389  1
+  K  K1  1  0.82193398  0.28712633  0.71320450  1
+  Hg  Hg2  1  0.56808758  0.05263349  0.41965473  1
+  Bi  Bi3  1  0.10246164  0.54452640  0.88939333  1
+  I  I4  1  0.33651200  0.27533564  0.17558154  1
+  I  I5  1  0.32885271  0.78081352  0.67539382  1
+  I  I6  1  0.81309915  0.77733660  0.66236073  1
+  I  I7  1  0.33916610  0.28530574  0.67444646  1
+  I  I8  1  0.80689108  0.79446054  0.17918552  1
+  I  I9  1  0.82747769  0.28440058  0.16526526  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_NaTi(MoS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.18232870
+_cell_length_b   6.81401777
+_cell_length_c   7.59070015
+_cell_angle_alpha   66.60353088
+_cell_angle_beta   85.68847656
+_cell_angle_gamma   83.20466614
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaTi(MoS2)2
+_chemical_formula_sum   'Na2 Ti2 Mo4 S8'
+_cell_volume   291.27673388
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.58729792  0.96378833  0.31135327  1
+  Na  Na1  1  0.45401999  0.39070988  0.47652572  1
+  Ti  Ti2  1  0.30889732  0.75296497  0.98372698  1
+  Ti  Ti3  1  0.75223613  0.30495352  0.80627966  1
+  Mo  Mo4  1  0.13522957  0.14656702  0.68525487  1
+  Mo  Mo5  1  0.90873933  0.55502427  0.10348094  1
+  Mo  Mo6  1  0.23458214  0.29064876  0.16296938  1
+  Mo  Mo7  1  0.95372546  0.83231097  0.56473649  1
+  S  S8  1  0.64563358  0.63531464  0.70444018  1
+  S  S9  1  0.36686307  0.08335521  0.81401616  1
+  S  S10  1  0.13212258  0.13806152  0.44989640  1
+  S  S11  1  0.79580224  0.54825544  0.33713412  1
+  S  S12  1  0.24296197  0.71078551  0.23408230  1
+  S  S13  1  0.64744008  0.34758675  0.14976025  1
+  S  S14  1  0.81319726  0.99816608  0.88683593  1
+  S  S15  1  0.15652367  0.53924030  0.72137666  1

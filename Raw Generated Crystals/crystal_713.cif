@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CeGa4Ni
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.13710785
+_cell_length_b   6.47081327
+_cell_length_c   8.05351448
+_cell_angle_alpha   91.23973083
+_cell_angle_beta   105.17293549
+_cell_angle_gamma   90.69216919
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeGa4Ni
+_chemical_formula_sum   'Ce2 Ga8 Ni2'
+_cell_volume   207.99671125
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.53695852  0.08121939  0.52217484  1
+  Ce  Ce1  1  0.71622705  0.52674222  0.89757460  1
+  Ga  Ga2  1  0.18873429  0.28018618  0.80387074  1
+  Ga  Ga3  1  0.15724166  0.82449722  0.80796981  1
+  Ga  Ga4  1  0.95138252  0.73415536  0.54146653  1
+  Ga  Ga5  1  0.93005228  0.78169757  0.26450482  1
+  Ga  Ga6  1  0.42364395  0.49626672  0.45423034  1
+  Ga  Ga7  1  0.85096097  0.37502754  0.29579860  1
+  Ga  Ga8  1  0.28100634  0.12434909  0.16355503  1
+  Ga  Ga9  1  0.68289894  0.97850609  0.95919466  1
+  Ni  Ni10  1  0.75994962  0.12274083  0.15267894  1
+  Ni  Ni11  1  0.30318433  0.56705624  0.14352952  1

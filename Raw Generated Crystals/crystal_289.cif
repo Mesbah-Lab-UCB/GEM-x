@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_LaNd(PdO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.09260941
+_cell_length_b   4.07375002
+_cell_length_c   8.17511082
+_cell_angle_alpha   89.76292419
+_cell_angle_beta   90.17079163
+_cell_angle_gamma   90.28719330
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaNd(PdO3)2
+_chemical_formula_sum   'La1 Nd1 Pd2 O6'
+_cell_volume   136.29415941
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.30303234  0.19657999  0.11050261  1
+  Nd  Nd1  1  0.31747460  0.18177110  0.67589360  1
+  Pd  Pd2  1  0.30050179  0.68938744  0.38668704  1
+  Pd  Pd3  1  0.31050673  0.68634045  0.84446865  1
+  O  O4  1  0.78787309  0.65405625  0.33256608  1
+  O  O5  1  0.78566492  0.65251219  0.67045671  1
+  O  O6  1  0.77839160  0.16597873  0.85684144  1
+  O  O7  1  0.78877246  0.19061710  0.32804206  1
+  O  O8  1  0.76714581  0.64988852  0.93265122  1
+  O  O9  1  0.77865934  0.19708347  0.55276585  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Rb2AlFe(CN)6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.99039078
+_cell_length_b   7.15729523
+_cell_length_c   7.05380774
+_cell_angle_alpha   59.83354950
+_cell_angle_beta   60.51169205
+_cell_angle_gamma   60.49586868
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2AlFe(CN)6
+_chemical_formula_sum   'Rb2 Al1 Fe1 C6 N6'
+_cell_volume   251.11168660
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.84144109  0.33889019  0.20011909  1
+  Rb  Rb1  1  0.31349811  0.79110789  0.60945177  1
+  Al  Al2  1  0.06882797  0.55039167  0.39621440  1
+  Fe  Fe3  1  0.60955173  0.09203795  0.91086757  1
+  C  C4  1  0.25746113  0.35448885  0.24891570  1
+  C  C5  1  0.79750943  0.70979989  0.76752651  1
+  C  C6  1  0.17502438  0.38414571  0.72981012  1
+  C  C7  1  0.66234004  0.72437114  0.25169277  1
+  C  C8  1  0.17825988  0.72487456  0.24670166  1
+  C  C9  1  0.44564891  0.35738203  0.76593614  1
+  N  N10  1  0.81982541  0.33236301  0.67182815  1
+  N  N11  1  0.79652542  0.89786923  0.59876788  1
+  N  N12  1  0.40216076  0.30807823  0.15790555  1
+  N  N13  1  0.80425853  0.88094872  0.21767469  1
+  N  N14  1  0.37431335  0.87239873  0.16586861  1
+  N  N15  1  0.37938634  0.30479729  0.61642051  1

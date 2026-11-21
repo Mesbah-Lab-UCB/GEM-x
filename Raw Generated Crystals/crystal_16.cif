@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_YbC6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.66021824
+_cell_length_b   4.58326817
+_cell_length_c   8.35879993
+_cell_angle_alpha   90.64109039
+_cell_angle_beta   88.51607513
+_cell_angle_gamma   120.45915985
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YbC6
+_chemical_formula_sum   'Yb2 C12'
+_cell_volume   153.84424963
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Yb  Yb0  1  0.68634039  0.88132101  0.73854232  1
+  Yb  Yb1  1  0.06134819  0.37705189  0.17933887  1
+  C  C2  1  0.39425060  0.25508463  0.73176968  1
+  C  C3  1  0.08590874  0.42467856  0.75148368  1
+  C  C4  1  0.39454788  0.24747844  0.46738595  1
+  C  C5  1  0.56218553  0.21542513  0.27513233  1
+  C  C6  1  0.82058668  0.93799233  0.45412564  1
+  C  C7  1  0.73879194  0.48724121  0.43711850  1
+  C  C8  1  0.33662796  0.74483138  0.44297555  1
+  C  C9  1  0.69406968  0.67418438  0.89192355  1
+  C  C10  1  0.67269731  0.69480473  0.29425079  1
+  C  C11  1  0.33722848  0.73135602  0.90397543  1
+  C  C12  1  0.40079761  0.26735625  0.91233283  1
+  C  C13  1  0.05279247  0.83415204  0.94822145  1

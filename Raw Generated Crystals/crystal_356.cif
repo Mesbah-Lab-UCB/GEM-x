@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Er2Si4Mo3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.57099915
+_cell_length_b   7.08519173
+_cell_length_c   7.06717777
+_cell_angle_alpha   91.64091492
+_cell_angle_beta   95.51229095
+_cell_angle_gamma   109.70294189
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Er2Si4Mo3
+_chemical_formula_sum   'Er4 Si8 Mo6'
+_cell_volume   307.67490052
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.95741582  0.12804200  0.64512503  1
+  Er  Er1  1  0.70004892  0.52921045  0.09070127  1
+  Er  Er2  1  0.18810955  0.79368001  0.62536961  1
+  Er  Er3  1  0.40765220  0.16224128  0.94497287  1
+  Si  Si4  1  0.69763428  0.26539823  0.36819834  1
+  Si  Si5  1  0.39476168  0.29774219  0.27834380  1
+  Si  Si6  1  0.20941955  0.45773304  0.76237726  1
+  Si  Si7  1  0.81423056  0.36084735  0.93252337  1
+  Si  Si8  1  0.56101179  0.89232671  0.74714035  1
+  Si  Si9  1  0.74629974  0.72924042  0.45712525  1
+  Si  Si10  1  0.25149041  0.62651736  0.15307263  1
+  Si  Si11  1  0.06952338  0.91484308  0.15424727  1
+  Mo  Mo12  1  0.51688612  0.85705411  0.32328844  1
+  Mo  Mo13  1  0.79588628  0.12939064  0.13764974  1
+  Mo  Mo14  1  0.15905464  0.41301799  0.35419708  1
+  Mo  Mo15  1  0.39884824  0.71834069  0.93283820  1
+  Mo  Mo16  1  0.87775677  0.78754997  0.87559092  1
+  Mo  Mo17  1  0.58920431  0.46988612  0.60091853  1

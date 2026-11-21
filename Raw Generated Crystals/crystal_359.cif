@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Na5Br4Cl
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.99489403
+_cell_length_b   3.99242473
+_cell_length_c   15.74284267
+_cell_angle_alpha   96.61372375
+_cell_angle_beta   96.28456116
+_cell_angle_gamma   88.93360138
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Na5Br4Cl
+_chemical_formula_sum   'Na5 Br4 Cl1'
+_cell_volume   247.91314624
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.37421787  0.36021411  0.41186273  1
+  Na  Na1  1  0.04239684  0.54521692  0.62239373  1
+  Na  Na2  1  0.15387231  0.10999416  0.84116894  1
+  Na  Na3  1  0.58990216  0.53808975  0.03442641  1
+  Na  Na4  1  0.82732457  0.87274772  0.23823999  1
+  Br  Br5  1  0.61885726  0.59578347  0.85450709  1
+  Br  Br6  1  0.59776640  0.99555635  0.64131093  1
+  Br  Br7  1  0.14916843  0.10085212  0.05911271  1
+  Br  Br8  1  0.87005711  0.89685994  0.44718531  1
+  Cl  Cl9  1  0.33754677  0.44189087  0.29748797  1

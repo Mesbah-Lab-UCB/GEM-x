@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_HoAu
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.82293105
+_cell_length_b   4.62707567
+_cell_length_c   5.68172407
+_cell_angle_alpha   90.13356781
+_cell_angle_beta   109.23207092
+_cell_angle_gamma   90.10073090
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoAu
+_chemical_formula_sum   'Ho2 Au2'
+_cell_volume   94.89445882
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.50215739  0.53711480  0.62377870  1
+  Ho  Ho1  1  0.75852144  0.23977230  0.15412462  1
+  Au  Au2  1  0.12921521  0.84835953  0.29783499  1
+  Au  Au3  1  0.13212493  0.88221949  0.86097920  1

@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_AgO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.36769748
+_cell_length_b   3.39343166
+_cell_length_c   5.94387388
+_cell_angle_alpha   90.64534760
+_cell_angle_beta   91.15904236
+_cell_angle_gamma   107.72427368
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   AgO
+_chemical_formula_sum   'Ag2 O2'
+_cell_volume   64.67851865
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ag  Ag0  1  0.44827890  1.01474082  0.54238135  1
+  Ag  Ag1  1  0.71063030  0.51981568  1.03880858  1
+  O  O2  1  0.94342494  0.63049042  0.76793194  1
+  O  O3  1  0.95823383  0.30105487  0.73806202  1

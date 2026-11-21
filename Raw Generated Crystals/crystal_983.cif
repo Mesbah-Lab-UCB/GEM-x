@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_YHoMg4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.02472067
+_cell_length_b   5.98578262
+_cell_length_c   5.93276024
+_cell_angle_alpha   59.85846710
+_cell_angle_beta   59.86734772
+_cell_angle_gamma   59.64587784
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   YHoMg4
+_chemical_formula_sum   'Y1 Ho1 Mg4'
+_cell_volume   150.56555667
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Y  Y0  1  0.64359224  0.31029779  0.81098765  1
+  Ho  Ho1  1  0.08439708  0.80565500  0.12689687  1
+  Mg  Mg2  1  0.63611615  0.73789668  0.24776657  1
+  Mg  Mg3  1  0.17667407  0.23343930  0.64589483  1
+  Mg  Mg4  1  0.14317605  0.72782391  0.68145788  1
+  Mg  Mg5  1  0.63296217  0.26337001  0.25415096  1

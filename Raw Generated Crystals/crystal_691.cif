@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_NaH4NF3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.17063951
+_cell_length_b   6.15767956
+_cell_length_c   6.37034416
+_cell_angle_alpha   62.39762497
+_cell_angle_beta   62.32059479
+_cell_angle_gamma   61.34508514
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaH4NF3
+_chemical_formula_sum   'Na2 H8 N2 F6'
+_cell_volume   178.85842329
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.09551474  0.20585057  0.93754643  1
+  Na  Na1  1  0.57539564  0.66857123  0.44348997  1
+  H  H2  1  0.79213250  0.22952457  0.45830065  1
+  H  H3  1  0.79003328  0.19945294  1.00650454  1
+  H  H4  1  0.53604102  0.60001343  0.98504770  1
+  H  H5  1  0.18525675  0.26927865  0.44273007  1
+  H  H6  1  0.55449438  0.19514492  0.43148571  1
+  H  H7  1  0.15585983  0.70355839  0.56819260  1
+  H  H8  1  0.44167697  0.76946545  0.08002387  1
+  H  H9  1  0.21153000  0.80695730  0.59982103  1
+  N  N10  1  0.77211773  0.35275340  0.14017668  1
+  N  N11  1  0.25664645  0.87005144  0.67229795  1
+  F  F12  1  0.28091615  0.84404248  0.17091294  1
+  F  F13  1  0.76813924  0.83651567  0.66539371  1
+  F  F14  1  0.76858753  0.82734919  0.16841599  1
+  F  F15  1  0.24756362  0.35877866  0.64917827  1
+  F  F16  1  0.26086017  0.38098341  0.19229326  1
+  F  F17  1  0.76098859  0.35293686  0.64723945  1

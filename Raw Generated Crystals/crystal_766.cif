@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Mg2Ga3As3O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.29993153
+_cell_length_b   3.30272102
+_cell_length_c   22.24023628
+_cell_angle_alpha   90.51414490
+_cell_angle_beta   89.33501434
+_cell_angle_gamma   120.19515991
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg2Ga3As3O10
+_chemical_formula_sum   'Mg2 Ga3 As3 O10'
+_cell_volume   209.48711086
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.21413998  0.18890731  0.27033931  1
+  Mg  Mg1  1  0.85549104  0.48795313  0.69298875  1
+  Ga  Ga2  1  0.26499403  0.14849809  0.07680978  1
+  Ga  Ga3  1  0.87059200  0.48596454  0.94118160  1
+  As  As4  1  0.25298214  0.15793745  0.73662585  1
+  As  As5  1  0.87198937  0.50016129  0.40598413  1
+  Ga  Ga6  1  0.23095363  0.16071165  0.49306566  1
+  As  As7  1  0.56479323  0.79465109  0.02548379  1
+  O  O8  1  0.54951370  0.79915428  0.25884005  1
+  O  O9  1  0.58793652  0.77489376  0.70018870  1
+  O  O10  1  0.23803452  0.16153397  0.98813844  1
+  O  O11  1  0.56172329  0.77976257  0.48206398  1
+  O  O12  1  0.23885383  0.17846495  0.37370610  1
+  O  O13  1  0.85375762  0.44996104  0.58231497  1
+  O  O14  1  0.21640095  0.15101460  0.83776140  1
+  O  O15  1  0.85401553  0.47360924  0.89495075  1
+  O  O16  1  0.23308554  0.15739807  0.62264526  1
+  O  O17  1  0.83784616  0.48886356  0.15469557  1

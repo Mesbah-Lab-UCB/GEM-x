@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CaTi(SO4)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.78114843
+_cell_length_b   4.72994328
+_cell_length_c   8.05854321
+_cell_angle_alpha   84.92518616
+_cell_angle_beta   86.20003510
+_cell_angle_gamma   63.98683929
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaTi(SO4)2
+_chemical_formula_sum   'Ca1 Ti1 S2 O8'
+_cell_volume   163.05936705
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.14260480  0.65485364  0.45675194  1
+  Ti  Ti1  1  0.36200127  0.22172183  0.92982054  1
+  S  S2  1  0.81838536  0.37916583  0.20911285  1
+  S  S3  1  0.52045965  0.89770478  0.62204081  1
+  O  O4  1  0.46309066  0.54171252  0.83221126  1
+  O  O5  1  0.93271816  0.05637351  0.83127499  1
+  O  O6  1  0.88338268  0.55073220  0.50646985  1
+  O  O7  1  0.45884326  0.10243364  0.22082862  1
+  O  O8  1  0.88319230  0.12241054  0.30575550  1
+  O  O9  1  0.50397307  0.53989863  0.28067923  1
+  O  O10  1  0.46307093  0.11912781  0.62998641  1
+  O  O11  1  0.91393346  0.59381777  0.12427707  1

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_HoGePd
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.40666389
+_cell_length_b   7.69857264
+_cell_length_c   11.49138451
+_cell_angle_alpha   109.99227142
+_cell_angle_beta   101.32069397
+_cell_angle_gamma   90.67676544
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoGePd
+_chemical_formula_sum   'Ho6 Ge6 Pd6'
+_cell_volume   357.90493129
+_cell_formula_units_Z   6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.60001659  0.50804269  0.39693153  1
+  Ho  Ho1  1  0.11004817  0.11381012  0.38719761  1
+  Ho  Ho2  1  0.35507280  0.85777688  0.73364317  1
+  Ho  Ho3  1  0.09244314  0.20041050  0.91219676  1
+  Ho  Ho4  1  0.91412610  0.68798769  0.27328944  1
+  Ho  Ho5  1  0.54187930  0.35213649  0.74254453  1
+  Ge  Ge6  1  0.12038659  0.62055153  0.87598330  1
+  Ge  Ge7  1  0.22804566  0.49890733  0.55154061  1
+  Ge  Ge8  1  0.42561921  0.92300677  0.25392568  1
+  Ge  Ge9  1  0.74874842  0.23230341  0.52298540  1
+  Ge  Ge10  1  0.37718123  0.43194690  0.18654098  1
+  Ge  Ge11  1  0.71935105  0.89483666  0.93474460  1
+  Pd  Pd12  1  0.47680449  0.87609035  0.50116307  1
+  Pd  Pd13  1  0.23031236  0.87087768  0.03863867  1
+  Pd  Pd14  1  0.80669004  0.59413713  0.67774904  1
+  Pd  Pd15  1  0.66428113  0.57143569  0.02326890  1
+  Pd  Pd16  1  0.93107069  0.13570806  0.64831924  1
+  Pd  Pd17  1  0.67207098  0.23187017  0.20208317  1

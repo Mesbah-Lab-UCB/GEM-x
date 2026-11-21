@@ -1,0 +1,45 @@
+# generated using pymatgen
+data_Sr4Ta2Fe2O11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.44837427
+_cell_length_b   5.48773384
+_cell_length_c   9.61977291
+_cell_angle_alpha   73.48316193
+_cell_angle_beta   73.34381866
+_cell_angle_gamma   60.23691940
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr4Ta2Fe2O11
+_chemical_formula_sum   'Sr4 Ta2 Fe2 O11'
+_cell_volume   235.69276595
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.12928227  0.44678837  0.80845153  1
+  Sr  Sr1  1  0.57402807  0.92087865  0.37947917  1
+  Sr  Sr2  1  0.67281759  0.89799798  0.03845523  1
+  Sr  Sr3  1  0.39968893  0.49399906  0.37865669  1
+  Ta  Ta4  1  0.50412595  0.84511769  0.77379429  1
+  Ta  Ta5  1  0.12464577  0.34922057  0.22501129  1
+  Fe  Fe6  1  0.86630321  0.11832957  0.54489315  1
+  Fe  Fe7  1  0.89137685  0.22490656  -0.00572016  1
+  O  O8  1  0.68081629  0.43395337  0.76009840  1
+  O  O9  1  0.22325763  0.96199358  0.37879366  1
+  O  O10  1  0.21898492  0.40494511  0.05734211  1
+  O  O11  1  0.92729992  0.83469015  0.21440679  1
+  O  O12  1  0.26405907  0.82518148  0.07885533  1
+  O  O13  1  0.58982247  0.71757305  0.55948579  1
+  O  O14  1  0.76510954  0.92421436  0.77785790  1
+  O  O15  1  0.37078995  0.24493945  0.57125878  1
+  O  O16  1  0.21196431  0.92722869  0.77260369  1
+  O  O17  1  0.81516576  0.36389172  0.36775529  1
+  O  O18  1  0.65408278  0.40694475  0.07412003  1

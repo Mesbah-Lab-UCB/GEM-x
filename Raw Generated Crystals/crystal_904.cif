@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_TmB11
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.07612038
+_cell_length_b   5.13055086
+_cell_length_c   5.33174372
+_cell_angle_alpha   65.39337921
+_cell_angle_beta   62.40300751
+_cell_angle_gamma   61.59837723
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TmB11
+_chemical_formula_sum   'Tm1 B11'
+_cell_volume   104.76760486
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tm  Tm0  1  0.27247232  0.89515394  0.63351375  1
+  B  B1  1  0.47386312  0.44132435  0.40767086  1
+  B  B2  1  0.85668778  0.83989900  0.90306419  1
+  B  B3  1  0.86183107  0.85127747  0.30034739  1
+  B  B4  1  0.34730265  0.29644275  0.87998486  1
+  B  B5  1  0.26036590  0.28130317  0.25711274  1
+  B  B6  1  0.78099060  0.58683681  0.84539694  1
+  B  B7  1  0.81674343  0.29542518  0.66765714  1
+  B  B8  1  0.78554225  0.83714306  0.66877842  1
+  B  B9  1  0.82863915  0.33843505  0.37242103  1
+  B  B10  1  0.13545507  0.24713257  -0.04490307  1
+  B  B11  1  0.32997486  0.83168417  0.21977589  1

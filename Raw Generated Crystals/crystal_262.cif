@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_W(BrO)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.76757097
+_cell_length_b   7.88003302
+_cell_length_c   8.70390224
+_cell_angle_alpha   89.93774414
+_cell_angle_beta   90.28718567
+_cell_angle_gamma   90.67950439
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   W(BrO)2
+_chemical_formula_sum   'W2 Br4 O4'
+_cell_volume   258.38497557
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  W  W0  1  0.18448669  0.33847255  0.90894747  1
+  W  W1  1  0.62283528  0.70165646  0.47266683  1
+  Br  Br2  1  0.12728664  0.63104278  0.62796926  1
+  Br  Br3  1  0.61235464  0.23162940  0.25324720  1
+  Br  Br4  1  0.59040374  0.69901818  0.88778424  1
+  Br  Br5  1  0.60084856  0.26148662  0.76260471  1
+  O  O6  1  0.17600039  0.27731639  0.50410211  1
+  O  O7  1  0.61348933  0.61723733  0.30030549  1
+  O  O8  1  0.15528944  0.82080913  0.33787957  1
+  O  O9  1  0.60774016  0.88249791  0.53110576  1

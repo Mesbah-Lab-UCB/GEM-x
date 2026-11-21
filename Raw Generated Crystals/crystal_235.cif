@@ -1,0 +1,37 @@
+# generated using pymatgen
+data_Eu2Sc2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.83544779
+_cell_length_b   6.32923174
+_cell_length_c   7.53488302
+_cell_angle_alpha   90.77297974
+_cell_angle_beta   100.35922241
+_cell_angle_gamma   90.32299042
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Eu2Sc2O7
+_chemical_formula_sum   'Eu2 Sc2 O7'
+_cell_volume   179.90863501
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc  Sc0  1  0.88603294  0.71331596  0.49944878  1
+  Sc  Sc1  1  0.82829273  0.39281756  0.05323057  1
+  Eu  Eu2  1  0.40781879  0.86644506  0.86563528  1
+  Eu  Eu3  1  0.34526303  0.25026941  0.43894592  1
+  O  O4  1  0.43879128  0.77946079  0.58499730  1
+  O  O5  1  0.82402891  0.49739119  0.30982506  1
+  O  O6  1  0.83609951  0.94928491  0.32361010  1
+  O  O7  1  0.40131730  0.22902128  0.11186370  1
+  O  O8  1  0.43546814  0.61060655  0.99977279  1
+  O  O9  1  0.03857834  0.27320993  0.64057076  1
+  O  O10  1  0.86976969  0.69998330  0.79272819  1

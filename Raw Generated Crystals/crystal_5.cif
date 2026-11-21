@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_KAuS
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.09971476
+_cell_length_b   5.01575375
+_cell_length_c   7.03995419
+_cell_angle_alpha   88.58272552
+_cell_angle_beta   88.95690918
+_cell_angle_gamma   98.74430847
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   KAuS
+_chemical_formula_sum   'K2 Au2 S2'
+_cell_volume   177.88288938
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.91822815  0.46713531  0.41835058  1
+  K  K1  1  0.17312878  0.17144200  0.93607634  1
+  Au  Au2  1  0.52350104  0.76676357  0.62372380  1
+  Au  Au3  1  0.60262102  0.85241371  0.14916074  1
+  S  S4  1  0.75653607  0.54863775  0.87270916  1
+  S  S5  1  0.37705088  0.08466445  0.41265807  1

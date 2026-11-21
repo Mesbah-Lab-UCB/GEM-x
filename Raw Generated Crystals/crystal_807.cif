@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Cd2As3Br
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.46688128
+_cell_length_b   7.07107544
+_cell_length_c   8.70942974
+_cell_angle_alpha   103.62977600
+_cell_angle_beta   96.41184998
+_cell_angle_gamma   96.97110748
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd2As3Br
+_chemical_formula_sum   'Cd4 As6 Br2'
+_cell_volume   321.32584121
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.02904759  0.20487566  0.88224256  1
+  Cd  Cd1  1  0.76185954  0.61087132  0.82819408  1
+  Cd  Cd2  1  0.54468548  0.94290704  0.22154596  1
+  Cd  Cd3  1  0.30334660  0.38163206  0.44876906  1
+  As  As4  1  0.60149193  0.71279645  0.42415404  1
+  As  As5  1  0.90448654  0.45284656  0.33008203  1
+  As  As6  1  0.62694401  0.21861972  0.62921113  1
+  As  As7  1  0.27720940  0.92699569  0.37002677  1
+  As  As8  1  0.41927633  0.20012522  0.87175411  1
+  As  As9  1  0.33887035  0.43781209  0.10853009  1
+  Br  Br10  1  0.80052018  0.97248983  0.11486523  1
+  Br  Br11  1  0.09815075  0.66938472  0.69677144  1

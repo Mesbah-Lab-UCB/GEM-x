@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_RbHe(BiO3)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.13636541
+_cell_length_b   6.28899574
+_cell_length_c   10.38340473
+_cell_angle_alpha   78.45837402
+_cell_angle_beta   74.63081360
+_cell_angle_gamma   60.31543350
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbHe(BiO3)2
+_chemical_formula_sum   'Rb2 He2 Bi4 O12'
+_cell_volume   334.53997976
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.34859669  0.58667582  0.86588293  1
+  Rb  Rb1  1  0.71338862  0.17574006  0.23842570  1
+  He  He2  1  0.99133468  0.88463140  0.54946977  1
+  He  He3  1  0.08050738  0.96897912  0.08154746  1
+  Bi  Bi4  1  0.59789217  0.57056880  0.52557826  1
+  Bi  Bi5  1  0.46278358  0.63256764  0.22920558  1
+  Bi  Bi6  1  0.19199835  0.41867840  0.43037456  1
+  Bi  Bi7  1  0.87117380  0.31865978  0.80497658  1
+  O  O8  1  0.83925879  0.62249827  0.64350450  1
+  O  O9  1  0.41882050  0.94365776  0.77808022  1
+  O  O10  1  0.88047642  0.47694358  0.40198067  1
+  O  O11  1  0.30913693  0.31720808  0.15508571  1
+  O  O12  1  0.37897134  0.39452437  0.61365837  1
+  O  O13  1  0.88395429  0.25925672  0.93954837  1
+  O  O14  1  0.29082173  0.77026725  0.17960350  1
+  O  O15  1  0.74084389  0.74549985  0.17533121  1
+  O  O16  1  0.35522372  0.64308578  0.43035048  1
+  O  O17  1  0.76920551  0.71765327  0.89386064  1
+  O  O18  1  0.72616923  0.85572630  0.43922120  1
+  O  O19  1  0.15875441  0.12708685  0.57634270  1

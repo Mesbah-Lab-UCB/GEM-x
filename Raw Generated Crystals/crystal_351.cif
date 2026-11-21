@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiEuS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.92905784
+_cell_length_b   3.95459270
+_cell_length_c   6.79104137
+_cell_angle_alpha   72.99099731
+_cell_angle_beta   72.96882629
+_cell_angle_gamma   60.92660141
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiEuS2
+_chemical_formula_sum   'Li1 Eu1 S2'
+_cell_volume   86.74220825
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.70804065  0.59275281  0.87968606  1
+  Eu  Eu1  1  0.20065990  0.09804650  0.36075169  1
+  S  S2  1  0.93693846  0.81022972  0.14220145  1
+  S  S3  1  0.48239949  0.36438936  0.59913796  1

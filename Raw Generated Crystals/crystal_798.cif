@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_HgTe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.71516371
+_cell_length_b   4.67749214
+_cell_length_c   10.60820293
+_cell_angle_alpha   88.85937500
+_cell_angle_beta   89.10863495
+_cell_angle_gamma   119.46369934
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HgTe
+_chemical_formula_sum   'Hg3 Te3'
+_cell_volume   203.57935360
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg  Hg0  1  0.26843166  0.69123298  0.29222077  1
+  Hg  Hg1  1  0.77693272  0.63060486  0.92392784  1
+  Hg  Hg2  1  0.72894764  0.34433064  0.55098581  1
+  Te  Te3  1  0.17926623  0.78820229  0.44535291  1
+  Te  Te4  1  0.46465403  0.32386431  0.06035055  1
+  Te  Te5  1  0.79581559  0.18321803  0.65152913  1

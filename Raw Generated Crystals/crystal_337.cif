@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ba3Lu4O9
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.78522253
+_cell_length_b   5.84702969
+_cell_length_c   9.01026535
+_cell_angle_alpha   72.90621185
+_cell_angle_beta   71.32769012
+_cell_angle_gamma   59.72716904
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3Lu4O9
+_chemical_formula_sum   'Ba3 Lu4 O9'
+_cell_volume   246.07406935
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.44945249  0.88456374  0.75976640  1
+  Ba  Ba1  1  0.12191517  0.49951693  0.11330865  1
+  Ba  Ba2  1  0.58959496  0.20081887  0.40264523  1
+  Lu  Lu3  1  0.77482975  0.25020778  0.79376829  1
+  Lu  Lu4  1  0.33678976  0.83083153  0.37692988  1
+  Lu  Lu5  1  0.81641757  0.13813592  0.09038959  1
+  Lu  Lu6  1  0.13943346  0.52690446  0.62811726  1
+  O  O7  1  0.70382410  0.74299955  0.93387538  1
+  O  O8  1  0.76161450  0.39152700  0.62487185  1
+  O  O9  1  0.04709163  0.74382746  0.28086883  1
+  O  O10  1  0.32873756  0.24357627  0.66696441  1
+  O  O11  1  0.89490533  0.76940125  0.60333025  1
+  O  O12  1  0.54003489  0.25287780  0.92608511  1
+  O  O13  1  0.10954412  0.70543075  0.86905390  1
+  O  O14  1  0.59101033  0.75953412  0.35818797  1
+  O  O15  1  0.13487379  0.19702853  0.33695066  1

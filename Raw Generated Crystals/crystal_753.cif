@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_MgAg
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.38255477
+_cell_length_b   3.37515378
+_cell_length_c   16.78775215
+_cell_angle_alpha   87.92048645
+_cell_angle_beta   89.56369019
+_cell_angle_gamma   89.49189758
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MgAg
+_chemical_formula_sum   'Mg5 Ag5'
+_cell_volume   191.52091184
+_cell_formula_units_Z   5
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.39248514  0.61173791  0.34878367  1
+  Mg  Mg1  1  0.41351765  0.60795975  0.72033036  1
+  Mg  Mg2  1  0.39427897  0.62087786  0.51050085  1
+  Mg  Mg3  1  0.38946807  0.61367857  0.90532923  1
+  Mg  Mg4  1  0.40125626  0.62209463  0.13038534  1
+  Ag  Ag5  1  0.82046551  0.16567215  0.29500192  1
+  Ag  Ag6  1  0.83249843  0.16290756  0.65137470  1
+  Ag  Ag7  1  0.82554156  0.14600076  0.45740825  1
+  Ag  Ag8  1  0.83303159  0.15455967  0.07052831  1
+  Ag  Ag9  1  0.85364246  0.15122956  0.79615420  1

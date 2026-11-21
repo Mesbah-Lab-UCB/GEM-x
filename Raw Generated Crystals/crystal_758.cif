@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_LiMg2Ga3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.78812885
+_cell_length_b   5.30947399
+_cell_length_c   5.31033897
+_cell_angle_alpha   118.60569000
+_cell_angle_beta   90.70824432
+_cell_angle_gamma   90.32718658
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiMg2Ga3
+_chemical_formula_sum   'Li1 Mg2 Ga3'
+_cell_volume   118.50341391
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.80253774  0.48786223  0.12110534  1
+  Mg  Mg1  1  0.34608799  0.57311165  0.59589934  1
+  Mg  Mg2  1  0.34593701  0.86357498  0.12805355  1
+  Ga  Ga3  1  0.82445365  0.90496469  0.54271168  1
+  Ga  Ga4  1  0.82069612  0.31860289  0.51985526  1
+  Ga  Ga5  1  0.31518370  0.21990681  0.79989600  1

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ba3ZnO4F
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.38031006
+_cell_length_b   7.25731039
+_cell_length_c   7.66395187
+_cell_angle_alpha   118.21621704
+_cell_angle_beta   116.57187653
+_cell_angle_gamma   89.55098724
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ba3ZnO4F
+_chemical_formula_sum   'Ba6 Zn2 O8 F2'
+_cell_volume   312.51727528
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ba  Ba0  1  0.77448761  0.58865309  0.36996740  1
+  Ba  Ba1  1  0.32291681  0.13149846  0.34910735  1
+  Ba  Ba2  1  0.22677891  0.57987106  0.75882435  1
+  Ba  Ba3  1  0.64461863  0.91442740  0.91614681  1
+  Ba  Ba4  1  0.85057211  0.54011774  0.88813579  1
+  Ba  Ba5  1  0.25969109  0.17501551  0.91005617  1
+  Zn  Zn6  1  0.31231976  0.62967896  0.36648291  1
+  Zn  Zn7  1  0.79707593  0.10673204  0.35116446  1
+  O  O8  1  0.67449474  0.87374234  0.22382453  1
+  O  O9  1  0.86126918  0.22361411  0.20776296  1
+  O  O10  1  0.36616012  0.68529904  0.21657330  1
+  O  O11  1  0.14583841  0.40027446  0.19053867  1
+  O  O12  1  0.86906755  0.26733929  0.56201398  1
+  O  O13  1  0.18887150  0.83015925  0.57419229  1
+  O  O14  1  0.53609246  0.58404738  0.59346867  1
+  O  O15  1  0.63853228  0.12762946  0.61045319  1
+  F  F16  1  0.04670069  0.80868125  0.88992298  1
+  F  F17  1  0.53004509  0.41220051  0.88137817  1

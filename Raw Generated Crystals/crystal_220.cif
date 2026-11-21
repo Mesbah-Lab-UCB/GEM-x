@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Ca3MgNi14
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.97130156
+_cell_length_b   4.92895508
+_cell_length_c   12.21875858
+_cell_angle_alpha   77.47961426
+_cell_angle_beta   78.69250488
+_cell_angle_gamma   59.91719818
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca3MgNi14
+_chemical_formula_sum   'Ca3 Mg1 Ni14'
+_cell_volume   251.55288068
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.27115169  0.38417086  0.80024934  1
+  Ca  Ca1  1  0.14731264  0.41926792  0.31263006  1
+  Ca  Ca2  1  0.56295210  0.64933622  0.95615315  1
+  Mg  Mg3  1  0.36638039  0.83318138  0.76918322  1
+  Ni  Ni4  1  0.12342486  0.86845934  0.39326563  1
+  Ni  Ni5  1  0.62765419  0.44083843  0.18948610  1
+  Ni  Ni6  1  0.88847601  0.09998953  0.06597417  1
+  Ni  Ni7  1  0.61364841  0.39859828  0.38869053  1
+  Ni  Ni8  1  0.62146848  0.12501052  0.53966904  1
+  Ni  Ni9  1  0.83438426  0.74945194  0.73384070  1
+  Ni  Ni10  1  0.40429530  0.05105996  0.41053724  1
+  Ni  Ni11  1  0.94062954  0.16057815  0.55767131  1
+  Ni  Ni12  1  0.66467458  0.60570860  0.54976791  1
+  Ni  Ni13  1  0.19019637  0.53587127  0.54938948  1
+  Ni  Ni14  1  0.68931568  0.92649972  0.19865394  1
+  Ni  Ni15  1  0.43009266  0.16205531  0.07430979  1
+  Ni  Ni16  1  0.95056480  0.66302788  0.09712981  1
+  Ni  Ni17  1  0.84603554  0.15325493  0.83503759  1

@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Cs2CuNi(CN)6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.26685238
+_cell_length_b   7.27811480
+_cell_length_c   7.16921473
+_cell_angle_alpha   60.00561523
+_cell_angle_beta   60.22607422
+_cell_angle_gamma   60.28425598
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2CuNi(CN)6
+_chemical_formula_sum   'Cs2 Cu1 Ni1 C6 N6'
+_cell_volume   269.15623553
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.56708735  0.38630575  0.34627619  1
+  Cs  Cs1  1  0.06647935  0.70967245  0.81181002  1
+  Cu  Cu2  1  0.36204952  0.06089303  0.97287375  1
+  Ni  Ni3  1  0.90023732  0.67151272  0.43523705  1
+  C  C4  1  0.41327029  0.14175466  0.21201506  1
+  C  C5  1  0.07283892  0.18895420  0.23975432  1
+  C  C6  1  0.54600060  0.57548106  0.71759462  1
+  C  C7  1  0.40088353  0.11993363  0.71378875  1
+  C  C8  1  0.08729109  0.63884091  0.26183903  1
+  C  C9  1  0.05846097  0.22070417  0.66240203  1
+  N  N10  1  0.79407477  0.23222524  0.92805010  1
+  N  N11  1  0.36797872  0.23047429  0.93433589  1
+  N  N12  1  0.76353526  0.78947055  0.48342305  1
+  N  N13  1  0.77090740  0.81142867  0.94420069  1
+  N  N14  1  0.33321926  0.76180834  0.45528877  1
+  N  N15  1  0.56296623  0.58417654  0.94139093  1

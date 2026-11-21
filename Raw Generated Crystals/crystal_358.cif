@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_K3Ta3(BO6)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.70476913
+_cell_length_b   9.03167343
+_cell_length_c   8.97555447
+_cell_angle_alpha   120.62806702
+_cell_angle_beta   90.22696686
+_cell_angle_gamma   90.40065002
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K3Ta3(BO6)2
+_chemical_formula_sum   'K3 Ta3 B2 O12'
+_cell_volume   258.41074228
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.23494220  0.89481831  0.92690998  1
+  K  K1  1  0.22354740  0.68131602  0.48452160  1
+  K  K2  1  0.21972847  0.21124011  0.42030323  1
+  Ta  Ta3  1  0.69713730  0.52570999  0.91530663  1
+  Ta  Ta4  1  0.70753372  0.07060243  0.65743220  1
+  Ta  Ta5  1  0.70990396  0.32024944  0.19280797  1
+  B  B6  1  0.71069872  0.35853717  0.64746875  1
+  B  B7  1  0.71562088  0.80249560  0.25311089  1
+  O  O8  1  0.70602250  0.17158313  0.83676839  1
+  O  O9  1  0.69257283  0.86168283  0.67113858  1
+  O  O10  1  0.70221907  0.13126424  0.55635643  1
+  O  O11  1  0.71972847  0.13245569  0.18841848  1
+  O  O12  1  0.69128650  0.58352947  0.67530376  1
+  O  O13  1  0.69666898  0.76492357  0.10490735  1
+  O  O14  1  0.24204588  0.36476511  0.74456310  1
+  O  O15  1  0.24886715  0.84804779  0.26032478  1
+  O  O16  1  0.24518144  0.57683170  0.79853666  1
+  O  O17  1  0.71833873  0.45820644  0.12748238  1
+  O  O18  1  0.70211232  0.71904135  0.28968289  1
+  O  O19  1  0.70504105  0.39132136  0.47442633  1

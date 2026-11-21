@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_UNiS3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.10932112
+_cell_length_b   7.32680273
+_cell_length_c   8.03293514
+_cell_angle_alpha   91.45368958
+_cell_angle_beta   90.15935516
+_cell_angle_gamma   89.68540192
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   UNiS3
+_chemical_formula_sum   'U4 Ni4 S12'
+_cell_volume   359.44616249
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  U  U0  1  0.40481243  0.34399143  0.75310487  1
+  U  U1  1  0.93262541  0.78445983  0.69149911  1
+  U  U2  1  0.48831928  0.85272062  0.97205299  1
+  U  U3  1  0.45950127  0.37116092  0.33922562  1
+  Ni  Ni4  1  0.92502224  0.36084312  0.07052241  1
+  Ni  Ni5  1  0.09284466  0.83613181  0.20751792  1
+  Ni  Ni6  1  0.92015797  0.29688078  0.51004595  1
+  Ni  Ni7  1  0.45922384  0.80237675  0.55321723  1
+  S  S8  1  0.15719740  0.56992978  0.90290195  1
+  S  S9  1  0.74313754  0.50171643  0.56781310  1
+  S  S10  1  0.28203776  0.11719585  0.24824564  1
+  S  S11  1  0.79317021  0.12134134  0.28768250  1
+  S  S12  1  0.73398316  0.13235906  0.65319395  1
+  S  S13  1  0.17165786  0.54243290  0.27373898  1
+  S  S14  1  0.63611519  0.66482162  0.26322234  1
+  S  S15  1  0.19426291  0.15030953  0.88672423  1
+  S  S16  1  0.22832823  0.13119391  0.55781591  1
+  S  S17  1  0.63261032  0.67703199  0.80415112  1
+  S  S18  1  0.24599642  0.59639943  0.57821357  1
+  S  S19  1  0.63796473  0.31931984  0.93566930  1

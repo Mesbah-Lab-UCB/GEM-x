@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ce2Cu2As3O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.03608179
+_cell_length_b   4.09505272
+_cell_length_c   17.39341545
+_cell_angle_alpha   89.78858948
+_cell_angle_beta   90.39130402
+_cell_angle_gamma   90.53407288
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ce2Cu2As3O
+_chemical_formula_sum   'Ce4 Cu4 As6 O2'
+_cell_volume   287.45672582
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.69033289  0.08462115  0.86477274  1
+  Ce  Ce1  1  0.20030953  0.54420650  0.29302579  1
+  Ce  Ce2  1  0.69520009  0.08316776  0.17839700  1
+  Ce  Ce3  1  0.19070876  0.55759960  0.72068048  1
+  Cu  Cu4  1  0.69946665  0.51832294  0.52761751  1
+  Cu  Cu5  1  0.19564094  0.09166354  0.05841305  1
+  Cu  Cu6  1  0.67405832  0.04483546  0.63695568  1
+  Cu  Cu7  1  0.18004239  0.06896050  0.49620876  1
+  As  As8  1  0.20841633  0.53356647  0.50749028  1
+  As  As9  1  0.68803906  0.07542463  0.41548800  1
+  As  As10  1  0.21123633  0.55397856  0.94115669  1
+  As  As11  1  0.69063103  0.57045162  0.07296142  1
+  As  As12  1  0.21213767  0.07643300  0.75217146  1
+  As  As13  1  0.70748377  0.54183573  0.27016833  1
+  O  O14  1  0.19006827  0.07419722  0.26221609  1
+  O  O15  1  0.70116323  0.57580119  0.76224053  1

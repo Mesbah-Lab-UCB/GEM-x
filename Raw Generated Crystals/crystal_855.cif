@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_HoInPt3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.16019583
+_cell_length_b   5.54249144
+_cell_length_c   5.58097029
+_cell_angle_alpha   60.59337616
+_cell_angle_beta   67.20935059
+_cell_angle_gamma   66.81730652
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HoInPt3
+_chemical_formula_sum   'Ho1 In1 Pt3'
+_cell_volume   99.98097977
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ho  Ho0  1  0.20109311  0.79978871  0.89470303  1
+  In  In1  1  0.66368198  0.26712897  0.41778418  1
+  Pt  Pt2  1  0.47872117  0.98163503  0.23932013  1
+  Pt  Pt3  1  0.83809674  0.48120755  0.88932210  1
+  Pt  Pt4  1  0.06388839  0.55766678  0.44194221  1

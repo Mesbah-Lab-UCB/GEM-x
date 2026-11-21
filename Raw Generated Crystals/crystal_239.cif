@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_La2Cu2S2O
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.00905561
+_cell_length_b   4.03377390
+_cell_length_c   8.21896076
+_cell_angle_alpha   89.43586731
+_cell_angle_beta   89.97016144
+_cell_angle_gamma   90.25738525
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   La2Cu2S2O
+_chemical_formula_sum   'La2 Cu2 S2 O1'
+_cell_volume   132.90613752
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  -0.00148493  0.70030653  0.36737716  1
+  La  La1  1  0.52512693  0.24066710  0.72913301  1
+  Cu  Cu2  1  0.03783880  0.24476722  1.02177823  1
+  Cu  Cu3  1  0.03718401  0.72411299  0.68172598  1
+  S  S4  1  0.51828682  0.24699588  0.33906558  1
+  S  S5  1  0.01286353  0.68018651  0.91796893  1
+  O  O6  1  0.51879346  0.69529849  0.59471631  1

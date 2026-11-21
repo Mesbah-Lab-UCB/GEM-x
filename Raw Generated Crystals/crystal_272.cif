@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_MnVTeMoO6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.42385435
+_cell_length_b   5.62231064
+_cell_length_c   8.38908386
+_cell_angle_alpha   92.01549530
+_cell_angle_beta   90.83522034
+_cell_angle_gamma   90.43333435
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   MnVTeMoO6
+_chemical_formula_sum   'Mn2 V2 Te2 Mo2 O12'
+_cell_volume   255.62793124
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.31608471  0.67596972  0.31747055  1
+  Mn  Mn1  1  0.87190926  1.02835596  0.95743561  1
+  Te  Te2  1  0.24421707  1.02028632  0.71297920  1
+  Te  Te3  1  0.66943926  0.54359549  0.48029771  1
+  V  V4  1  0.90563005  0.35778499  0.27884391  1
+  V  V5  1  0.39964560  0.62541515  0.84932601  1
+  Mo  Mo6  1  0.93057883  0.38277853  0.75273108  1
+  Mo  Mo7  1  0.40807337  1.01984406  0.14178270  1
+  O  O8  1  0.18566793  0.92245799  0.83289707  1
+  O  O9  1  0.71404171  0.44840631  0.33371884  1
+  O  O10  1  0.61862779  0.32947633  0.85683727  1
+  O  O11  1  0.16429506  0.37478143  0.41308850  1
+  O  O12  1  0.69749761  0.54470217  0.62349033  1
+  O  O13  1  0.14694804  0.86613345  0.17511556  1
+  O  O14  1  0.39643610  0.98039728  0.58703297  1
+  O  O15  1  0.79467285  0.70986003  0.12956268  1
+  O  O16  1  0.68504637  0.96549505  0.85669637  1
+  O  O17  1  0.27854028  0.45307863  0.12361468  1
+  O  O18  1  0.19387680  0.50222874  0.68435127  1
+  O  O19  1  0.71497464  0.98866951  0.35588092  1

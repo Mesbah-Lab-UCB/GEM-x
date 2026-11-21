@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Dy2Ni2As
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.66811347
+_cell_length_b   6.95251083
+_cell_length_c   6.95589161
+_cell_angle_alpha   89.65934753
+_cell_angle_beta   89.90818024
+_cell_angle_gamma   89.90650177
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy2Ni2As
+_chemical_formula_sum   'Dy4 Ni4 As2'
+_cell_volume   177.38971533
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.12190385  0.61410099  -0.02216768  1
+  Dy  Dy1  1  0.59762383  0.08531784  0.87505925  1
+  Dy  Dy2  1  0.12186926  0.57221746  0.42020518  1
+  Dy  Dy3  1  0.60655427  0.15087317  0.45919901  1
+  Ni  Ni4  1  0.61672539  0.51812720  0.62589610  1
+  Ni  Ni5  1  0.61406761  0.38287595  0.16819152  1
+  Ni  Ni6  1  0.12901956  0.88030648  0.63405538  1
+  Ni  Ni7  1  0.13022472  0.10238428  0.17741719  1
+  As  As8  1  0.13031925  0.29377466  0.68209606  1
+  As  As9  1  0.60829556  0.76803696  0.19339925  1

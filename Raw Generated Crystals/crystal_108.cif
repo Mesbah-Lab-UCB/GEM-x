@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_HfNi3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.23661518
+_cell_length_b   4.16656113
+_cell_length_c   4.28332424
+_cell_angle_alpha   59.49680328
+_cell_angle_beta   60.48545837
+_cell_angle_gamma   59.10367584
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   HfNi3
+_chemical_formula_sum   'Hf1 Ni3'
+_cell_volume   53.07748233
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hf  Hf0  1  0.37132293  0.88717526  0.04449115  1
+  Ni  Ni1  1  0.61354721  0.11609648  0.43858999  1
+  Ni  Ni2  1  0.09894402  0.54901469  0.24430442  1
+  Ni  Ni3  1  0.85482466  0.36877450  0.75375974  1

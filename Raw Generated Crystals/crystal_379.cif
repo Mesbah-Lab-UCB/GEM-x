@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Al
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   2.87198687
+_cell_length_b   2.89599276
+_cell_length_c   9.27369404
+_cell_angle_alpha   90.48621368
+_cell_angle_beta   90.12655640
+_cell_angle_gamma   119.38313293
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al
+_chemical_formula_sum   Al4
+_cell_volume   67.20509483
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.88081479  0.57345307  0.42949367  1
+  Al  Al1  1  0.58651400  0.87052310  0.15518165  1
+  Al  Al2  1  0.89905286  0.56980324  0.86572731  1
+  Al  Al3  1  0.27246827  0.20485623  0.69373941  1

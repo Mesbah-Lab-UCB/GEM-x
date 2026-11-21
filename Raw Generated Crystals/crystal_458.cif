@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Cs2NaFeF6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.30880356
+_cell_length_b   6.43268824
+_cell_length_c   10.44038868
+_cell_angle_alpha   75.86005402
+_cell_angle_beta   73.05606079
+_cell_angle_gamma   60.61995316
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2NaFeF6
+_chemical_formula_sum   'Cs4 Na2 Fe2 F12'
+_cell_volume   350.55839450
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.31142443  0.68087280  0.43660921  1
+  Cs  Cs1  1  0.48137090  0.78457558  0.14104587  1
+  Cs  Cs2  1  0.95718992  0.29980397  0.61577404  1
+  Cs  Cs3  1  0.22897509  0.56572688  0.80619466  1
+  Na  Na4  1  0.77506661  0.16581012  0.18116312  1
+  Na  Na5  1  0.59778786  0.91461813  0.57455033  1
+  Fe  Fe6  1  0.13195758  0.46735311  0.23809302  1
+  Fe  Fe7  1  0.67498708  0.05194187  0.78885424  1
+  F  F8  1  0.03090548  0.78521794  0.10828015  1
+  F  F9  1  0.96151680  0.37833601  0.11514811  1
+  F  F10  1  0.44779384  0.33667934  0.11813010  1
+  F  F11  1  0.52211177  0.30904400  0.33198828  1
+  F  F12  1  0.76667714  0.82279861  0.33285603  1
+  F  F13  1  0.05003437  0.44152582  0.33025131  1
+  F  F14  1  0.71980977  0.68374163  0.64864111  1
+  F  F15  1  0.53402781  0.27001077  0.58935392  1
+  F  F16  1  0.75268883  0.15787530  0.84762281  1
+  F  F17  1  0.28870246  0.17195466  0.76099271  1
+  F  F18  1  0.81100285  0.83123326  0.80539382  1
+  F  F19  1  0.50980264  0.79867661  0.80266929  1

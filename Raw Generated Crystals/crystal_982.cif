@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_K2AlTlCl6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.42857170
+_cell_length_b   7.41203165
+_cell_length_c   7.36244249
+_cell_angle_alpha   59.79801941
+_cell_angle_beta   60.00678635
+_cell_angle_gamma   60.00810242
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2AlTlCl6
+_chemical_formula_sum   'K2 Al1 Tl1 Cl6'
+_cell_volume   286.24037214
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.60990298  0.65879428  0.12952454  1
+  K  K1  1  0.13664979  0.15525615  0.61843735  1
+  Al  Al2  1  0.38595197  0.40913033  0.80259675  1
+  Tl  Tl3  1  0.85753745  0.90963918  0.33773649  1
+  Cl  Cl4  1  0.58264786  0.18228614  0.06545874  1
+  Cl  Cl5  1  0.59872186  0.61446393  0.62258637  1
+  Cl  Cl6  1  0.16813326  0.60954225  0.64058590  1
+  Cl  Cl7  1  0.61007094  0.18962832  0.64962399  1
+  Cl  Cl8  1  0.18263954  0.61804259  0.06213677  1
+  Cl  Cl9  1  0.16301940  0.18802352  0.06060903  1

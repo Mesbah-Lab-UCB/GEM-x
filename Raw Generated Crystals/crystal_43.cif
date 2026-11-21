@@ -1,0 +1,43 @@
+# generated using pymatgen
+data_Sr4Cr3O10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.77203965
+_cell_length_b   4.06821251
+_cell_length_c   13.87667847
+_cell_angle_alpha   98.45247650
+_cell_angle_beta   97.57932281
+_cell_angle_gamma   89.73325348
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr4Cr3O10
+_chemical_formula_sum   'Sr4 Cr3 O10'
+_cell_volume   208.76721827
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.88046026  0.86268878  0.87011719  1
+  Sr  Sr1  1  0.47215736  0.93252695  0.41151533  1
+  Sr  Sr2  1  0.16061249  0.23122264  0.61305451  1
+  Sr  Sr3  1  0.12384705  0.16239007  0.19864829  1
+  Cr  Cr4  1  0.68877530  0.66287279  0.19441469  1
+  Cr  Cr5  1  0.50140721  0.50745612  0.91716272  1
+  Cr  Cr6  1  0.75292468  0.70074016  0.61551172  1
+  O  O7  1  0.34680247  0.79340959  0.68666446  1
+  O  O8  1  0.45945942  0.40757859  0.86094511  1
+  O  O9  1  0.83696878  0.84811985  0.74123645  1
+  O  O10  1  0.98337054  0.89582378  0.11268557  1
+  O  O11  1  0.74191475  0.44412291  0.65161520  1
+  O  O12  1  0.47037041  0.38174364  0.09177323  1
+  O  O13  1  0.70791751  0.61970711  0.47655675  1
+  O  O14  1  0.65325105  0.69978964  0.27493224  1
+  O  O15  1  0.66811407  0.18600346  0.32616663  1
+  O  O16  1  0.22382103  0.55026811  0.33135992  1

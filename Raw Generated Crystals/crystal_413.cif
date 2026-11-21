@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Mg3Al9FeSi5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.49686575
+_cell_length_b   6.43538141
+_cell_length_c   7.53909922
+_cell_angle_alpha   90.72789001
+_cell_angle_beta   94.46296692
+_cell_angle_gamma   119.42715454
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg3Al9FeSi5
+_chemical_formula_sum   'Mg3 Al9 Fe1 Si5'
+_cell_volume   273.23671248
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.80247319  0.09539721  0.25843865  1
+  Mg  Mg1  1  0.58853596  0.83932185  0.43930244  1
+  Mg  Mg2  1  0.22202125  0.61209297  0.65493560  1
+  Al  Al3  1  0.06473581  0.97226578  0.08830073  1
+  Al  Al4  1  0.68749416  0.65347779  0.10148531  1
+  Al  Al5  1  0.92285085  0.27429810  0.60524487  1
+  Al  Al6  1  0.18480118  0.66438979  0.24558643  1
+  Al  Al7  1  0.67631888  0.29981744  0.85019809  1
+  Al  Al8  1  0.65692747  0.66389501  0.71600246  1
+  Al  Al9  1  0.45346707  0.13886315  0.10515250  1
+  Al  Al10  1  0.40031582  0.13766837  0.62190551  1
+  Al  Al11  1  0.24344195  0.30116546  0.40167540  1
+  Fe  Fe12  1  0.46228155  0.45504281  0.20351656  1
+  Si  Si13  1  0.08585875  0.93076777  0.44269940  1
+  Si  Si14  1  0.81432891  0.04198812  0.93500316  1
+  Si  Si15  1  0.75143522  0.46817863  0.37998712  1
+  Si  Si16  1  0.26775113  0.76799631  0.97585976  1
+  Si  Si17  1  0.38115090  0.41436976  0.89512682  1

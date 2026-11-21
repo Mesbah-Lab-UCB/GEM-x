@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Sr2CeNd2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.64834619
+_cell_length_b   3.65015316
+_cell_length_c   17.61820030
+_cell_angle_alpha   91.66879272
+_cell_angle_beta   89.91961670
+_cell_angle_gamma   78.20517731
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr2CeNd2O7
+_chemical_formula_sum   'Sr2 Ce1 Nd2 O7'
+_cell_volume   229.56423097
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.06506867  0.83744061  0.62600374  1
+  Sr  Sr1  1  0.37348711  0.11721900  0.28233641  1
+  Sr  Sr2  1  0.56302762  0.41062140  0.88040364  1
+  Nd  Nd3  1  0.77244747  0.65222585  0.07704008  1
+  Nd  Nd4  1  0.82639647  0.57828474  0.42803523  1
+  O  O5  1  0.33681920  0.10463046  0.68570787  1
+  O  O6  1  0.26098433  0.06036445  0.15520056  1
+  O  O7  1  0.84226370  0.57883108  0.70293701  1
+  O  O8  1  0.66654551  0.52850425  0.91898918  1
+  O  O9  1  0.60775661  0.48501572  0.49022040  1
+  O  O10  1  0.24508004  0.11471985  0.94899929  1
+  O  O11  1  0.77065700  0.52608633  0.24027950  1

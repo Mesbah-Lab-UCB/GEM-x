@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_ErFe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.02614975
+_cell_length_b   5.06648302
+_cell_length_c   5.01867104
+_cell_angle_alpha   59.83088684
+_cell_angle_beta   60.25760269
+_cell_angle_gamma   59.86135101
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ErFe2
+_chemical_formula_sum   'Er2 Fe4'
+_cell_volume   90.33083458
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Er  Er0  1  0.28110665  0.71621597  0.66588479  1
+  Er  Er1  1  0.14756720  0.35484618  0.22621652  1
+  Fe  Fe2  1  0.67167157  0.78049147  0.64507622  1
+  Fe  Fe3  1  0.65442091  0.86850595  0.13846369  1
+  Fe  Fe4  1  0.19170086  0.87465358  0.13634031  1
+  Fe  Fe5  1  0.70708525  0.25315073  0.66675866  1

@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Sn2Mo
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.59481478
+_cell_length_b   5.50773573
+_cell_length_c   13.52622414
+_cell_angle_alpha   91.63990784
+_cell_angle_beta   90.06593323
+_cell_angle_gamma   116.77333069
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sn2Mo
+_chemical_formula_sum   'Sn12 Mo6'
+_cell_volume   371.92531817
+_cell_formula_units_Z   6
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sn  Sn0  1  0.14620006  0.14031591  0.51077944  1
+  Sn  Sn1  1  0.30710620  0.22834799  0.96092081  1
+  Sn  Sn2  1  0.91628665  0.85466170  0.23609811  1
+  Sn  Sn3  1  0.28286508  0.22544672  0.23751159  1
+  Sn  Sn4  1  0.13128698  0.57616901  0.37013131  1
+  Sn  Sn5  1  0.73629469  0.71761203  0.96398562  1
+  Sn  Sn6  1  0.67184091  0.75174165  0.50872701  1
+  Sn  Sn7  1  0.38452411  0.32262421  0.73208392  1
+  Sn  Sn8  1  0.57317984  0.22315435  0.41882080  1
+  Sn  Sn9  1  0.23747186  0.70507938  0.89405417  1
+  Sn  Sn10  1  0.70122194  0.18370374  0.07104787  1
+  Sn  Sn11  1  0.86533010  0.51471853  0.69953203  1
+  Mo  Mo12  1  0.67968094  0.56305832  0.11796473  1
+  Mo  Mo13  1  0.74052680  0.21565413  0.84550166  1
+  Mo  Mo14  1  0.73459542  0.20178406  0.26827720  1
+  Mo  Mo15  1  0.22022359  0.64982033  0.53258342  1
+  Mo  Mo16  1  0.27212554  0.63048637  0.17574726  1
+  Mo  Mo17  1  0.63076371  0.87473297  0.70535499  1

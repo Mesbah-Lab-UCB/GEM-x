@@ -1,0 +1,44 @@
+# generated using pymatgen
+data_Dy3Co11B4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.00078487
+_cell_length_b   5.14252520
+_cell_length_c   8.94578934
+_cell_angle_alpha   89.27516937
+_cell_angle_beta   89.04322052
+_cell_angle_gamma   79.08628082
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Dy3Co11B4
+_chemical_formula_sum   'Dy3 Co11 B4'
+_cell_volume   225.85287147
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.71793306  0.82452190  0.38189602  1
+  Dy  Dy1  1  0.69879436  0.45264497  0.86977100  1
+  Dy  Dy2  1  0.68633795  0.88762456  0.69355726  1
+  Co  Co3  1  0.30849981  0.41251040  0.65836281  1
+  Co  Co4  1  0.27554601  0.50861931  0.34206685  1
+  Co  Co5  1  0.22528344  0.92585140  0.90669549  1
+  Co  Co6  1  0.70489794  0.34914476  0.53781641  1
+  Co  Co7  1  0.12813424  0.18520634  0.74294651  1
+  Co  Co8  1  0.20894772  0.70124674  0.58629489  1
+  Co  Co9  1  0.21014491  0.17200805  0.48683530  1
+  Co  Co10  1  0.19566706  0.20066696  0.14568341  1
+  Co  Co11  1  0.20744926  0.65861285  0.13908988  1
+  Co  Co12  1  0.66460001  0.84624082  0.11993259  1
+  Co  Co13  1  0.68501174  0.32817721  0.23639381  1
+  B  B14  1  0.03458886  0.35370719  0.30475134  1
+  B  B15  1  0.36065844  0.95549977  0.27782741  1
+  B  B16  1  0.21596068  0.46578556  0.86934620  1
+  B  B17  1  0.45943135  0.16917205  0.83741760  1

@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Li3V3ZnNiO12
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.71014833
+_cell_length_b   7.06796646
+_cell_length_c   6.99236107
+_cell_angle_alpha   82.28237152
+_cell_angle_beta   71.39198303
+_cell_angle_gamma   71.48340607
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3V3ZnNiO12
+_chemical_formula_sum   'Li3 V3 Zn1 Ni1 O12'
+_cell_volume   253.43685673
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.05776427  0.86290288  0.26571351  1
+  Li  Li1  1  0.54774106  0.25899905  0.69742417  1
+  Zn  Zn2  1  0.62755799  0.70580399  0.82290280  1
+  Li  Li3  1  0.08736042  0.37723768  0.75363636  1
+  V  V4  1  0.54394597  0.78005159  0.45834425  1
+  V  V5  1  0.15023352  0.41163227  0.29978383  1
+  V  V6  1  0.74073827  0.28592658  0.10247063  1
+  Ni  Ni7  1  0.08661206  0.90006632  0.76941359  1
+  O  O8  1  0.85512954  0.87186992  0.06850015  1
+  O  O9  1  0.76684296  0.51388580  0.72198164  1
+  O  O10  1  0.07043229  0.46997860  0.03624515  1
+  O  O11  1  0.51175570  0.87527770  0.60291052  1
+  O  O12  1  0.65696633  0.40142262  0.22749704  1
+  O  O13  1  0.36604512  0.73550487  0.94898808  1
+  O  O14  1  0.46357071  0.15272281  0.21949883  1
+  O  O15  1  0.26222795  0.66776788  0.41431817  1
+  O  O16  1  0.81178391  0.11105289  0.81199884  1
+  O  O17  1  0.79492503  0.63880289  0.36933103  1
+  O  O18  1  0.09106837  0.17804205  0.45896298  1
+  O  O19  1  0.38578841  0.36115837  0.60658586  1

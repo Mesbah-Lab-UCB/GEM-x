@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Al3BC
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.60926175
+_cell_length_b   3.57497382
+_cell_length_c   11.77829361
+_cell_angle_alpha   90.27033234
+_cell_angle_beta   90.73026276
+_cell_angle_gamma   120.47200012
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al3BC
+_chemical_formula_sum   'Al6 B2 C2'
+_cell_volume   130.96255023
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.82872444  0.21452810  0.17140076  1
+  Al  Al1  1  0.22298396  0.78427434  0.62179923  1
+  Al  Al2  1  0.81656587  0.17559345  0.53757030  1
+  Al  Al3  1  0.53248775  0.48840019  0.05882744  1
+  Al  Al4  1  0.83708000  0.16905288  0.84607923  1
+  Al  Al5  1  0.21109463  0.79002190  0.34677306  1
+  B  B6  1  0.83437198  0.19154543  0.35805061  1
+  B  B7  1  0.22335111  0.76255530  0.87885600  1
+  C  C8  1  0.22347711  0.73343635  0.13749366  1
+  C  C9  1  0.83758128  0.19974624  0.66815847  1

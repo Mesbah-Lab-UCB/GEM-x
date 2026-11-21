@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Rb2NaGeO
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.28750944
+_cell_length_b   6.25008106
+_cell_length_c   6.28568935
+_cell_angle_alpha   63.24447250
+_cell_angle_beta   68.85719299
+_cell_angle_gamma   69.96848297
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb2NaGeO
+_chemical_formula_sum   'Rb2 Na1 Ge1 O1'
+_cell_volume   136.95932212
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.11351536  0.14340375  0.60989290  1
+  Rb  Rb1  1  0.64291966  0.67519677  0.03182995  1
+  Na  Na2  1  0.88073152  0.90168458  0.35472634  1
+  Ge  Ge3  1  0.33686566  0.40038416  0.96713698  1
+  O  O4  1  0.39854535  0.57886195  0.59356034  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ni2P3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.40195656
+_cell_length_b   5.43491173
+_cell_length_c   7.34230471
+_cell_angle_alpha   79.83771515
+_cell_angle_beta   77.76594543
+_cell_angle_gamma   73.78775024
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ni2P3
+_chemical_formula_sum   'Ni4 P6'
+_cell_volume   126.39686382
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ni  Ni0  1  0.85373664  0.15101334  0.10582141  1
+  Ni  Ni1  1  0.57191253  0.02502339  0.80701798  1
+  Ni  Ni2  1  0.30639911  0.40931287  0.66981620  1
+  Ni  Ni3  1  0.10615639  0.81765330  0.37866470  1
+  P  P4  1  0.17801104  0.76638752  0.81478250  1
+  P  P5  1  0.70109409  0.40344307  0.89911973  1
+  P  P6  1  0.83185273  0.66002071  0.55429316  1
+  P  P7  1  0.54173565  0.16828091  0.49742344  1
+  P  P8  1  0.07977304  0.45952547  0.26820374  1
+  P  P9  1  0.42539012  0.80412310  0.06222260  1

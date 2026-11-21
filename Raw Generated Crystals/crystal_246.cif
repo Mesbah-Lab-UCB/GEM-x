@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Te2Rh
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.97394609
+_cell_length_b   5.32445669
+_cell_length_c   7.32025909
+_cell_angle_alpha   88.69305420
+_cell_angle_beta   90.24768066
+_cell_angle_gamma   90.34634399
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Te2Rh
+_chemical_formula_sum   'Te4 Rh2'
+_cell_volume   154.84564231
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Te  Te0  1  0.62903768  0.38942897  0.05317625  1
+  Te  Te1  1  0.62334895  0.20329456  0.55539346  1
+  Te  Te2  1  0.15196952  0.89002371  0.89372325  1
+  Te  Te3  1  0.14435443  0.63613772  0.37520242  1
+  Rh  Rh4  1  0.14221999  0.16064331  0.13917418  1
+  Rh  Rh5  1  0.64284086  0.71480346  0.63340527  1

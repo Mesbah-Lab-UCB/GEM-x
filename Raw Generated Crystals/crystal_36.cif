@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_ZnCdCu4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.91961050
+_cell_length_b   4.87988806
+_cell_length_c   4.81661224
+_cell_angle_alpha   58.69035339
+_cell_angle_beta   59.78936005
+_cell_angle_gamma   59.04619217
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnCdCu4
+_chemical_formula_sum   'Zn1 Cd1 Cu4'
+_cell_volume   80.21258758
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.84180939  0.82099670  0.37166288  1
+  Cd  Cd1  1  0.54403269  0.61978197  0.14589347  1
+  Cu  Cu2  1  0.07218949  0.22729620  0.53770351  1
+  Cu  Cu3  1  0.49145594  0.22532767  0.88004988  1
+  Cu  Cu4  1  0.49842399  0.21958753  0.51606917  1
+  Cu  Cu5  1  0.06002565  0.65935284  0.85379434  1
