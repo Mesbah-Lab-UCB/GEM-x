@@ -1,0 +1,15 @@
+.DS_Store
+.DS_Store?
+myenv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.ckpt
+.DS_Store
+*.ckpt
+myenv/
+.venv/
+__pycache__/
+all-atom-diffusion-transformer/data/
+all-atom-diffusion-transformer/src/data/

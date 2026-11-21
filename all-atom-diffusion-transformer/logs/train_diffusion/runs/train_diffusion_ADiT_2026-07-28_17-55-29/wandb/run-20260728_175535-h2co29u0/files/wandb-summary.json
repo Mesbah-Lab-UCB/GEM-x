@@ -1,0 +1,1 @@
+{"_wandb":{"runtime":28},"train/dataset_idx":0,"epoch":0,"_runtime":28,"_timestamp":1.785286564622166e+09,"train/loss":-5.367794990539551,"_step":4,"train/x_loss":-5.367794990539551,"trainer/global_step":4,"train/t_avg":0,"train/load_balance_loss":6.024961471557617}

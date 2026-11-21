@@ -1,0 +1,25 @@
+{
+  "os":  "macOS-26.5.2-arm64-arm-64bit",
+  "python":  "CPython 3.10.8",
+  "startedAt":  "2026-07-29T00:52:05.459957Z",
+  "program":  "/Users/shaurya/GEM-x/all-atom-diffusion-transformer/src/train_diffusion.py",
+  "codePath":  "all-atom-diffusion-transformer/src/train_diffusion.py",
+  "codePathLocal":  "all-atom-diffusion-transformer/src/train_diffusion.py",
+  "email":  "shauryaraj_jilkar@berkeley.edu",
+  "root":  "/Users/shaurya/GEM-x/all-atom-diffusion-transformer/logs/train_diffusion/runs/train_diffusion_ADiT_2026-07-28_17-51-56",
+  "host":  "wifi-10-43-224-176.wifi.berkeley.edu",
+  "executable":  "/Users/shaurya/miniconda3/envs/py310venv/bin/python",
+  "cpu_count":  10,
+  "cpu_count_logical":  10,
+  "disk":  {
+    "/":  {
+      "total":  "494384795648",
+      "used":  "229649600512"
+    }
+  },
+  "memory":  {
+    "total":  "34359738368"
+  },
+  "apple":  {},
+  "writerId":  "afua4e6ogsnrhhwa1rpho9mnm69l20jl"
+}

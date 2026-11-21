@@ -1,0 +1,160 @@
+data:
+  datamodule:
+    _target_: src.data.joint_datamodule.JointDataModule
+    datasets:
+      mp20:
+        _target_: src.data.components.mp20_dataset.MP20
+        root: ${paths.data_dir}/mp_20
+        proportion: 1.0
+      qm9:
+        _target_: torch_geometric.datasets.QM9
+        root: ${paths.data_dir}/qm9
+        removeHs: false
+        proportion: 0.0
+      qmof150:
+        _target_: src.data.components.qmof150_dataset.QMOF150
+        root: ${paths.data_dir}/qmof
+        proportion: 0.0
+    batch_size:
+      train: 128
+      val: 128
+      test: 128
+    num_workers:
+      train: 0
+      val: 0
+      test: 0
+diffusion_module:
+  _target_: src.models.GEM-x_pipeline.ModLatentDiffusionLitModule
+  autoencoder_ckpt: vae.ckpt
+  denoiser:
+    _target_: src.models.denoisers.dit.DiT
+    d_x: 8
+    d_model: 8
+    nhead: 1
+    num_layers: 2
+    num_datasets: 2
+  denosing:
+    _target_: src.models.GEM-x_model.Hybrid
+    d_x: 8
+    d_model: 512
+    d_state: 256
+    num_layers: 12
+    nhead: 8
+    mlp_ratio: 4.0
+    class_dropout_prob: 0.1
+    num_datasets: 2
+    num_spacegroups: 230
+    num_energies: 2
+    num_gaussians: 8
+    num_properties: 1
+    num_experts: 8
+    top_k: 2
+    noise_std: 1
+    capacity_factor: 16
+    load_coeff: 6
+    mamba: false
+  interpolant:
+    _target_: src.models.interpolants.flow_matching.FlowMatchingInterpolant
+    min_t: 0.01
+    corrupt: true
+    num_timesteps: 100
+    self_condition: true
+    self_condition_prob: 0.5
+  augmentations:
+    frac_coords: true
+    pos: true
+  sampling:
+    cfg_scale: 0.09
+    num_samples: 1000
+    batch_size: 64
+    data_dir: ${paths.data_dir}
+    visualize: true
+    save_dir: ${paths.viz_dir}
+    removeHs: false
+  conditioning:
+    dataset_idx: true
+    spacegroup: true
+  stochastic: true
+  optimizer:
+    _target_: torch.optim.AdamW
+    _partial_: true
+    lr: 0.0005
+    weight_decay: 0.0
+  scheduler:
+    _target_: torch.optim.lr_scheduler.CosineAnnealingLR
+    _partial_: true
+    T_max: 10000
+    eta_min: 1.0e-06
+  scheduler_frequency: 1
+  compile: false
+callbacks:
+  exponetial_moving_average:
+    _target_: src.callbacks.ema.EMA
+    decay: 0.9999
+    validate_original_weights: false
+    every_n_steps: 1
+    cpu_offload: false
+  model_checkpoint:
+    _target_: lightning.pytorch.callbacks.ModelCheckpoint
+    dirpath: ${paths.output_dir}/checkpoints
+    filename: ldm-epoch@{epoch}-step@{step}-val_qm9_valid_rate@{val_qm9/valid_rate:.4f}-val_mp20_valid_rate@{val_mp20/valid_rate:.4f}
+    monitor: val_mp20/valid_rate
+    verbose: true
+    save_last: true
+    save_top_k: 3
+    mode: max
+    auto_insert_metric_name: false
+    save_weights_only: false
+    every_n_train_steps: null
+    train_time_interval: null
+    every_n_epochs: null
+    save_on_train_epoch_end: false
+logger:
+  wandb:
+    _target_: lightning.pytorch.loggers.wandb.WandbLogger
+    mode: online
+    name: ${name}
+    save_dir: ${paths.output_dir}
+    id: null
+    anonymous: null
+    project: gem-x_project
+    log_model: false
+    prefix: ''
+    entity: ''
+    group: ''
+    tags: ${tags}
+    job_type: ''
+trainer:
+  _target_: lightning.pytorch.trainer.Trainer
+  default_root_dir: ${paths.output_dir}
+  min_epochs: 1
+  max_epochs: 4256
+  accelerator: gpu
+  devices: 4
+  check_val_every_n_epoch: 1
+  log_every_n_steps: 1
+  num_sanity_val_steps: 0
+  gradient_clip_val: 10.0
+  gradient_clip_algorithm: norm
+  accumulate_grad_batches: 4
+  deterministic: false
+paths:
+  root_dir: ${oc.env:PROJECT_ROOT}
+  data_dir: ${paths.root_dir}/data/
+  log_dir: ${paths.root_dir}/logs/
+  viz_dir: ${hydra:runtime.output_dir}
+  output_dir: ${hydra:runtime.output_dir}
+  work_dir: ${hydra:runtime.cwd}
+extras:
+  ignore_warnings: false
+  enforce_tags: true
+  print_config: true
+name: train_diffusion_ADiT
+task_name: train_diffusion
+tags:
+- joint
+- diffusion
+- train
+train: true
+ckpt_path: null
+seed: 42

@@ -1,0 +1,82 @@
+Total data points in QM9: 130831
+NaN band_gaps in QM9 train set: 0
+qm9 training has NaN: False
+[[36m2026-07-28 17:52:24,816[0m][[34msrc.data.joint_datamodule[0m][[32mINFO[0m] - [rank: 0] Training dataset: 27138 samples (MP20: 27138, QM9: 0, QMOF150: 0)[0m
+[[36m2026-07-28 17:52:24,816[0m][[34msrc.data.joint_datamodule[0m][[32mINFO[0m] - [rank: 0] MP20 validation dataset: 9046 samples[0m
+[[36m2026-07-28 17:52:24,816[0m][[34msrc.data.joint_datamodule[0m][[32mINFO[0m] - [rank: 0] QM9 validation dataset: 0 samples[0m
+[[36m2026-07-28 17:52:24,816[0m][[34msrc.data.joint_datamodule[0m][[32mINFO[0m] - [rank: 0] QMOF150 validation dataset: 0 samples[0m
+QM9 keys: <bound method BaseData.keys of Data(pos=[13, 3], id='qm9_gdb_27671', atom_types=[13], frac_coords=[13, 3], cell=[1, 3, 3], lattices=[1, 6], lattices_scaled=[1, 6], lengths=[1, 3], lengths_scaled=[1, 3], angles=[1, 3], angles_radians=[1, 3], num_atoms=[1], spacegroup=[1], token_idx=[13], dataset_idx=[1], band_gap=[1], num_nodes=[1])>
+MP20 keys: <bound method BaseData.keys of Data(id='mp-1221227', atom_types=[12], frac_coords=[12, 3], cell=[1, 3, 3], lattices=[1, 6], lattices_scaled=[1, 6], lengths=[1, 3], lengths_scaled=[1, 3], angles=[1, 3], angles_radians=[1, 3], num_atoms=[1], token_idx=[12], dataset_idx=[1], pos=[12, 3], spacegroup=[1], band_gap=[1], num_nodes=[1])>
+QMOF150 keys: <bound method BaseData.keys of Data(id='qmof-6d53500.cif', atom_types=[134], frac_coords=[134, 3], cell=[1, 3, 3], lattices=[1, 6], lattices_scaled=[1, 6], lengths=[1, 3], lengths_scaled=[1, 3], angles=[1, 3], angles_radians=[1, 3], num_atoms=[1], token_idx=[134], dataset_idx=[1], pos=[134, 3], spacegroup=[1], num_nodes=[1])>
+
+  | Name          | Type                            | Params | Mode
+--------------------------------------------------------------------------
+0 | autoencoder   | VariationalAutoencoderLitModule | 51.1 M | eval
+1 | denoiser      | DiT                             | 6.9 K  | train
+2 | denoising     | Hybrid                          | 1.1 B  | train
+3 | gmflow        | GMFlow                          | 1.1 B  | train
+4 | train_metrics | ModuleDict                      | 0      | train
+5 | val_metrics   | ModuleDict                      | 0      | train
+6 | test_metrics  | ModuleDict                      | 0      | train
+--------------------------------------------------------------------------
+1.1 B     Trainable params
+51.1 M    Non-trainable params
+1.1 B     Total params
+4,487.311 Total estimated model params size (MB)
+2691      Modules in train mode
+313       Modules in eval mode
+Epoch 0:   0%|                                                                                                     | 0/212 [00:00<?, ?it/s][[36m2026-07-28 17:52:27,309[0m][[34msrc.utils.utils[0m][[31mERROR[0m] - [rank: 0] [0m
+Traceback (most recent call last):
+  File "/Users/shaurya/GEM-x/all-atom-diffusion-transformer/src/utils/utils.py", line 70, in wrap
+    metric_dict, object_dict = task_func(cfg=cfg)
+  File "/Users/shaurya/GEM-x/all-atom-diffusion-transformer/src/train_diffusion.py", line 108, in train
+    trainer.fit(model=model,datamodule=datamodule,ckpt_path=cfg.get("ckpt_path"))
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/trainer/trainer.py", line 538, in fit
+    call._call_and_handle_interrupt(
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/trainer/call.py", line 47, in _call_and_handle_interrupt
+    return trainer_fn(*args, **kwargs)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/trainer/trainer.py", line 574, in _fit_impl
+    self._run(model, ckpt_path=ckpt_path)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/trainer/trainer.py", line 981, in _run
+    results = self._run_stage()
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/trainer/trainer.py", line 1025, in _run_stage
+    self.fit_loop.run()
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/loops/fit_loop.py", line 205, in run
+    self.advance()
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/loops/fit_loop.py", line 363, in advance
+    self.epoch_loop.run(self._data_fetcher)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/loops/training_epoch_loop.py", line 140, in run
+    self.advance(data_fetcher)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/loops/training_epoch_loop.py", line 223, in advance
+    batch = call._call_strategy_hook(trainer, "batch_to_device", batch, dataloader_idx=0)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/trainer/call.py", line 319, in _call_strategy_hook
+    output = fn(*args, **kwargs)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/strategies/strategy.py", line 277, in batch_to_device
+    return model._apply_batch_transfer_handler(batch, device=device, dataloader_idx=dataloader_idx)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/core/module.py", line 356, in _apply_batch_transfer_handler
+    batch = self._call_batch_hook("transfer_batch_to_device", batch, device, dataloader_idx)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/core/module.py", line 345, in _call_batch_hook
+    return trainer_method(trainer, hook_name, *args)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/trainer/call.py", line 167, in _call_lightning_module_hook
+    output = fn(*args, **kwargs)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/pytorch/core/hooks.py", line 611, in transfer_batch_to_device
+    return move_data_to_device(batch, device)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/fabric/utilities/apply_func.py", line 110, in move_data_to_device
+    return apply_to_collection(batch, dtype=_TransferableDataType, function=batch_to)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning_utilities/core/apply_func.py", line 66, in apply_to_collection
+    return function(data, *args, **kwargs)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/lightning/fabric/utilities/apply_func.py", line 104, in batch_to
+    data_output = data.to(device, **kwargs)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/torch_geometric/data/data.py", line 362, in to
+    return self.apply(
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/torch_geometric/data/data.py", line 342, in apply
+    store.apply(func, *args)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/torch_geometric/data/storage.py", line 201, in apply
+    self[key] = recursive_apply(value, func)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/torch_geometric/data/storage.py", line 897, in recursive_apply
+    return func(data)
+  File "/Users/shaurya/miniconda3/envs/py310venv/lib/python3.10/site-packages/torch_geometric/data/data.py", line 363, in <lambda>
+    lambda x: x.to(device=device, non_blocking=non_blocking), *args)
+TypeError: Cannot convert a MPS Tensor to float64 dtype as the MPS framework doesn't support float64. Please use float32 instead.
+[[36m2026-07-28 17:52:27,315[0m][[34msrc.utils.utils[0m][[32mINFO[0m] - [rank: 0] Output dir: /Users/shaurya/GEM-x/all-atom-diffusion-transformer/logs/train_diffusion/runs/train_diffusion_ADiT_2026-07-28_17-51-56[0m
+[[36m2026-07-28 17:52:27,316[0m][[34msrc.utils.utils[0m][[32mINFO[0m] - [rank: 0] Closing wandb![0m

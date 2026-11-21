@@ -1,0 +1,31 @@
+Total data points in QM9: 130831
+NaN band_gaps in QM9 train set: 0
+qm9 training has NaN: False
+[[36m2026-07-28 17:55:51,687[0m][[34msrc.data.joint_datamodule[0m][[32mINFO[0m] - [rank: 0] Training dataset: 27138 samples (MP20: 27138, QM9: 0, QMOF150: 0)[0m
+[[36m2026-07-28 17:55:51,687[0m][[34msrc.data.joint_datamodule[0m][[32mINFO[0m] - [rank: 0] MP20 validation dataset: 9046 samples[0m
+[[36m2026-07-28 17:55:51,687[0m][[34msrc.data.joint_datamodule[0m][[32mINFO[0m] - [rank: 0] QM9 validation dataset: 0 samples[0m
+[[36m2026-07-28 17:55:51,687[0m][[34msrc.data.joint_datamodule[0m][[32mINFO[0m] - [rank: 0] QMOF150 validation dataset: 0 samples[0m
+QM9 keys: <bound method BaseData.keys of Data(pos=[17, 3], id='qm9_gdb_20554', atom_types=[17], frac_coords=[17, 3], cell=[1, 3, 3], lattices=[1, 6], lattices_scaled=[1, 6], lengths=[1, 3], lengths_scaled=[1, 3], angles=[1, 3], angles_radians=[1, 3], num_atoms=[1], spacegroup=[1], token_idx=[17], dataset_idx=[1], band_gap=[1], num_nodes=[1])>
+MP20 keys: <bound method BaseData.keys of Data(id='mp-1221227', atom_types=[12], frac_coords=[12, 3], cell=[1, 3, 3], lattices=[1, 6], lattices_scaled=[1, 6], lengths=[1, 3], lengths_scaled=[1, 3], angles=[1, 3], angles_radians=[1, 3], num_atoms=[1], token_idx=[12], dataset_idx=[1], pos=[12, 3], spacegroup=[1], band_gap=[1], num_nodes=[1])>
+QMOF150 keys: <bound method BaseData.keys of Data(id='qmof-2baa420.cif', atom_types=[88], frac_coords=[88, 3], cell=[1, 3, 3], lattices=[1, 6], lattices_scaled=[1, 6], lengths=[1, 3], lengths_scaled=[1, 3], angles=[1, 3], angles_radians=[1, 3], num_atoms=[1], token_idx=[88], dataset_idx=[1], pos=[88, 3], spacegroup=[1], num_nodes=[1])>
+
+  | Name          | Type                            | Params | Mode
+--------------------------------------------------------------------------
+0 | autoencoder   | VariationalAutoencoderLitModule | 51.1 M | eval
+1 | denoiser      | DiT                             | 6.9 K  | train
+2 | denoising     | Hybrid                          | 1.1 M  | train
+3 | gmflow        | GMFlow                          | 1.1 M  | train
+4 | train_metrics | ModuleDict                      | 0      | train
+5 | val_metrics   | ModuleDict                      | 0      | train
+6 | test_metrics  | ModuleDict                      | 0      | train
+--------------------------------------------------------------------------
+1.1 M     Trainable params
+51.1 M    Non-trainable params
+52.2 M    Total params
+208.839   Total estimated model params size (MB)
+2691      Modules in train mode
+313       Modules in eval mode
+Epoch 0:   9%|█████▊                                                        | 20/212 [00:12<02:03,  1.56it/s, v_num=29u0, train/loss=-5.37][[36m2026-07-28 17:56:04,910[0m][[34msrc.utils.utils[0m][[32mINFO[0m] - [rank: 0] Output dir: /Users/shaurya/GEM-x/all-atom-diffusion-transformer/logs/train_diffusion/runs/train_diffusion_ADiT_2026-07-28_17-55-29[0m
+
+Detected KeyboardInterrupt, attempting graceful shutdown ...
+[[36m2026-07-28 17:56:04,910[0m][[34msrc.utils.utils[0m][[32mINFO[0m] - [rank: 0] Closing wandb![0m

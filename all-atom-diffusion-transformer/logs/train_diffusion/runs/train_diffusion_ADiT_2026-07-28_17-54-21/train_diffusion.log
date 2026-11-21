@@ -1,0 +1,19 @@
+[2026-07-28 17:54:21,313][src.utils.utils][INFO] - [rank: 0] Enforcing tags! <cfg.extras.enforce_tags=True>
+[2026-07-28 17:54:21,315][src.utils.utils][INFO] - [rank: 0] Printing config tree with Rich! <cfg.extras.print_config=True>
+[2026-07-28 17:54:21,315][src.utils.rich_utils][WARNING] - [rank: 0] Field 'model' not found in config. Skipping 'model' config printing...
+[2026-07-28 17:54:21,350][__main__][INFO] - [rank: 0] Instantiating datamodule <src.data.joint_datamodule.JointDataModule>
+[2026-07-28 17:54:23,209][__main__][INFO] - [rank: 0] Instantiating diffusion model <src.models.GEM-x_pipeline.ModLatentDiffusionLitModule>
+[2026-07-28 17:54:28,733][src.models.GEM-x_pipeline][INFO] - [rank: 0] Loading Autoencoder ckpt: vae.ckpt
+[2026-07-28 17:54:29,577][__main__][INFO] - [rank: 0] Instantiating loggers...
+[2026-07-28 17:54:29,577][src.utils.instantiators][INFO] - [rank: 0] Instantiating logger <lightning.pytorch.loggers.wandb.WandbLogger>
+[2026-07-28 17:54:29,579][__main__][INFO] - [rank: 0] Instantiating callbacks...
+[2026-07-28 17:54:29,579][src.utils.instantiators][INFO] - [rank: 0] Instantiating callback <src.callbacks.ema.EMA>
+[2026-07-28 17:54:29,580][src.utils.instantiators][INFO] - [rank: 0] Instantiating callback <lightning.pytorch.callbacks.ModelCheckpoint>
+[2026-07-28 17:54:29,581][__main__][INFO] - [rank: 0] Instantiating trainer <lightning.pytorch.trainer.Trainer>
+[2026-07-28 17:54:29,724][__main__][INFO] - [rank: 0] Logging hyperparameters!
+[2026-07-28 17:54:47,741][src.data.joint_datamodule][INFO] - [rank: 0] Training dataset: 27138 samples (MP20: 27138, QM9: 0, QMOF150: 0)
+[2026-07-28 17:54:47,742][src.data.joint_datamodule][INFO] - [rank: 0] MP20 validation dataset: 9046 samples
+[2026-07-28 17:54:47,742][src.data.joint_datamodule][INFO] - [rank: 0] QM9 validation dataset: 0 samples
+[2026-07-28 17:54:47,742][src.data.joint_datamodule][INFO] - [rank: 0] QMOF150 validation dataset: 0 samples
+[2026-07-28 17:54:58,659][src.utils.utils][INFO] - [rank: 0] Output dir: /Users/shaurya/GEM-x/all-atom-diffusion-transformer/logs/train_diffusion/runs/train_diffusion_ADiT_2026-07-28_17-54-21
+[2026-07-28 17:54:58,659][src.utils.utils][INFO] - [rank: 0] Closing wandb!
