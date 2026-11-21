@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_LaYNi4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.10742419
+_cell_length_b   5.10665346
+_cell_length_c   5.10714983
+_cell_angle_alpha   59.96809047
+_cell_angle_beta   89.99041873
+_cell_angle_gamma   59.96359116
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LaYNi4
+_chemical_formula_sum   'La1 Y1 Ni4'
+_cell_volume   94.09992558
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  La  La0  1  0.80402594  0.37930919  0.59626027  1
+  Y  Y1  1  0.55398101  0.87928551  0.84628284  1
+  Ni  Ni2  1  0.67863616  0.12914317  0.22165861  1
+  Ni  Ni3  1  0.18102898  0.62667354  0.22106433  1
+  Ni  Ni4  1  0.18103933  0.13004584  0.22086536  1
+  Ni  Ni5  1  0.18122184  0.62658791  0.72451851  1

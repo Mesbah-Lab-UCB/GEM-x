@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_Tb2CuOs
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.84123124
+_cell_length_b   4.84027586
+_cell_length_c   4.83964550
+_cell_angle_alpha   60.01641467
+_cell_angle_beta   59.99570773
+_cell_angle_gamma   59.99866782
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tb2CuOs
+_chemical_formula_sum   'Tb2 Cu1 Os1'
+_cell_volume   80.19732336
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tb  Tb0  1  0.15088662  0.43233996  0.19485495  1
+  Tb  Tb1  1  0.65091777  0.93230527  0.69487870  1
+  Cu  Cu2  1  0.90064141  0.18278531  0.94446139  1
+  Os  Os3  1  0.40026986  0.68247178  0.44505107  1

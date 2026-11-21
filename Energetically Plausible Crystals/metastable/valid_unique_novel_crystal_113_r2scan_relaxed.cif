@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_Zn
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.91603225
+_cell_length_b   4.43832425
+_cell_length_c   4.75535271
+_cell_angle_alpha   81.32238087
+_cell_angle_beta   77.01207196
+_cell_angle_gamma   67.85406525
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn
+_chemical_formula_sum   Zn5
+_cell_volume   74.39446217
+_cell_formula_units_Z   5
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.33262809  0.01773712  0.85482415  1
+  Zn  Zn1  1  0.72956950  0.81855529  0.25674118  1
+  Zn  Zn2  1  0.53549455  0.41719898  0.05283823  1
+  Zn  Zn3  1  0.13274390  0.61786119  0.65516176  1
+  Zn  Zn4  1  0.93295351  0.21809260  0.45440421  1

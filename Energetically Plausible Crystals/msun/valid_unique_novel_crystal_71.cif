@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_Li3Zn2Ga
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.83821742
+_cell_length_b   4.76538222
+_cell_length_c   5.12909514
+_cell_angle_alpha   65.10865789
+_cell_angle_beta   61.43898662
+_cell_angle_gamma   58.89380951
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li3Zn2Ga
+_chemical_formula_sum   'Li3 Zn2 Ga1'
+_cell_volume   86.52024838
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.51862425  0.36957705  0.28913771  1
+  Li  Li1  1  0.00041388  0.54752315  0.80545983  1
+  Li  Li2  1  0.69085037  0.20022564  0.77194081  1
+  Zn  Zn3  1  0.86062538  0.70239484  0.29772915  1
+  Zn  Zn4  1  0.20387569  0.03843915  0.27588551  1
+  Ga  Ga5  1  0.33887132  0.87384344  0.78829679  1

@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Ca2AlPt2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.73181870
+_cell_length_b   5.70471677
+_cell_length_c   7.58097103
+_cell_angle_alpha   90.00678561
+_cell_angle_beta   90.00318482
+_cell_angle_gamma   120.15807670
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca2AlPt2
+_chemical_formula_sum   'Ca4 Al2 Pt4'
+_cell_volume   214.33248834
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.81927017  0.10023145  0.79961501  1
+  Ca  Ca1  1  0.14651729  0.75469796  0.60973968  1
+  Ca  Ca2  1  0.64644566  0.75457995  0.29968829  1
+  Ca  Ca3  1  0.31918891  0.10006235  0.10967367  1
+  Al  Al4  1  0.48265154  0.42707756  0.70481737  1
+  Al  Al5  1  0.98257435  0.42687063  0.20475266  1
+  Pt  Pt6  1  0.65167647  0.26522011  0.45483359  1
+  Pt  Pt7  1  0.31401451  0.58970001  0.95480143  1
+  Pt  Pt8  1  0.15164695  0.26515702  0.45480129  1
+  Pt  Pt9  1  0.81406025  0.58966116  0.95476032  1

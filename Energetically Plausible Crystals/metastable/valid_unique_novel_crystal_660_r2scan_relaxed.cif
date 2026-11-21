@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_K2PrAgBr6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.79092594
+_cell_length_b   7.87266855
+_cell_length_c   7.92110959
+_cell_angle_alpha   60.02686763
+_cell_angle_beta   60.70045541
+_cell_angle_gamma   61.00539821
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   K2PrAgBr6
+_chemical_formula_sum   'K2 Pr1 Ag1 Br6'
+_cell_volume   347.97373235
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  K  K0  1  0.53603271  0.65130905  0.58056794  1
+  K  K1  1  0.04991077  0.11721871  0.14232090  1
+  Pr  Pr2  1  0.79350880  0.88389894  0.86156917  1
+  Ag  Ag3  1  0.29397117  0.38340479  0.36166519  1
+  Br  Br4  1  0.60645691  0.20804410  0.54634063  1
+  Br  Br5  1  0.51892908  0.65500437  0.00219075  1
+  Br  Br6  1  0.98069403  0.56031012  0.17706875  1
+  Br  Br7  1  0.49187621  0.08308085  0.16644175  1
+  Br  Br8  1  0.09416585  0.68494682  0.55625966  1
+  Br  Br9  1  0.06841044  0.11206822  0.72153425  1

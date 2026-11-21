@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_CaTiGe
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.13266729
+_cell_length_b   4.13326358
+_cell_length_c   8.33993971
+_cell_angle_alpha   104.36648075
+_cell_angle_beta   104.39326637
+_cell_angle_gamma   90.00788663
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CaTiGe
+_chemical_formula_sum   'Ca2 Ti2 Ge2'
+_cell_volume   133.38103410
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.18433081  0.97785521  0.17052659  1
+  Ca  Ca1  1  0.83735258  0.63178278  0.47893606  1
+  Ti  Ti2  1  0.01067602  0.30461181  0.82467449  1
+  Ti  Ti3  1  0.51068546  0.80467666  0.82467096  1
+  Ge  Ge4  1  0.62791049  0.42145661  0.05802162  1
+  Ge  Ge5  1  0.39356133  0.18792481  0.59136910  1

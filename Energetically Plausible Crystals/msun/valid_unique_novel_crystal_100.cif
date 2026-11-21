@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_CsSmCuTe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.45644190
+_cell_length_b   8.89277614
+_cell_length_c   11.75369042
+_cell_angle_alpha   85.39128126
+_cell_angle_beta   95.94637466
+_cell_angle_gamma   104.69077077
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsSmCuTe3
+_chemical_formula_sum   'Cs2 Sm2 Cu2 Te6'
+_cell_volume   447.43985002
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.73373822  0.80727228  0.84976006  1
+  Cs  Cs1  1  0.29837328  0.76383396  0.32014988  1
+  Sm  Sm2  1  0.49758928  0.26265042  0.05505415  1
+  Sm  Sm3  1  0.44471680  0.36291306  0.58752431  1
+  Cu  Cu4  1  0.02135838  0.21133407  0.28555661  1
+  Cu  Cu5  1  0.02026395  0.36992423  0.82053966  1
+  Te  Te6  1  0.12355078  0.51086498  0.01685040  1
+  Te  Te7  1  0.07512407  0.58760720  0.64419573  1
+  Te  Te8  1  0.60279032  0.36683661  0.32032533  1
+  Te  Te9  1  0.79550203  0.13749221  0.48413207  1
+  Te  Te10  1  0.89018784  0.01897544  0.12964050  1
+  Te  Te11  1  0.40808973  0.17938472  0.80681469  1

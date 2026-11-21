@@ -1,0 +1,29 @@
+# generated using pymatgen
+data_CrAu2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.39635975
+_cell_length_b   5.00268367
+_cell_length_c   3.45081730
+_cell_angle_alpha   110.18136977
+_cell_angle_beta   89.94948938
+_cell_angle_gamma   70.26569266
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CrAu2
+_chemical_formula_sum   'Cr1 Au2'
+_cell_volume   51.34148739
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.33518549  0.52254281  0.92235815  1
+  Au  Au1  1  0.67359799  0.84660376  0.58449841  1
+  Au  Au2  1  0.99743984  0.19870447  0.26070616  1

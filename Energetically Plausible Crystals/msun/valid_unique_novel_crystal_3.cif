@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_ZnFe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.80676472
+_cell_length_b   3.80395154
+_cell_length_c   4.28409691
+_cell_angle_alpha   116.36009212
+_cell_angle_beta   116.38192179
+_cell_angle_gamma   89.99870139
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   ZnFe3
+_chemical_formula_sum   'Zn1 Fe3'
+_cell_volume   48.26990754
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.80260468  0.77224472  0.41184499  1
+  Fe  Fe1  1  0.55288775  0.02222890  0.91190676  1
+  Fe  Fe2  1  0.05255602  0.52266023  0.91221177  1
+  Fe  Fe3  1  0.30312240  0.27267240  0.41301326  1

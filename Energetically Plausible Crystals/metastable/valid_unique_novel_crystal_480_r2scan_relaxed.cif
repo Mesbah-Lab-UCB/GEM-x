@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Li2ZnFeO4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.03445101
+_cell_length_b   5.03771863
+_cell_length_c   6.63832888
+_cell_angle_alpha   90.03722891
+_cell_angle_beta   90.02013720
+_cell_angle_gamma   82.54347516
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Li2ZnFeO4
+_chemical_formula_sum   'Li4 Zn2 Fe2 O8'
+_cell_volume   166.93849977
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.56688559  0.39848920  0.86848908  1
+  Li  Li1  1  0.06636043  0.89660615  0.86765339  1
+  Li  Li2  1  0.56641857  0.39650113  0.36762803  1
+  Li  Li3  1  0.06680827  0.89868838  0.36853527  1
+  Zn  Zn4  1  0.56650502  0.89757659  0.11738564  1
+  Zn  Zn5  1  0.06650869  0.39758120  0.61740459  1
+  Fe  Fe6  1  0.56647200  0.89713205  0.61766245  1
+  Fe  Fe7  1  0.06653185  0.39719285  0.11767585  1
+  O  O8  1  0.44521799  0.24762971  0.61765854  1
+  O  O9  1  0.91711761  0.77579425  0.61748624  1
+  O  O10  1  0.95158616  0.28203574  0.88149212  1
+  O  O11  1  0.45094989  0.78179434  0.85341777  1
+  O  O12  1  0.41714665  0.27577129  0.11747267  1
+  O  O13  1  0.94526294  0.74770392  0.11767752  1
+  O  O14  1  0.95107427  0.28199229  0.35343810  1
+  O  O15  1  0.45146423  0.78187677  0.38152014  1

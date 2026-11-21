@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_Mn2Cd7CuS10
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.98530070
+_cell_length_b   9.51495636
+_cell_length_c   13.92820870
+_cell_angle_alpha   113.78167209
+_cell_angle_beta   90.81879180
+_cell_angle_gamma   102.34707216
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mn2Cd7CuS10
+_chemical_formula_sum   'Mn2 Cd7 Cu1 S10'
+_cell_volume   469.13739263
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mn  Mn0  1  0.29327955  0.06146081  0.28821110  1
+  Mn  Mn1  1  0.93004890  0.49033744  0.78628689  1
+  Cd  Cd2  1  0.55711757  0.76857399  0.67883398  1
+  Cd  Cd3  1  0.23810940  0.11102199  0.59022690  1
+  Cd  Cd4  1  0.15863857  0.36074342  0.23778382  1
+  Cd  Cd5  1  0.25834441  0.18592094  0.89281707  1
+  Cd  Cd6  1  0.96524290  0.58825466  0.09621822  1
+  Cd  Cd7  1  0.63811061  0.88793231  0.99814174  1
+  Cd  Cd8  1  0.66855036  0.75067493  0.37861516  1
+  Cu  Cu9  1  0.79971653  0.37905309  0.48525589  1
+  S  S10  1  0.23259326  0.24026220  0.46197258  1
+  S  S11  1  0.18822585  0.80309344  0.28207486  1
+  S  S12  1  0.72892543  0.48093396  0.36004393  1
+  S  S13  1  0.04051256  0.70185595  0.96010663  1
+  S  S14  1  0.37093141  0.40686046  0.07810052  1
+  S  S15  1  0.66547659  0.00321667  0.86269494  1
+  S  S16  1  0.79794001  0.07644002  0.19165589  1
+  S  S17  1  0.64279721  0.92993600  0.56816624  1
+  S  S18  1  0.95993652  0.58468454  0.65051391  1
+  S  S19  1  0.35062794  0.33500994  0.77420828  1

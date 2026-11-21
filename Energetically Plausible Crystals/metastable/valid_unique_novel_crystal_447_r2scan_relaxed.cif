@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Ca3Au
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.04371140
+_cell_length_b   7.20682235
+_cell_length_c   10.80862300
+_cell_angle_alpha   97.50701373
+_cell_angle_beta   89.95604675
+_cell_angle_gamma   90.03600866
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ca3Au
+_chemical_formula_sum   'Ca12 Au4'
+_cell_volume   543.97271083
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ca  Ca0  1  0.73857967  0.19361985  0.46670917  1
+  Ca  Ca1  1  0.50215312  0.69643095  0.44344150  1
+  Ca  Ca2  1  0.00922024  0.67608838  0.35990701  1
+  Ca  Ca3  1  0.23245202  0.21757305  0.98352655  1
+  Ca  Ca4  1  0.09036524  0.71256738  0.00871706  1
+  Ca  Ca5  1  0.24542901  0.17065645  0.33107315  1
+  Ca  Ca6  1  0.68567171  0.33482328  0.79968749  1
+  Ca  Ca7  1  0.55555458  0.82951501  0.78034208  1
+  Ca  Ca8  1  0.19163972  0.42273320  0.66299911  1
+  Ca  Ca9  1  0.04191476  0.92390394  0.68996178  1
+  Ca  Ca10  1  0.59281200  0.82990219  0.12331703  1
+  Ca  Ca11  1  0.72061480  0.33132647  0.14412708  1
+  Au  Au12  1  0.40185348  0.07304083  0.59536792  1
+  Au  Au13  1  0.81711006  0.57669448  0.59986001  1
+  Au  Au14  1  0.33261255  0.51942891  0.19513333  1
+  Au  Au15  1  0.84509674  0.03392472  0.94525762  1

@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Sc2In5
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.19568838
+_cell_length_b   10.33582823
+_cell_length_c   10.33752509
+_cell_angle_alpha   90.45709699
+_cell_angle_beta   89.99662131
+_cell_angle_gamma   89.99770279
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sc2In5
+_chemical_formula_sum   'Sc4 In10'
+_cell_volume   341.43847709
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sc  Sc0  1  0.31829795  0.83782475  0.88464633  1
+  Sc  Sc1  1  0.31811310  0.46685558  0.51333894  1
+  Sc  Sc2  1  0.31821500  0.34822932  0.00325189  1
+  Sc  Sc3  1  0.31786786  0.12283561  0.22871961  1
+  In  In4  1  0.81854627  0.99170599  0.68683756  1
+  In  In5  1  0.81766724  0.21368706  0.49178823  1
+  In  In6  1  0.81789364  0.36319281  0.75168222  1
+  In  In7  1  0.81744776  0.94141916  0.41018576  1
+  In  In8  1  0.81849302  0.66458320  0.35920196  1
+  In  In9  1  0.81820166  0.09858212  0.95797150  1
+  In  In10  1  0.81792675  0.86022057  0.13763085  1
+  In  In11  1  0.81807030  0.67494830  0.67637724  1
+  In  In12  1  0.81817145  0.39307284  0.25298217  1
+  In  In13  1  0.81925094  0.59977182  0.98951896  1

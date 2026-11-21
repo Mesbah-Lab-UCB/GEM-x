@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_NaBi3(IO2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.65720654
+_cell_length_b   5.66942706
+_cell_length_c   7.28322778
+_cell_angle_alpha   112.94090154
+_cell_angle_beta   89.98098440
+_cell_angle_gamma   89.99126709
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   NaBi3(IO2)2
+_chemical_formula_sum   'Na1 Bi3 I2 O4'
+_cell_volume   215.12011050
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Na  Na0  1  0.16034244  0.00630748  0.82349544  1
+  Bi  Bi1  1  0.65976115  0.50274286  0.81735330  1
+  Bi  Bi2  1  0.15991355  0.33852793  0.48933309  1
+  Bi  Bi3  1  0.65987811  0.83968736  0.49151689  1
+  I  I4  1  0.16069695  0.67504181  0.16377269  1
+  I  I5  1  0.66087080  0.16481947  0.14334062  1
+  O  O6  1  0.41837338  0.65890456  0.64884189  1
+  O  O7  1  0.41837663  0.17785592  0.64891281  1
+  O  O8  1  0.90123349  0.17781341  0.64858767  1
+  O  O9  1  0.90138889  0.65900253  0.64878889  1

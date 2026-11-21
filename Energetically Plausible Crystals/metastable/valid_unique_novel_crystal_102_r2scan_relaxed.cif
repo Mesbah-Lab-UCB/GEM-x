@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_Cr5CuS8
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.95324190
+_cell_length_b   7.05963277
+_cell_length_c   6.95405248
+_cell_angle_alpha   60.64018662
+_cell_angle_beta   59.95324713
+_cell_angle_gamma   60.57800113
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cr5CuS8
+_chemical_formula_sum   'Cr5 Cu1 S8'
+_cell_volume   243.48559411
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cr  Cr0  1  0.17067754  0.37712687  0.44220872  1
+  Cr  Cr1  1  0.17100503  0.37728065  0.95575877  1
+  Cr  Cr2  1  0.18192111  0.85782966  0.45402054  1
+  Cr  Cr3  1  0.68450628  0.37742284  0.44217372  1
+  Cr  Cr4  1  0.69529217  0.31850844  0.96756577  1
+  Cu  Cu5  1  0.53891886  0.78472897  0.81225311  1
+  S  S6  1  0.40551358  0.13784765  0.20071061  1
+  S  S7  1  0.42548623  0.61237193  0.69720541  1
+  S  S8  1  0.41352773  0.16260095  0.68443454  1
+  S  S9  1  0.93973454  0.61154496  0.69796724  1
+  S  S10  1  0.92926849  0.13836432  0.67673268  1
+  S  S11  1  0.93069466  0.13705252  0.20163641  1
+  S  S12  1  0.93312885  0.60468068  0.20469041  1
+  S  S13  1  0.42628133  0.61110876  0.21166262  1

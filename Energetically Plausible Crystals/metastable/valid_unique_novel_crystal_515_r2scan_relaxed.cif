@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_SrCuO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.83879584
+_cell_length_b   3.84270243
+_cell_length_c   11.50591075
+_cell_angle_alpha   90.00474649
+_cell_angle_beta   89.99725616
+_cell_angle_gamma   90.00168978
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrCuO3
+_chemical_formula_sum   'Sr3 Cu3 O9'
+_cell_volume   169.72771675
+_cell_formula_units_Z   3
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.29167503  0.71076682  0.41036676  1
+  Sr  Sr1  1  0.29172219  0.70989922  0.07696999  1
+  Sr  Sr2  1  0.29183829  0.71292860  0.74338273  1
+  Cu  Cu3  1  0.79182595  0.21147114  0.90959554  1
+  Cu  Cu4  1  0.79173297  0.21202001  0.57677281  1
+  Cu  Cu5  1  0.79171449  0.21012067  0.24414711  1
+  O  O6  1  0.29182775  0.21166003  0.91032063  1
+  O  O7  1  0.29170542  0.20958722  0.24414262  1
+  O  O8  1  0.29175128  0.21217635  0.57656556  1
+  O  O9  1  0.79162205  0.70988610  0.24309651  1
+  O  O10  1  0.79184365  0.71156995  0.91040549  1
+  O  O11  1  0.79168989  0.71209846  0.57712816  1
+  O  O12  1  0.79194514  0.21354121  0.74329355  1
+  O  O13  1  0.79167411  0.20950893  0.07700069  1
+  O  O14  1  0.79177469  0.21025171  0.41040212  1

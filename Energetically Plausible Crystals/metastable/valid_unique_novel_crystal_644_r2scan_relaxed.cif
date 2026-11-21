@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Rb3AlI6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   8.68859962
+_cell_length_b   9.06331589
+_cell_length_c   8.28612702
+_cell_angle_alpha   61.49446184
+_cell_angle_beta   57.37006596
+_cell_angle_gamma   60.21050259
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Rb3AlI6
+_chemical_formula_sum   'Rb3 Al1 I6'
+_cell_volume   456.92650438
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.42712559  0.52804998  0.26534469  1
+  Rb  Rb1  1  0.96095287  0.06792404  0.73146857  1
+  Rb  Rb2  1  0.69361797  0.79884909  0.49958985  1
+  Al  Al3  1  0.19349028  0.29858125  0.99942686  1
+  I  I4  1  0.40980107  0.14531801  0.22795904  1
+  I  I5  1  0.31342430  0.60045860  0.81146657  1
+  I  I6  1  0.97676221  0.45091044  0.77112537  1
+  I  I7  1  0.50555961  0.14416246  0.71187541  1
+  I  I8  1  0.88042851  0.45367853  0.28639292  1
+  I  I9  1  0.07532203  0.99539446  0.18702353  1

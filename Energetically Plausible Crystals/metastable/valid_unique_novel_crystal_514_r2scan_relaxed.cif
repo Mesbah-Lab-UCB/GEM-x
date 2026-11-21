@@ -1,0 +1,46 @@
+# generated using pymatgen
+data_SrRhO3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.56259740
+_cell_length_b   5.57243924
+_cell_length_c   7.85260854
+_cell_angle_alpha   90.01902245
+_cell_angle_beta   89.99684696
+_cell_angle_gamma   90.01553346
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   SrRhO3
+_chemical_formula_sum   'Sr4 Rh4 O12'
+_cell_volume   243.40913721
+_cell_formula_units_Z   4
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.43372706  0.32429343  0.33413476  1
+  Sr  Sr1  1  0.44551785  0.25333659  0.83409254  1
+  Sr  Sr2  1  0.93378030  0.75339376  0.83406151  1
+  Sr  Sr3  1  0.94554021  0.82434828  0.33417481  1
+  Rh  Rh4  1  0.93960569  0.28884902  0.08408370  1
+  Rh  Rh5  1  0.93958723  0.28887355  0.58411107  1
+  Rh  Rh6  1  0.43960751  0.78882074  0.08411851  1
+  Rh  Rh7  1  0.43960563  0.78888229  0.58410635  1
+  O  O8  1  0.73009329  0.99850596  0.04848201  1
+  O  O9  1  0.73030624  0.99836203  0.61945031  1
+  O  O10  1  0.22997241  0.07918222  0.11957185  1
+  O  O11  1  0.64905366  0.49856703  0.61953175  1
+  O  O12  1  0.64935569  0.49854755  0.04857584  1
+  O  O13  1  0.23019521  0.07918169  0.54868109  1
+  O  O14  1  0.14911037  0.57916907  0.11966956  1
+  O  O15  1  0.14907036  0.57922942  0.54869967  1
+  O  O16  1  0.87049561  0.27869410  0.33407316  1
+  O  O17  1  0.37045714  0.79906557  0.83408726  1
+  O  O18  1  0.50875229  0.77871825  0.33410616  1
+  O  O19  1  0.00869428  0.29905292  0.83411822  1

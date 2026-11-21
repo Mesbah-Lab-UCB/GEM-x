@@ -1,0 +1,36 @@
+# generated using pymatgen
+data_Cs2HgMoBr6
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   7.91043462
+_cell_length_b   7.91338317
+_cell_length_c   7.90951538
+_cell_angle_alpha   59.96045824
+_cell_angle_beta   60.02060213
+_cell_angle_gamma   59.93833114
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cs2HgMoBr6
+_chemical_formula_sum   'Cs2 Hg1 Mo1 Br6'
+_cell_volume   349.89057207
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.34743469  0.87298810  0.29401018  1
+  Cs  Cs1  1  0.84733193  0.37230262  0.79443112  1
+  Hg  Hg2  1  0.59779211  0.12241767  0.54313433  1
+  Mo  Mo3  1  0.09743173  0.62250770  0.04406876  1
+  Br  Br4  1  0.32713364  0.39768890  0.28325268  1
+  Br  Br5  1  0.32784695  0.86011635  0.80935805  1
+  Br  Br6  1  0.86719896  0.84803004  0.80546580  1
+  Br  Br7  1  0.34087828  0.38296520  0.81551081  1
+  Br  Br8  1  0.85413145  0.86237978  0.27244523  1
+  Br  Br9  1  0.86798790  0.38383650  0.27865642  1

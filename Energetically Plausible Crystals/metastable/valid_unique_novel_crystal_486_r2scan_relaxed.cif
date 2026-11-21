@@ -1,0 +1,30 @@
+# generated using pymatgen
+data_LiEu2Ga
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41298609
+_cell_length_b   5.41842043
+_cell_length_c   5.41432255
+_cell_angle_alpha   59.99125188
+_cell_angle_beta   60.07845933
+_cell_angle_gamma   59.96138763
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiEu2Ga
+_chemical_formula_sum   'Li1 Eu2 Ga1'
+_cell_volume   112.31553011
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.55505305  0.34032482  0.41498279  1
+  Eu  Eu1  1  0.30988594  0.09462058  0.15681829  1
+  Eu  Eu2  1  0.81030925  0.59423778  0.65714435  1
+  Ga  Ga3  1  0.06520198  0.84755841  0.89918278  1

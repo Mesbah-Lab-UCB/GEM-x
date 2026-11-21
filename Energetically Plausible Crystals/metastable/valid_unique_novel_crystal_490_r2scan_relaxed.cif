@@ -1,0 +1,29 @@
+# generated using pymatgen
+data_LiAgSb
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.80028712
+_cell_length_b   4.80306800
+_cell_length_c   3.37165690
+_cell_angle_alpha   69.40710635
+_cell_angle_beta   69.45490995
+_cell_angle_gamma   59.12096259
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   LiAgSb
+_chemical_formula_sum   'Li1 Ag1 Sb1'
+_cell_volume   61.03373795
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Li  Li0  1  0.72110814  0.01396345  0.05030516  1
+  Ag  Ag1  1  0.41986903  0.70964742  0.85198025  1
+  Sb  Sb2  1  0.11457098  0.40435515  0.65603060  1

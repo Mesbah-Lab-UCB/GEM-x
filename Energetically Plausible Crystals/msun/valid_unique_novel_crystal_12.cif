@@ -1,0 +1,40 @@
+# generated using pymatgen
+data_TiCrCuS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.87512199
+_cell_length_b   5.99159399
+_cell_length_c   6.90054275
+_cell_angle_alpha   89.69079416
+_cell_angle_beta   89.56563013
+_cell_angle_gamma   90.31868291
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TiCrCuS4
+_chemical_formula_sum   'Ti2 Cr2 Cu2 S8'
+_cell_volume   242.89405962
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ti  Ti0  1  0.07560067  0.77862816  0.86802308  1
+  Ti  Ti1  1  0.08099566  0.26401266  0.14560805  1
+  Cr  Cr2  1  0.07858210  0.78177649  0.39295269  1
+  Cr  Cr3  1  0.08536481  0.27523211  0.63857550  1
+  Cu  Cu4  1  0.67137782  0.61034583  0.13310913  1
+  Cu  Cu5  1  0.57576104  0.27153908  0.63637379  1
+  S  S6  1  0.84050134  0.94916938  0.63638314  1
+  S  S7  1  0.84287665  0.44398300  0.39439401  1
+  S  S8  1  0.31911073  0.11148774  0.88392479  1
+  S  S9  1  0.31818647  0.11045766  0.38987417  1
+  S  S10  1  0.84219626  0.94769869  0.14202226  1
+  S  S11  1  0.83754101  0.43708100  0.87941484  1
+  S  S12  1  0.29536503  0.61228306  0.13806746  1
+  S  S13  1  0.31630982  0.61056448  0.63433660  1

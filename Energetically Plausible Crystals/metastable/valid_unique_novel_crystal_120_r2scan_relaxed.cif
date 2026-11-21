@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_V2CoSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.58939191
+_cell_length_b   6.25837628
+_cell_length_c   6.77453275
+_cell_angle_alpha   115.54183386
+_cell_angle_beta   105.36086447
+_cell_angle_gamma   89.98682811
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   V2CoSe4
+_chemical_formula_sum   'V2 Co1 Se4'
+_cell_volume   131.26254877
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  V  V0  1  0.96131190  0.44853478  0.31754970  1
+  V  V1  1  0.22424309  0.75267559  0.84317509  1
+  Co  Co2  1  0.47824255  0.08130166  0.35099522  1
+  Se  Se3  1  0.85825341  0.73444644  0.11110993  1
+  Se  Se4  1  0.58266851  0.77568517  0.56050306  1
+  Se  Se5  1  0.33031198  0.20758774  0.05550366  1
+  Se  Se6  1  0.10559444  0.30658007  0.60559474  1

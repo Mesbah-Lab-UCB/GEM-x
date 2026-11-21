@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_DyAlGa
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.25212440
+_cell_length_b   5.87656512
+_cell_length_c   5.70773257
+_cell_angle_alpha   74.51413096
+_cell_angle_beta   68.11787411
+_cell_angle_gamma   68.83794130
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   DyAlGa
+_chemical_formula_sum   'Dy2 Al2 Ga2'
+_cell_volume   121.96898576
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Dy  Dy0  1  0.92977523  0.76453367  0.33706886  1
+  Dy  Dy1  1  0.05048491  0.13540415  0.72420163  1
+  Al  Al2  1  0.65420756  0.35155296  0.30150688  1
+  Al  Al3  1  0.32642690  0.54822853  0.75910690  1
+  Ga  Ga4  1  0.65185246  0.74273004  0.91419770  1
+  Ga  Ga5  1  0.32832831  0.15692614  0.14708159  1

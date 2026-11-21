@@ -1,0 +1,41 @@
+# generated using pymatgen
+data_CeO2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.84240543
+_cell_length_b   3.84445096
+_cell_length_c   13.85774317
+_cell_angle_alpha   97.96998449
+_cell_angle_beta   97.96583031
+_cell_angle_gamma   90.00122715
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CeO2
+_chemical_formula_sum   'Ce5 O10'
+_cell_volume   200.73368554
+_cell_formula_units_Z   5
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ce  Ce0  1  0.32402670  0.33733042  0.91655706  1
+  Ce  Ce1  1  0.12375279  0.13658896  0.51657333  1
+  Ce  Ce2  1  0.92069273  0.93726747  0.11656068  1
+  Ce  Ce3  1  0.52050277  0.53682387  0.31657853  1
+  Ce  Ce4  1  0.72545134  0.73694912  0.71656228  1
+  O  O5  1  0.96919498  0.48733032  0.21682363  1
+  O  O6  1  0.27549990  0.78723794  0.81649538  1
+  O  O7  1  0.67521313  0.18656626  0.61645155  1
+  O  O8  1  0.37228622  0.88731837  0.01635865  1
+  O  O9  1  0.17547503  0.68662413  0.61666337  1
+  O  O10  1  0.46895618  0.98697338  0.21629741  1
+  O  O11  1  0.07202944  0.58664685  0.41679222  1
+  O  O12  1  0.57212697  0.08645039  0.41634942  1
+  O  O13  1  0.87276506  0.38753556  0.01675186  1
+  O  O14  1  0.77540785  0.28724456  0.81662233  1

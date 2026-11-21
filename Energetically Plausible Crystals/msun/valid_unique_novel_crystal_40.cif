@@ -1,0 +1,35 @@
+# generated using pymatgen
+data_Pr2Ge4Ir3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.44181676
+_cell_length_b   4.44205622
+_cell_length_c   9.21217801
+_cell_angle_alpha   90.06666694
+_cell_angle_beta   89.96045533
+_cell_angle_gamma   89.99368919
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Pr2Ge4Ir3
+_chemical_formula_sum   'Pr2 Ge4 Ir3'
+_cell_volume   181.76347228
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.65699203  0.25144019  0.12054575  1
+  Pr  Pr1  1  0.15612050  0.75255903  0.63069091  1
+  Ge  Ge2  1  0.65579509  0.25170628  0.76630645  1
+  Ge  Ge3  1  0.15702685  0.25232518  0.37563409  1
+  Ge  Ge4  1  0.65720506  0.75300982  0.37561678  1
+  Ge  Ge5  1  0.15622004  0.75066800  0.98492363  1
+  Ir  Ir6  1  0.65686905  0.25340142  0.50605478  1
+  Ir  Ir7  1  0.15746766  0.75193214  0.24515538  1
+  Ir  Ir8  1  0.65630838  0.75178612  0.87565014  1

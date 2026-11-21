@@ -1,0 +1,31 @@
+# generated using pymatgen
+data_CsMnF3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.31689731
+_cell_length_b   4.32435218
+_cell_length_c   4.32478131
+_cell_angle_alpha   89.97016932
+_cell_angle_beta   90.01290570
+_cell_angle_gamma   89.99373094
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CsMnF3
+_chemical_formula_sum   'Cs1 Mn1 F3'
+_cell_volume   80.73407120
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cs  Cs0  1  0.34273243  0.56595428  0.94917549  1
+  Mn  Mn1  1  0.84349218  0.06532207  0.44939345  1
+  F  F2  1  0.34274669  0.06526472  0.44916292  1
+  F  F3  1  0.84341239  0.56516678  0.44929743  1
+  F  F4  1  0.84270049  0.06540712  0.94914799  1

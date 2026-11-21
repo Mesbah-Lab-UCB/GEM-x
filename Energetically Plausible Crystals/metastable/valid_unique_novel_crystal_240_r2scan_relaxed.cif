@@ -1,0 +1,42 @@
+# generated using pymatgen
+data_Mg15Pt
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.97478161
+_cell_length_b   5.49964714
+_cell_length_c   11.78592726
+_cell_angle_alpha   93.30855305
+_cell_angle_beta   83.64205195
+_cell_angle_gamma   117.30798976
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Mg15Pt
+_chemical_formula_sum   'Mg15 Pt1'
+_cell_volume   341.98842153
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Mg  Mg0  1  0.04824902  0.65753157  0.63081212  1
+  Mg  Mg1  1  0.71664022  0.75718390  0.06946056  1
+  Mg  Mg2  1  0.23548259  0.86322169  0.15616394  1
+  Mg  Mg3  1  0.50407253  0.55328095  0.54844631  1
+  Mg  Mg4  1  0.20613525  0.30445452  0.01549385  1
+  Mg  Mg5  1  0.46802593  0.98928382  0.40550362  1
+  Mg  Mg6  1  0.78197013  0.29973719  0.17599210  1
+  Mg  Mg7  1  0.92229093  0.55420635  0.38850312  1
+  Mg  Mg8  1  0.66298866  0.20256966  0.93232788  1
+  Mg  Mg9  1  0.56934009  0.10960378  0.67350761  1
+  Mg  Mg10  1  0.09768997  0.20263242  0.75497938  1
+  Mg  Mg11  1  0.99386121  0.09956169  0.49312020  1
+  Mg  Mg12  1  0.14316636  0.74976804  0.88947672  1
+  Mg  Mg13  1  0.35356037  0.42738371  0.28087527  1
+  Mg  Mg14  1  0.61588712  0.65798252  0.80874319  1
+  Pt  Pt15  1  0.85224696  0.92588766  0.28189612  1

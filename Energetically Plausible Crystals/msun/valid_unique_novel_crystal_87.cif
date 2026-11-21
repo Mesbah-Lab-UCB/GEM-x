@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_RbUAgTe3
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.54912163
+_cell_length_b   8.23077904
+_cell_length_c   11.70587023
+_cell_angle_alpha   86.70379389
+_cell_angle_beta   89.99609917
+_cell_angle_gamma   106.04197912
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   RbUAgTe3
+_chemical_formula_sum   'Rb2 U2 Ag2 Te6'
+_cell_volume   420.47803636
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Rb  Rb0  1  0.61723578  0.81165668  0.91356600  1
+  Rb  Rb1  1  0.11226178  0.79846714  0.36300227  1
+  U  U2  1  0.86410771  0.30326810  0.12930164  1
+  U  U3  1  0.84868126  0.27515689  0.63509640  1
+  Ag  Ag4  1  0.39400184  0.36154094  0.37824414  1
+  Ag  Ag5  1  0.04940458  0.67640542  0.69114351  1
+  Te  Te6  1  0.79155195  0.15695728  0.38339251  1
+  Te  Te7  1  0.49010562  0.55557543  0.17409113  1
+  Te  Te8  1  0.22230006  0.02269244  0.69718216  1
+  Te  Te9  1  0.24478743  0.06383951  0.08498683  1
+  Te  Te10  1  0.92191342  0.41936828  0.87521692  1
+  Te  Te11  1  0.48426468  0.54541473  0.57372360  1

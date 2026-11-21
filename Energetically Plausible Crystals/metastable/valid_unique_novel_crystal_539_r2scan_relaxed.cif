@@ -1,0 +1,38 @@
+# generated using pymatgen
+data_Sr3U2O7
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.36276896
+_cell_length_b   4.38537594
+_cell_length_c   11.03547263
+_cell_angle_alpha   102.02392812
+_cell_angle_beta   101.96353046
+_cell_angle_gamma   87.22118135
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Sr3U2O7
+_chemical_formula_sum   'Sr3 U2 O7'
+_cell_volume   202.01433438
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Sr  Sr0  1  0.60580057  0.60559084  0.16342575  1
+  Sr  Sr1  1  0.98993826  0.99148620  0.93128188  1
+  Sr  Sr2  1  0.71093775  0.70892848  0.54694372  1
+  U  U3  1  0.36783312  0.34840539  0.75085719  1
+  U  U4  1  0.16536043  0.14219672  0.34333967  1
+  O  O5  1  0.88167054  0.43137812  0.78649197  1
+  O  O6  1  0.08030587  0.88284398  0.14235126  1
+  O  O7  1  0.48590802  0.28825120  0.95200878  1
+  O  O8  1  0.28356366  0.83157212  0.71181471  1
+  O  O9  1  0.11900481  0.66549030  0.38276517  1
+  O  O10  1  0.43290466  0.22636064  0.54715942  1
+  O  O11  1  0.64157995  0.18904676  0.30742155  1

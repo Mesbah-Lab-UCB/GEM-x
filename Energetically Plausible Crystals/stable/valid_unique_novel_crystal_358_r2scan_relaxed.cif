@@ -1,0 +1,32 @@
+# generated using pymatgen
+data_PrC2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   3.87737376
+_cell_length_b   3.87687396
+_cell_length_c   6.51691578
+_cell_angle_alpha   90.16762927
+_cell_angle_beta   90.23783946
+_cell_angle_gamma   89.99224258
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   PrC2
+_chemical_formula_sum   'Pr2 C4'
+_cell_volume   97.96159625
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Pr  Pr0  1  0.12238732  0.07266982  0.81712355  1
+  Pr  Pr1  1  0.62325966  0.57348531  0.31664012  1
+  C  C2  1  0.12360821  0.07368353  0.21821073  1
+  C  C3  1  0.62204039  0.57239965  0.91555449  1
+  C  C4  1  0.12294527  0.07322927  0.41607266  1
+  C  C5  1  0.62271460  0.57282675  0.71768725  1
