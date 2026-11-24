@@ -14,7 +14,7 @@ defaults:
   - _self_
 
 # run name, eg. for wandb logging
-name: "train_diffusion_ADiT"
+name: "train_diffusion_GEM_x"
 
 # task name, determines output directory path
 task_name: "train_diffusion"
