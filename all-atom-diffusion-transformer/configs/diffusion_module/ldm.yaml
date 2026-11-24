@@ -30,7 +30,6 @@ denosing:
   noise_std: 1
   capacity_factor: 16
   load_coeff: 6
-  mamba: False
 
 interpolant:
   _target_: src.models.interpolants.flow_matching.FlowMatchingInterpolant
